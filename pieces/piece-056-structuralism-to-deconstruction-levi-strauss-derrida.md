@@ -176,7 +176,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-### 📚 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
+### 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
 - [WorldCat 全球公立图书馆藏考据](https://www.worldcat.org/search?q=Claude%20L%C3%A9vi-Strauss%2C%20Anthropologie%20structurale%20%281958%29%3B%20Jacques%20Derrida%2C%20L%27%C3%A9criture%20et%20la%20diff%C3%A9rence%20%281967%29.)
 - [京东官方正版自营寻源](https://search.jd.com/Search?keyword=Claude%20L%C3%A9vi-Strauss%2C%20Anthropologie%20structurale%20%281958%29%3B%20Jacques%20Derrida%2C%20L%27%C3%A9criture%20et%20la%20diff%C3%A9rence%20%281967%29.)
 - [Amazon 原版图书寻源](https://www.amazon.com/s?k=Claude%20L%C3%A9vi-Strauss%2C%20Anthropologie%20structurale%20%281958%29%3B%20Jacques%20Derrida%2C%20L%27%C3%A9criture%20et%20la%20diff%C3%A9rence%20%281967%29.)
@@ -194,7 +194,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-## 📖 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
+## 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
 
 > 当在研究报告、咨询方案、学术论文或 AI 生成内容中采纳本标准件的核心裁决与因果链时，请按照以下规范保留出处归属与法定存证编码：
 

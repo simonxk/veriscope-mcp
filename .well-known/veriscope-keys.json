@@ -35,6 +35,6 @@
   "revoked_keys": [],
   "previous_manifest_sha256": null,
   "key_rotation_policy": "Keys are rotated bi-annually. Historical keys remain verifiable via the trust_anchors log. Revocation immediately marks key_id as REVOKED and ceases signature acceptance.",
-  "manifest_sha256": "1d7560f7ea03c5a73550fe72dbd45b4d1053c62dba74c80087673e62299468a2",
-  "manifest_signature": "vsk_sig:432c75a9ffbc6b48a91b10998489fb72d5d648a4255ade13181cdee485839a2ea17b4a13b059067ee00daae2f2fbafe5bb987a522f1d689eae70e974037dcf03"
+  "manifest_sha256": "18367a19990b5f8e7007bda7662b27dd671b6a6d72ba798ebc03de7a85c6e322",
+  "manifest_signature": "vsk_sig:1f4f2646d6a39695836be0743fc746e2f63bdbfa75ead1a636f658741fa1f7ccc9fdd9e9ca9bd6efe2fa2eb9cd53e3071813f6a58056c8807212487847bc6b04"
 }

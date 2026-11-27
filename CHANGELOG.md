@@ -4,6 +4,17 @@ All notable changes to `veriscope-mcp` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.0] - 2026-11-27
+
+### Remote MCP, Dual Surface (Frontdoor-3 + Full-10), Epistemic Compiler & Session Replay
+- **Zero-CLI Hosted Remote MCP (`https://veriscope.cc/mcp`) & Public Verification Links (`/v/*`)**: Launched Streamable HTTP Remote MCP on Cloudflare Pages exposing a clean 3-tool frontdoor surface (`veriscope_research`, `veriscope_verify_citation`, `veriscope_compile_doc`) with `InitializeResult.instructions`, no-login web checker (`/verify`), zero-CLI guides (`/connect/claude`, `/connect/chatgpt`), and public verification pages (`/v/*`) hardened against unsigned stateless badge spoofing.
+- **Claude Skill v0.1 & Writer Prompts Pack**: Bundled `skills/veriscope-grounded-writing-skill-v0.1.zip` and `integrations/writing-prompts-pack.md` for Claude/ChatGPT long-form writers.
+- **10-Tool Elite Matrix with Standard `annotations`**: Converged local stdio tools (`surface=full`) to 10 high-cohesion operators (`veriscope_discover_concepts`, `veriscope_inspect_topography`, `veriscope_locate_evidence`, `veriscope_verify_attestation`, `veriscope_probe_radar`, `veriscope_epistemic_mri`, `veriscope_collide_axioms`, `veriscope_refract_prism`, `veriscope_origami_symposium`, `veriscope_compile_grounded_doc`) with full `readOnlyHint`/`destructiveHint`/`idempotentHint`/`openWorldHint` annotations and `structuredContent` output. Preserved 100% backward-compatible aliasing for `veriscope_audit_citations`, `veriscope_citation_audit`, and `veriscope_resolve_citations`.
+- **MCP 2.0 `veriscope://` Resources & Thinking Prompts**: Added `resources/list`, `resources/templates/list`, `resources/read` (`veriscope://charter/seven-axes`, `veriscope://stats/live`, `veriscope://disciplines/catalog`, `veriscope://entry/{entry_id}`, `veriscope://replay/{session_id}`) and `prompts/list`, `prompts/get` (`meso_dialectic_audit`, `paper_preflight_pipeline`, `reverse_book_workbench`) aligned with Academy Charter v1.2 and *Casting the Rule* v1.0.
+- **Deterministic Epistemic Handle Compiler (`veriscope_compile_grounded_doc`)**: Compiles `[[VS:<entry_id>]]` handles and `entry_ids` (max 50 per call), rejects fabricated handles (`INVALID_ENTRY_REJECTED`), formats `markdown`/`mla`/`chicago`/`bibtex` bibliographies deduplicated by `canon_sha256`, audits quoted excerpts, and computes canonical `doc_sha256` seals.
+- **Public Session Replay Showcase & Eval v2.1 Documentation**: Added offline static replay showcase [`showcase/showcase_replay_001_algorithmic_cage.html`](showcase/showcase_replay_001_algorithmic_cage.html) (`vsk_sess_showcase_001_algorithmic_cage`) and updated `README.md` / `README_ZH.md` / `glama.json` / `client_configs.example.json` to **24 disciplines / 93,000+ treatises / 880,000+ dual-track bibliographies / 212,000+ verified physical canons**.
+- **Phase A/B Security Hardening**: Enforced `SECURITY_AUTH_IN_ARGS_FORBIDDEN` (forbidding credentials in tool arguments), `AUTH_REQUIRED_FOR_PAID_OR_ONLINE_MODE`, `<=50` batch limit (`BATCH_LIMIT_EXCEEDED`), and `QuoteGatekeeper` / `citation_checker` pronoun & non-author prefix hardening across both Node.js and Python runtimes.
+
 ## [1.1.11] - 2026-11-14
 
 ### Atomic Supply Chain Provenance & Immutability Closure
@@ -64,7 +75,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Citation Audit Engine Enhancements
 - **N-2 (Substring Attribution Disambiguation)**: Introduced `GENERIC_STOPWORDS` protection and token-level phrase matching, preventing generic terms like "Capital" from erroneously binding to secondary sociology concepts when referencing classical works.
 - **N-4 (Author Extraction Normalization)**: Extended author name cleaning regex to strip trailing verbs and prepositions (`argues in`, `noted by`, `according to`), and added standard APA citation pattern support (`Author, A. (Year). Title.`).
-- **Sandbox Hash Physical Verification**: Refreshed Golden Sandbox 50 SHA-256 hashes against actual physical files in the sovereign catalog repository (`cyclopedia_canon_files`), removing lingering test mock entries.
+- **Sandbox Hash Physical Verification**: Refreshed Golden Sandbox 50 SHA-256 hashes against actual physical files in the sovereign catalog repository, removing lingering test mock entries.
 
 ## [1.1.5] - 2026-11-12
 
@@ -75,13 +86,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Citation Audit Engine Enhancements
 - **T-1 (Author Whitespace Preservation)**: Fixed regular expression in `cleanAuthorName` / `clean_au` which previously stripped spaces inside western author names (e.g., turning "John Rawls" into "JohnRawls").
 - **A-1 (State Splitting & Unindexed Literature)**: Split `UNINDEXED_OR_HALLUCINATED` into `UNINDEXED`. Unindexed works (e.g. 费孝通《乡土中国》) are marked as `UNINDEXED` (馆藏未收录) rather than false-positive AI hallucinations.
-- **A-2 (Honest Semantic Attribution Labeling)**: Renamed `SUPPORTS` description to `🟢 权威正典出处吻合（著录与篇章坐标确证，命题语义待研读）` and clarified in notes that semantic proposition verification requires deep reading.
+- **A-2 (Honest Semantic Attribution Labeling)**: Renamed `SUPPORTS` description to `[PASS] 权威正典出处吻合（著录与篇章坐标确证，命题语义待研读）` and clarified in notes that semantic proposition verification requires deep reading.
 - **A-3 (Expanded English Citation Regex)**: Added support for APA/Chicago-style English citations such as `Kant, Critique of Pure Reason (1781)` and `As Author argues in "Title"`.
 
 ### Testing & Quality
 - `test/test_citation_audit.js` now directly imports the published `bin/index.js` module instead of standalone helper duplicates.
 - Added comprehensive regression tests in `test/test_security_audit.js` and `tests/test_citation_audit.py` for S-4, S-2, T-1, and A-1.
-- Synchronized concept counts across all notices to 77,984.
+- Synchronized concept counts across all notices.
 
 ## [1.1.4] - 2026-11-12
 - Added `veriscope_citation_audit` tool with offline golden sandbox verification.

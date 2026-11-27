@@ -1,6 +1,8 @@
 * text=auto eol=lf
+.well-known/veriscope-keys.json binary
 *.png binary
 *.jpg binary
 *.jpeg binary
 *.tgz binary
 *.db binary
+*.zip binary

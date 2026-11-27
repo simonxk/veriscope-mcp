@@ -174,7 +174,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-### 📚 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
+### 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
 - [WorldCat 全球公立图书馆藏考据](https://www.worldcat.org/search?q=Russell%20L.%20Ackoff%2C%20From%20Data%20to%20Wisdom%2C%20Journal%20of%20Applied%20Systems%20Analysis%20%281989%29%3B%20Mario%20Bunge%2C%20Mechanism%20and%20Explanation%2C%20Philosophy%20of%20the%20Social%20Sciences%20%281997%29.)
 - [京东官方正版自营寻源](https://search.jd.com/Search?keyword=Russell%20L.%20Ackoff%2C%20From%20Data%20to%20Wisdom%2C%20Journal%20of%20Applied%20Systems%20Analysis%20%281989%29%3B%20Mario%20Bunge%2C%20Mechanism%20and%20Explanation%2C%20Philosophy%20of%20the%20Social%20Sciences%20%281997%29.)
 - [Amazon 原版图书寻源](https://www.amazon.com/s?k=Russell%20L.%20Ackoff%2C%20From%20Data%20to%20Wisdom%2C%20Journal%20of%20Applied%20Systems%20Analysis%20%281989%29%3B%20Mario%20Bunge%2C%20Mechanism%20and%20Explanation%2C%20Philosophy%20of%20the%20Social%20Sciences%20%281997%29.)
@@ -192,7 +192,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-## 📖 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
+## 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
 
 > 当在研究报告、咨询方案、学术论文或 AI 生成内容中采纳本标准件的核心裁决与因果链时，请按照以下规范保留出处归属与法定存证编码：
 

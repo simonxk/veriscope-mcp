@@ -1,4 +1,4 @@
-## 📋 VeriScope 社区规则贡献单 (Community Rule Contribution PR)
+## VeriScope 社区规则贡献单 (Community Rule Contribution PR)
 
 ### 1. 本次贡献所属赛道 (Contribution Track)
 - [ ] **赛道 A (`contrib/de-slop-packs/`)**：行业祛 AI 味黑话手术包（新增 $\ge 5$ 条高频黑话与双文风替换方案）

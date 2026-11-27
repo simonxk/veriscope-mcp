@@ -1,33 +1,41 @@
 {
   "name": "veriscope-mcp",
-  "version": "1.1.11",
+  "version": "2.0.0",
   "mcpName": "io.github.simonxk/veriscope-mcp",
-  "description": "Cryptographic Bibliographic Index and Fair-Use Citation Verification Engine for AI Agents",
+  "description": "MCP 2.0 Cryptographic Bibliographic Index, Epistemic Compiler & Session Replay Engine for AI Agents",
   "main": "bin/index.js",
   "bin": {
     "veriscope-mcp": "bin/index.js",
     "veriscope-mcp-server": "bin/index.js"
   },
   "scripts": {
-    "test": "node test/test_security_audit.js && node test/test_citation_audit.js"
+    "test": "node test/test_security_audit.js && node test/test_citation_audit.js && node test/test_mcp_v2_upgrade.js"
   },
   "files": [
     "bin",
     "golden_sandbox_50.json",
+    "showcase",
+    "skills",
+    "integrations",
     "test",
     "SECURITY.md",
     "CHANGELOG.md",
+    "COGNITIVE_SSL_SPEC_v2.md",
     "README.md",
     "README_ZH.md",
     "LICENSE",
+    "client_configs.example.json",
     "smithery.yaml",
     "glama.json",
     "server.json"
   ],
   "keywords": [
     "mcp",
+    "mcp-2.0",
     "model-context-protocol",
     "citation-verification",
+    "epistemic-compiler",
+    "session-replay",
     "llm-hallucination",
     "scholarly-research",
     "fact-checking"
@@ -39,6 +47,7 @@
     "url": "git+https://github.com/simonxk/veriscope-mcp.git"
   },
   "bugs": {
+    "type": "git",
     "url": "https://github.com/simonxk/veriscope-mcp/issues"
   },
   "homepage": "https://veriscope.cc",

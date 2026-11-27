@@ -1,18 +1,24 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.simonxk/veriscope-mcp",
-  "description": "Cryptographic bibliographic index and citation verification engine for AI agents.",
+  "description": "MCP 2.0 cryptographic bibliographic index, epistemic compiler, and verifiable session replay engine for AI agents.",
   "repository": {
     "url": "https://github.com/simonxk/veriscope-mcp",
     "source": "github",
     "id": "1449571280"
   },
-  "version": "1.1.11",
+  "version": "2.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://veriscope.cc/mcp"
+    }
+  ],
   "packages": [
     {
       "registryType": "npm",
       "identifier": "veriscope-mcp",
-      "version": "1.1.11",
+      "version": "2.0.0",
       "transport": {
         "type": "stdio"
       },

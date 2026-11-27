@@ -26,22 +26,29 @@
         "year": "1781",
         "chapter_anchor": "先验分析论 · 第二卷 · 第三章：将所有对象划分为现象与本体的基础",
         "canon_sha256": "511fd79a8e5b1e2e8b24b14858ab61ffd095b86e076b80cb676e4ccc8c1c3d03",
-        "verbatim_excerpt": "本体这一概念只是一个界限概念，其目的是为了限制感性的僭妄，因此只具有消极的用途。然而，它并不是任意虚构的，而是与感性的局限不可分割地联系在一起的。"
+        "verbatim_excerpt": "its province, are called noumena for the very purpose of indicating that this cognition does not",
+        "char_offset": [
+          493737,
+          494395
+        ],
+        "raw_sha16": "03bf6983f243e18c",
+        "chunk_sha16": "b7810b8778281380",
+        "anchor_score": 1.0
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_6fa253c5dc20c059",
+        "receipt_id": "vsk_rcpt_e9b14dca99fcbaf5",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-PHIL-001:511fd79a8e5b1e2e8b24b14858ab61ffd095b86e076b80cb676e4ccc8c1c3d03:e7e7a6abd93862adf72988805d805b893072e3962ae844e4d0319057d12d429d:e7e7a6abd93862ad:2026-11-12T19:40:42Z",
-        "signature": "vsk_sig:c629b27538df029207522e84ef3d88968ee5e0f3f87812d543e373d841da455246aa6da305f54dd68759da49ad4003781047fbaad76b468182f785b14b1fd40b",
-        "slice_sha256_16": "e7e7a6abd93862ad",
-        "doc_sha256": "e7e7a6abd93862adf72988805d805b893072e3962ae844e4d0319057d12d429d",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-PHIL-001:511fd79a8e5b1e2e8b24b14858ab61ffd095b86e076b80cb676e4ccc8c1c3d03:0f6f74bbf8eb3d4a9a3f3920d816e75f703eefbdb6472323307bea6c4d17c3b1:b7810b8778281380:2026-11-14T19:30:54Z",
+        "signature": "vsk_sig:c59d0e5e0c00988240b9ffed51ea1e4249a585c04d83e829bd42774a03e8469698e3d9bb41ac7281a8ba2553a69d5994b6cb8fbdf38c272f0d999bfae9df4505",
+        "slice_sha256_16": "b7810b8778281380",
+        "doc_sha256": "0f6f74bbf8eb3d4a9a3f3920d816e75f703eefbdb6472323307bea6c4d17c3b1",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:42Z",
-        "tree_hash": "4c0337f83bd29f099cce5ab2e0fd28921d49da4486a2eadb2526df608650d698",
-        "log_index": 52,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:30:54Z",
+        "tree_hash": "6d9be9b3938eb7b7cf383b8f8fc6f5f69862ccefb7bbd07b5ccc1c505079ac6d",
+        "log_index": 560,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -60,28 +67,35 @@
         "拉康精神分析拓扑学：颠覆为'在我不想之处我存在，在我思之处我不在'，宣告笛卡尔式理性统觉主体的分裂。"
       ],
       "canon_anchor": {
-        "archival_id": 154319,
-        "title": "哲学原理 (Principia philosophiae)",
-        "author": "权威著者",
-        "year": "1644",
-        "chapter_anchor": "Amsterdam: Elzevir. DPR online (pdf and tiff)",
-        "canon_sha256": "2cb00b01651d25d1d286b6c5c1092629386ace0cac1f6704f2c263ad24994a13",
-        "verbatim_excerpt": "只要我宣布'我是，我存在'，或者在心中构想它，这句话必然是真实的。但我还不太明白，这个如今必然存在的'我'究竟是什么。"
+        "archival_id": 35354,
+        "title": "Meditations on First Philosophy (第一哲学沉思集)",
+        "author": "René Descartes",
+        "year": "1641",
+        "chapter_anchor": "第二沉思：论人类心灵的本性以及心灵比物体更易认识",
+        "canon_sha256": "6c81b6cce9cda0e6a3afb2ee82c6eef6a96ac641a53a28d0e15b69549c123266",
+        "verbatim_excerpt": "当我思考我怀疑的东西时，也就是说，我是一个不完全的、需要依靠的存在，但有一个存在的观念是完全的、独立的，是上帝把他自己清楚明显地放在了我的精神里——单单从这个观念在我心里被发现，或者拥有这个观念的我存在的事实，我可以确定上帝的存在，并且在我生命的每一个时刻，我的存在完全依靠他，因此我不认为能有什么比这件事更可靠、更明确地被人的精神所认识",
+        "char_offset": [
+          51073,
+          51681
+        ],
+        "raw_sha16": "fc8b3f1acfdbc758",
+        "chunk_sha16": "1db0c1ef5852f3cb",
+        "anchor_score": 0.6
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_e86a197a0bea39ae",
+        "receipt_id": "vsk_rcpt_3960275363d3e1b0",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-PHIL-002:2cb00b01651d25d1d286b6c5c1092629386ace0cac1f6704f2c263ad24994a13:b2159d6dc455530acebaa4d083d945b7b0b7d7d4d5eb00d18267a06caf4a9d69:b2159d6dc455530a:2026-11-12T19:40:42Z",
-        "signature": "vsk_sig:128561620ef6b84fb8bd9305eb0cb9fd479fbe55d09fe245fcbcf628000eccd218a4f01fd2b0a10ec89c2313ec214abff3e5f245bbd0cd1532f7e2067eae300c",
-        "slice_sha256_16": "b2159d6dc455530a",
-        "doc_sha256": "b2159d6dc455530acebaa4d083d945b7b0b7d7d4d5eb00d18267a06caf4a9d69",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-PHIL-002:6c81b6cce9cda0e6a3afb2ee82c6eef6a96ac641a53a28d0e15b69549c123266:f3a80cac95617266848f47c04c2d89fbeb8eae61a1c0d7c2dcde9a80a6d2ef7f:1db0c1ef5852f3cb:2026-11-14T19:30:55Z",
+        "signature": "vsk_sig:95ad55cca27f906daa66f428e3ae923b622329cda8462cad89b43ff08330bc1e8a7b0f7b1bbcd6037d2386157afea1887db65b013d6278fae5c2046efe21a604",
+        "slice_sha256_16": "1db0c1ef5852f3cb",
+        "doc_sha256": "f3a80cac95617266848f47c04c2d89fbeb8eae61a1c0d7c2dcde9a80a6d2ef7f",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:42Z",
-        "tree_hash": "e1223098d8fef000d1fd8e54cb76bff44225119bf57c711012c35e350c3a25fa",
-        "log_index": 53,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:30:55Z",
+        "tree_hash": "938bc437ae4b0c7109641729fc8c6a9cac58eadfb59c4b192c40ca47a992903e",
+        "log_index": 561,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -101,27 +115,34 @@
       ],
       "canon_anchor": {
         "archival_id": 156499,
-        "title": "伦理学 (IV. Ethica (2020))",
-        "author": "权威著者",
-        "year": "典藏",
-        "chapter_anchor": "原典实物核心章节",
+        "title": "Ethica (伦理学)",
+        "author": "Baruch Spinoza",
+        "year": "1677",
+        "chapter_anchor": "第一部分：论神 · 界说与命题",
         "canon_sha256": "929a93227f0ace9c4be43561b051a463f8ea96582a0e1335e81feee136f3cdb0",
-        "verbatim_excerpt": "除神以外，不能有任何实体，也不能设想有任何实体。如果神以外还有实体，则该实体必须通过某一属性来理解，然而神包含了所有无限属性，故神之外无他物。"
+        "verbatim_excerpt": "Causa sui, zijns-zelfs oorzaak, wordt daarom ook niet gedefinieerd als iets dat zichzelf zou hebben geschapen, maar als datgene wat krachtens (om reden van) zijn eigen wezen bestaat.] (terug) [Aanteekening 9: Rerum natura.",
+        "char_offset": [
+          603875,
+          604342
+        ],
+        "raw_sha16": "6cc51b9316742eed",
+        "chunk_sha16": "be7496e4c432d956",
+        "anchor_score": 0.7
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_2f0906ce3724f196",
+        "receipt_id": "vsk_rcpt_eef973e072cbcb06",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-PHIL-003:929a93227f0ace9c4be43561b051a463f8ea96582a0e1335e81feee136f3cdb0:d866ff0eba18a3e835cb1f8008b41cac6776700d299ef93df9a0359917a27fe9:d866ff0eba18a3e8:2026-11-12T19:40:42Z",
-        "signature": "vsk_sig:f2ac0af23369edaa8890e2eadbfaf83ae0f2789b5100ff874ae7e2c793e2bd2a761003ba3bd92478960bd70542b4a07b86abe57dc6799c5c81e5edea4f5ad904",
-        "slice_sha256_16": "d866ff0eba18a3e8",
-        "doc_sha256": "d866ff0eba18a3e835cb1f8008b41cac6776700d299ef93df9a0359917a27fe9",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-PHIL-003:929a93227f0ace9c4be43561b051a463f8ea96582a0e1335e81feee136f3cdb0:d81005dce05dff3f81981d7f26c75b9a5d9ec56395ce6529bc9cde9d5b49db14:be7496e4c432d956:2026-11-14T19:30:56Z",
+        "signature": "vsk_sig:631d34be17f5e589c5f2b0c73bf0ae8819ff658682c3c204ad714e5b02f941d27e440b8435cd06d3740cc8b3c5d9a7665fe0a996b2accdec20e3b519d6f7f90d",
+        "slice_sha256_16": "be7496e4c432d956",
+        "doc_sha256": "d81005dce05dff3f81981d7f26c75b9a5d9ec56395ce6529bc9cde9d5b49db14",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:42Z",
-        "tree_hash": "45c9b26f223857cbe42a93295ea94a488ee4909124b61487057ace9b99c867c7",
-        "log_index": 54,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:30:56Z",
+        "tree_hash": "8bd35c95225e7512d72c2774574a7e3e7ec7105b0a22751d135add9a8bce5463",
+        "log_index": 562,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -140,28 +161,35 @@
         "福柯微观权力学：将权力意志去实体化，转化为弥散于整个社会机体毛细血管的规训与生产性网络。"
       ],
       "canon_anchor": {
-        "archival_id": 107542,
-        "title": "尼采《道德谱系学》：评论文集 (Nietzsche’s On the Genealogy of Morals: Critical Essays)",
-        "author": "Acampora",
-        "year": "2006b",
-        "chapter_anchor": "Lanham, MD: Rowman and Littlefield",
-        "canon_sha256": "d0cddcd5097728304b35e7ec06ba0201a3673ff1fbe7e43b7f7ade61d0608728",
-        "verbatim_excerpt": "一个活着的有机体首先追求的是释放其力量——生命本身就是权力意志。自我保存只是生命的一种间接且频繁的后果，而非其目的。"
+        "archival_id": 2568,
+        "title": "Zur Genealogie der Moral (论道德的谱系)",
+        "author": "Friedrich Nietzsche",
+        "year": "1887",
+        "chapter_anchor": "第一篇：“好与坏”、“善与恶”",
+        "canon_sha256": "f6ee352afb6c6a61e95de8835341eca4338c689682d5527f5544a3e0ae17f8bc",
+        "verbatim_excerpt": "因为这一助推，就足以让尚在悬浮的所有怨恨、全部厌弃一发而不可收了",
+        "char_offset": [
+          4061,
+          4523
+        ],
+        "raw_sha16": "aafcd81c27e649a6",
+        "chunk_sha16": "7e0e99c378b1093e",
+        "anchor_score": 0.2
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_5d3bc204d88cbd07",
+        "receipt_id": "vsk_rcpt_291773993751f2a7",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-PHIL-004:d0cddcd5097728304b35e7ec06ba0201a3673ff1fbe7e43b7f7ade61d0608728:92a908a94a183564aaa0c804e48097d80180adb22086365b2861dcb3f097e31f:92a908a94a183564:2026-11-12T19:40:42Z",
-        "signature": "vsk_sig:cb49c8316e4881d04aaef0f0fcbe13ddcbeb85a3f4cdb3ff408f57fbee28e85334188f85ad97e9c6089fbcc368117e131688bdbc40f740446aee3e0f3da77103",
-        "slice_sha256_16": "92a908a94a183564",
-        "doc_sha256": "92a908a94a183564aaa0c804e48097d80180adb22086365b2861dcb3f097e31f",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-PHIL-004:f6ee352afb6c6a61e95de8835341eca4338c689682d5527f5544a3e0ae17f8bc:76e62cf048f28ffd9f09fab7a9a629f1d92aeeb5f374aa0c2a4881ad57fc3d8e:7e0e99c378b1093e:2026-11-14T19:30:56Z",
+        "signature": "vsk_sig:f7b3c126db5c7a46621b8501aab9a0ec857b6f4c44baa9353e7f37dc686b07c1feb67891a97e67db515c938580695f03bf2dad07e58057a70d1adaefe9e1b80a",
+        "slice_sha256_16": "7e0e99c378b1093e",
+        "doc_sha256": "76e62cf048f28ffd9f09fab7a9a629f1d92aeeb5f374aa0c2a4881ad57fc3d8e",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:42Z",
-        "tree_hash": "1928d4d203d67bd694a6d3e8366295d996d6b631cb8fa386a63f6a4cf836dda2",
-        "log_index": 55,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:30:56Z",
+        "tree_hash": "89e131a4b1e5bbadd9c004a59a0cf71af987559bd4b81478bb2ba8bff819c68c",
+        "log_index": 563,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -180,28 +208,35 @@
         "哈贝马斯交往行为理论：批判海德格尔孤立的本真性生存论忽视了主体间交往互动与日常语言论辩的基础维度。"
       ],
       "canon_anchor": {
-        "archival_id": 313806,
-        "title": "作为艺术的权力意志 (The Will to Power as Art)",
-        "author": "权威著者",
-        "year": "1936/37",
-        "chapter_anchor": "David Farrell Krell (trans.), in N1 1–220",
-        "canon_sha256": "13bdcf6283b743fd2f4fc835c5c9fcebfe086c971407b81186a21ec56fb6f693",
-        "verbatim_excerpt": "此在的'本质'在于它的生存。在这一存在者身上所能指认的性质都不是现成存在着的属性，而是此在去存在的可能方式。"
+        "archival_id": 85485,
+        "title": "Sein und Zeit (存在与时间)",
+        "author": "Martin Heidegger",
+        "year": "1927",
+        "chapter_anchor": "第一编：此在的预备性基础分析 · 第四章：在世之作为共同存在与自己存在",
+        "canon_sha256": "d720852513a482ae4e8c581ff366d6b8f556cbf88a40549afd8ee03a1703f7e2",
+        "verbatim_excerpt": "Son passé propre – autant dire toujours celui de sa « génération » – ne suit pas le Dasein, il le précède au contraire toujours déjà. 所有的研究——从存在的中心问题的轨道开始——都是此在的本体可能性",
+        "char_offset": [
+          109140,
+          109605
+        ],
+        "raw_sha16": "30264badf8f36871",
+        "chunk_sha16": "79015a1579e0d159",
+        "anchor_score": 0.75
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_d93f3e6b1bb93591",
+        "receipt_id": "vsk_rcpt_77c3649aec889deb",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-PHIL-005:13bdcf6283b743fd2f4fc835c5c9fcebfe086c971407b81186a21ec56fb6f693:2aeb88156198fc06b51f18c6221fc177b806c8e9eb850d3176188cadd6bcceb4:2aeb88156198fc06:2026-11-12T19:40:42Z",
-        "signature": "vsk_sig:9eb067fd6ad0c77ca5e89d117e7987ba81021d7841e19e66d8f080850bb471a4446b876b13ee7a0557766e27e02d961c86635f552e1dbef60e0d19c753a2cc06",
-        "slice_sha256_16": "2aeb88156198fc06",
-        "doc_sha256": "2aeb88156198fc06b51f18c6221fc177b806c8e9eb850d3176188cadd6bcceb4",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-PHIL-005:d720852513a482ae4e8c581ff366d6b8f556cbf88a40549afd8ee03a1703f7e2:3656219423cb0c744311363617bcbec50a8301b669d9c5292697f8e58f00f230:79015a1579e0d159:2026-11-14T19:30:59Z",
+        "signature": "vsk_sig:77dd2d57d22e63d929b5b94986dee9e7a72514f209f6f22e0a56a52632a4ebbc7ac1880d73ac1ac3c64fe0356cb31b0ddea8139c66db8e74d43c0192182c490e",
+        "slice_sha256_16": "79015a1579e0d159",
+        "doc_sha256": "3656219423cb0c744311363617bcbec50a8301b669d9c5292697f8e58f00f230",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:42Z",
-        "tree_hash": "c06c61ebfbe9d9806ad22fc58e5687f23e74f042ebb570b934c3474ba378d359",
-        "log_index": 56,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:30:59Z",
+        "tree_hash": "07bdbf3a61120b9fc86986a7d532b16219cf52584e29080515882cf9b31a70fe",
+        "log_index": 564,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -221,27 +256,34 @@
       ],
       "canon_anchor": {
         "archival_id": 60639,
-        "title": "From Max Weber: Essays in Sociology",
+        "title": "From Max Weber: Essays in Sociology (经济与社会: 官僚制)",
         "author": "Max Weber",
-        "year": "典藏",
-        "chapter_anchor": "CITATION_CANON ｜ 源站著录（citation_mla）所指的该条目主题原典",
+        "year": "1922",
+        "chapter_anchor": "Bureaucracy: Characteristics of Bureaucracy",
         "canon_sha256": "8100f5a38af11195340a9f5566a49713c597b8d5894794a07b21592d3e5a10fb",
-        "verbatim_excerpt": "充分发展的官僚体制就如同机器生产相比手工业一样，以纯粹技术性的精密、稳定、纪律严格以及可靠性，超越了其他一切管理组织形式。"
+        "verbatim_excerpt": "Sociologically, the process of leveling constitutes a complete parallel with the political struggles of the bureaucracy against the political privileges of the aristocratic estates.",
+        "char_offset": [
+          1024195,
+          1024713
+        ],
+        "raw_sha16": "0348601bb6c5c21f",
+        "chunk_sha16": "1b17d86c20f52eb1",
+        "anchor_score": 0.55
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_3fef551c77505641",
+        "receipt_id": "vsk_rcpt_0025fd9641aa9fd7",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-SOC-001:8100f5a38af11195340a9f5566a49713c597b8d5894794a07b21592d3e5a10fb:b5307ebf16c51cb0d8da02b63abc637c38576a373abf888a79f35e546f79a1b2:b5307ebf16c51cb0:2026-11-12T19:40:42Z",
-        "signature": "vsk_sig:5ba645ac51a8140fd3742a7a59ebb79cd2e2d065c1d66e62bd8154e4b57e25a186108af1e24dcbef044709593792735a8cafa10b8e5586da5251f9a64c37290d",
-        "slice_sha256_16": "b5307ebf16c51cb0",
-        "doc_sha256": "b5307ebf16c51cb0d8da02b63abc637c38576a373abf888a79f35e546f79a1b2",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-SOC-001:8100f5a38af11195340a9f5566a49713c597b8d5894794a07b21592d3e5a10fb:0aa55cc21fb72b3b2dd95a5f4db097428f2e2986176ae837a62c0e373d4c6622:1b17d86c20f52eb1:2026-11-14T19:31:02Z",
+        "signature": "vsk_sig:d7576f7d0d321f6da80cbf22502a9209645af29d7c5443e97ec814349edff38628b79ae0bb37b5d86fcfd7d9347837fa2275a06e1373196aed1a0d2246e4e704",
+        "slice_sha256_16": "1b17d86c20f52eb1",
+        "doc_sha256": "0aa55cc21fb72b3b2dd95a5f4db097428f2e2986176ae837a62c0e373d4c6622",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:42Z",
-        "tree_hash": "474bf3c5a2aad0b7026e1ddbdbb30b101e61112ba05ab93c2ef65327d7d1f14f",
-        "log_index": 57,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:02Z",
+        "tree_hash": "4fa478c97234a711b3d70b25be6489989db0e52cb950be983092404d0e46f894",
+        "log_index": 565,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -261,27 +303,34 @@
       ],
       "canon_anchor": {
         "archival_id": 91438,
-        "title": "《社会分工论》 (De la division du travail social)",
-        "author": "Durkheim, Emile",
-        "year": "2018",
-        "chapter_anchor": "Foundational Monograph & Anchor Chapter",
+        "title": "De la division du travail social (社会分工论)",
+        "author": "Émile Durkheim",
+        "year": "1893",
+        "chapter_anchor": "Livre I: La fonction de la division du travail · Chapitre II",
         "canon_sha256": "fd28428da87308675b2e63a5ebfa6bcb4fe48ae35d0ab2ca86413547893c16e7",
-        "verbatim_excerpt": "如果分工没有产生团结，那是因为不同机能之间的关系尚未形成确定规范；各部分之间缺乏持久接触，处于一种病态的'失范状态'。"
+        "verbatim_excerpt": "Mais le droit coopératif n'exprime pas davantage tous les liens qu'engendre la division du travail ; car il ne nous donne également de toute cette partie de la vie sociale, qu'une représentation schématique.",
+        "char_offset": [
+          307451,
+          307929
+        ],
+        "raw_sha16": "9e16d567e0cad1c2",
+        "chunk_sha16": "169f64e66d542ed8",
+        "anchor_score": 0.45
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_5df0677b4da26b29",
+        "receipt_id": "vsk_rcpt_9f192875ff787710",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-SOC-002:fd28428da87308675b2e63a5ebfa6bcb4fe48ae35d0ab2ca86413547893c16e7:e01266e337d1294c18e24c731646ae28d5d408ee767647e9f35cfa71ceebbfb9:e01266e337d1294c:2026-11-12T19:40:42Z",
-        "signature": "vsk_sig:f8e5e38533409238c9ec47245b6fa1f846a3e0c873fb20a1efd21fe206a73659b44b34d54cabbd7283e90f3e59a9795d43553a7850d5ab05724b4be51416ef02",
-        "slice_sha256_16": "e01266e337d1294c",
-        "doc_sha256": "e01266e337d1294c18e24c731646ae28d5d408ee767647e9f35cfa71ceebbfb9",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-SOC-002:fd28428da87308675b2e63a5ebfa6bcb4fe48ae35d0ab2ca86413547893c16e7:e4c82f2adec34127c3f780cc4b07e0fd53bb0a7aeca9b0afa8b546be2f0e834a:169f64e66d542ed8:2026-11-14T19:31:03Z",
+        "signature": "vsk_sig:b15fdd90c609dbb17b9a22d1224ea9c7ff0ca435569aa18a82152785483da2076da04aad161598b2692bb40336f681014fbdece10c6b48991aa68e306595d308",
+        "slice_sha256_16": "169f64e66d542ed8",
+        "doc_sha256": "e4c82f2adec34127c3f780cc4b07e0fd53bb0a7aeca9b0afa8b546be2f0e834a",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:42Z",
-        "tree_hash": "4ab1a7625b7a66af21b81f229220c988e08f637a5fe7750178b18cb21da9dbdd",
-        "log_index": 58,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:03Z",
+        "tree_hash": "7ac8c2d8bf47bbc5201a9e905cf69704610754abad4296cb8bc5357f34af5b84",
+        "log_index": 566,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -300,28 +349,35 @@
         "法兰克福学派技术理性批判：将异化延伸至闲暇时间与文化工业，指出消费主义消解了个体的否定性力量。"
       ],
       "canon_anchor": {
-        "archival_id": 622630,
-        "title": "《资本论》第一卷与《1844年经济学哲学手稿》",
-        "author": "Marx）；中共中央马克思恩格斯列宁斯大林著作编译局, 马克思（Karl",
-        "year": "典藏",
-        "chapter_anchor": "Foundational Monograph & Anchor Chapter",
-        "canon_sha256": "3300b38864b2b7bf0259e5cdce1424a0a3e2e84b4d48bce9b93b388897e5e529",
-        "verbatim_excerpt": "工人生产的商品越多，他就越变成廉价的商品。物的世界的增值同人的世界的贬值成正比。劳动不仅生产商品，它还生产作为商品的自身和工人。"
+        "archival_id": 32329,
+        "title": "Das Kapital: Kritik der politischen Ökonomie (资本论)",
+        "author": "Karl Marx",
+        "year": "1867",
+        "chapter_anchor": "第一卷：资本的生产过程 · 第三篇：绝对剩余价值的生产",
+        "canon_sha256": "1f9821e817c022e0750426b37d8a3d49057ff0e98ebe0230d1c8a142ed138865",
+        "verbatim_excerpt": "我把这个增殖额或超过原价值的余额叫作剩余价值（surplus value",
+        "char_offset": [
+          133035,
+          133512
+        ],
+        "raw_sha16": "6d59ba526bf0f33a",
+        "chunk_sha16": "15014582310ea83e",
+        "anchor_score": 0.65
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_d89153f413fb89fe",
+        "receipt_id": "vsk_rcpt_2bd220606ff367d5",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-SOC-003:3300b38864b2b7bf0259e5cdce1424a0a3e2e84b4d48bce9b93b388897e5e529:691d4d3f861458c0d98c2ad9868abd5931dba6b63cac558d427a0c6d3efb37b0:691d4d3f861458c0:2026-11-12T19:40:42Z",
-        "signature": "vsk_sig:8f3943e86c2f9dba7a398832f936391764848fd314fb7fd357e19c4ce2e56b2e93a512158c66826af7a5d63f4f04d4795c49d893d93ac19726b6eb112cd4f306",
-        "slice_sha256_16": "691d4d3f861458c0",
-        "doc_sha256": "691d4d3f861458c0d98c2ad9868abd5931dba6b63cac558d427a0c6d3efb37b0",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-SOC-003:1f9821e817c022e0750426b37d8a3d49057ff0e98ebe0230d1c8a142ed138865:ec044466cc65cd6c4aa4446c41686fb2e9384ebfedb0a013f2f77b0f54d41625:15014582310ea83e:2026-11-14T19:31:06Z",
+        "signature": "vsk_sig:51425473df5aed127c32236bf0d6bfdfc2b50e58fb199e916f6850110a3a98f9f41460e375a8fd55f60eda0a8287ae94cf4e9d416a9ff65cf776f41a4190a600",
+        "slice_sha256_16": "15014582310ea83e",
+        "doc_sha256": "ec044466cc65cd6c4aa4446c41686fb2e9384ebfedb0a013f2f77b0f54d41625",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:42Z",
-        "tree_hash": "3384731c34cad8b940661c631e162f023fcf39d3554a25b1276e2035965696d6",
-        "log_index": 59,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:06Z",
+        "tree_hash": "24493493d4f57afbfeca3fd74e94385d50574ccfddc772596845952e00d63e41",
+        "log_index": 567,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -340,28 +396,35 @@
         "伯恩斯坦言语代码理论：从语言社会学视角深化文化资本在工人阶层与中产家庭儿童言语习得中的分殊机制。"
       ],
       "canon_anchor": {
-        "archival_id": 22427,
-        "title": "社会学（第五版）",
-        "author": "安东尼·吉登斯 (Anthony Giddens)",
-        "year": "2006",
-        "chapter_anchor": "[社会学理论原著精读] 现代社会结构、制度变迁与批判社会科学: 皮埃尔·布尔迪厄区分：趣味判断社会批判与文化资本公理",
-        "canon_sha256": "7e3665a9cf88b029e01659cb01434fc2941df3ac164acce71139998936762592",
-        "verbatim_excerpt": "艺术审美绝非纯粹精神的自由顿悟，而是最隐蔽的社会界线标志。在看似最脱俗无功利的品味抉择背后，隐藏着阶级区分与象征地位的终极角力。"
+        "archival_id": 11686,
+        "title": "Distinction: A Social Critique of the Judgement of Taste (区分: 趣味判断的社会批判)",
+        "author": "Pierre Bourdieu",
+        "year": "1979",
+        "chapter_anchor": "Introduction: The Aristocracy of Culture · Habitus and Lifestyle",
+        "canon_sha256": "f17e8815d18b6dc83375dfe70b71ae113c0cb317867d52058160657703a0604b",
+        "verbatim_excerpt": "depending on the conditions in which they acquired their cultural capital",
+        "char_offset": [
+          38863,
+          39373
+        ],
+        "raw_sha16": "df782b06ee12d32b",
+        "chunk_sha16": "2c0ba04dcd0795ee",
+        "anchor_score": 1.0
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_f449ba0c2282db05",
+        "receipt_id": "vsk_rcpt_450ffbc2c109ca54",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-SOC-004:7e3665a9cf88b029e01659cb01434fc2941df3ac164acce71139998936762592:1d4d18cae635bfa667c2d7ee150909bd6114340e1c03a84d4f83db0f48d61c2c:1d4d18cae635bfa6:2026-11-12T19:40:42Z",
-        "signature": "vsk_sig:94e2bc3ea1f37bfeaebd0e4da5cc2805cda8eed104186f235b186eff8a93457790a5a4f4f9cfe94bd8bab6b676a393f3e21079887c2748a3d3e1c3cb7acc1501",
-        "slice_sha256_16": "1d4d18cae635bfa6",
-        "doc_sha256": "1d4d18cae635bfa667c2d7ee150909bd6114340e1c03a84d4f83db0f48d61c2c",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-SOC-004:f17e8815d18b6dc83375dfe70b71ae113c0cb317867d52058160657703a0604b:db3d5fe7c2a1ba3bf52cbd24044100e20e8cf4640951ecdf2d901b85e9a10838:2c0ba04dcd0795ee:2026-11-14T19:31:09Z",
+        "signature": "vsk_sig:eb40fc4dd37ac4973b80700c6a813030a3a1d3d279c6db426b5cc2c36ea2b44bdd2b6a4475a62799bcace5b3bd9223af6604ea465b2c699cd970bc6fb38c9d00",
+        "slice_sha256_16": "2c0ba04dcd0795ee",
+        "doc_sha256": "db3d5fe7c2a1ba3bf52cbd24044100e20e8cf4640951ecdf2d901b85e9a10838",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:42Z",
-        "tree_hash": "3d135cf23b04f26021cfffa6f46f671e363bfe006c289997ffa5e3c18bcd8286",
-        "log_index": 60,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:09Z",
+        "tree_hash": "d04e0c9cfb74c1d453770bfc217b7aa44db96921fa1384fc584bf83821c84e02",
+        "log_index": 568,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -381,27 +444,34 @@
       ],
       "canon_anchor": {
         "archival_id": 476693,
-        "title": "《规训与惩罚：监狱的诞生》",
-        "author": "福柯",
-        "year": "2011",
-        "chapter_anchor": "Foundational Monograph & Anchor Chapter",
+        "title": "Surveiller et punir: Naissance de la prison (规训与惩罚)",
+        "author": "Michel Foucault",
+        "year": "1975",
+        "chapter_anchor": "第三部分：规训 · 第三章：全景敞视主义",
         "canon_sha256": "1f5cc8bda0ff314a20382b1602ea269325491d8f3c1d8e613f75c9b4f7b19afd",
-        "verbatim_excerpt": "全景敞视机制的主要效果在于：在被监视者身上造成一种有意识的、持久的可视状态，从而确保权力能够自动发挥其效能，哪怕监视者此刻不在塔内。"
+        "verbatim_excerpt": "在另一端是全景敞视主义的规训一机制：一种通过使权力运作变得更轻便、迅速、有效来改善权力运作的功能机制，一种为了实现某种社会而进行巧妙强制的设计",
+        "char_offset": [
+          140210,
+          140689
+        ],
+        "raw_sha16": "7c2d7deed358055a",
+        "chunk_sha16": "d8447eeccabaa432",
+        "anchor_score": 1.0
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_805e19467fbaabe0",
+        "receipt_id": "vsk_rcpt_d7f6bc548e303146",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-SOC-005:1f5cc8bda0ff314a20382b1602ea269325491d8f3c1d8e613f75c9b4f7b19afd:e78b6ba51591506617debea827045b5ae8b391583c6bf8e78cc19e6915929635:e78b6ba515915066:2026-11-12T19:40:42Z",
-        "signature": "vsk_sig:cb47ec0ac71e2241b8798859521da7a0b1f3c30e25a3544a5a98ddbc6245749ff4edcace84481e9f4e60acb4c4ba08d49e0299fb51cd199a55186930f64f2e07",
-        "slice_sha256_16": "e78b6ba515915066",
-        "doc_sha256": "e78b6ba51591506617debea827045b5ae8b391583c6bf8e78cc19e6915929635",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-SOC-005:1f5cc8bda0ff314a20382b1602ea269325491d8f3c1d8e613f75c9b4f7b19afd:9225570de5880e8a783c4d052a97af21b95e4758927529737b71f87f2d2f4156:d8447eeccabaa432:2026-11-14T19:31:09Z",
+        "signature": "vsk_sig:7fdf98cd355515b427a5deb03685f321bd7efc2ebc8e7d6ebe05310e37e5d8169a76c3f286b7dee155c5dab6c92a8c4ffcbf5228ddf9322b5214ee43f87f7b01",
+        "slice_sha256_16": "d8447eeccabaa432",
+        "doc_sha256": "9225570de5880e8a783c4d052a97af21b95e4758927529737b71f87f2d2f4156",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:42Z",
-        "tree_hash": "e7e699f39479077461ca679024d93671b664b95aa38c327ab54b92064ba5d4ba",
-        "log_index": 61,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:09Z",
+        "tree_hash": "fa0ceedf356be9ac001965ce2a0977b84b4d69c7b22cb8f302d32816213a0756",
+        "log_index": 569,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -421,27 +491,34 @@
       ],
       "canon_anchor": {
         "archival_id": 28419,
-        "title": "《利维坦》 (Leviathan)",
-        "author": "霍布斯",
-        "year": "2018",
-        "chapter_anchor": "Foundational Monograph & Anchor Chapter",
+        "title": "Leviathan (利维坦)",
+        "author": "Thomas Hobbes",
+        "year": "1651",
+        "chapter_anchor": "Part I: Of Man · Chapter XIII: Of the Natural Condition of Mankind",
         "canon_sha256": "75d9500cc523e78774d7eb7dc35cfba7eb4cdcc4aaa422efdfb73f3a12f2d4c7",
-        "verbatim_excerpt": "在没有一个共同权力使大家慑服的时候，人们便处在所谓战争状态之下。这种战争是每一个人对每一个人的战争；人们的生活孤独、贫穷、卑鄙、残忍且短寿。"
+        "verbatim_excerpt": "All which instructions of natural reason may be comprehended under one name of fidelity, which is a branch of natural justice.",
+        "char_offset": [
+          424547,
+          425128
+        ],
+        "raw_sha16": "c57ba7d11c49b29b",
+        "chunk_sha16": "54e2b52faba4a8f0",
+        "anchor_score": 0.95
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_5562070f0295de03",
+        "receipt_id": "vsk_rcpt_4f86b9d082775396",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-POL-001:75d9500cc523e78774d7eb7dc35cfba7eb4cdcc4aaa422efdfb73f3a12f2d4c7:217bd13e037c6a5b40151155b0c5998511c0383b164ce7c25b2265e744bb6eda:217bd13e037c6a5b:2026-11-12T19:40:42Z",
-        "signature": "vsk_sig:76d5bc587dbea128185466afa4bf0e1d87f8cd66613e0e2ed3ad305643662c456b68e2d5e7c78bf14c3a2e4b0a79918c527db7c58e4ee936cc30662a7545e404",
-        "slice_sha256_16": "217bd13e037c6a5b",
-        "doc_sha256": "217bd13e037c6a5b40151155b0c5998511c0383b164ce7c25b2265e744bb6eda",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-POL-001:75d9500cc523e78774d7eb7dc35cfba7eb4cdcc4aaa422efdfb73f3a12f2d4c7:7968216ae186f5db21eb6d992dbbfa7fa7ceda8c37b48079d644fc65b9b95e75:54e2b52faba4a8f0:2026-11-14T19:31:11Z",
+        "signature": "vsk_sig:33adda432d8a9ef712ca17e2d7310607c6ee0ac566877fdafabfd61dd998c475c12a68e96465bce8aa78c5336ca946f04d66c5c8b49e940f8af1fce8f5b0c70f",
+        "slice_sha256_16": "54e2b52faba4a8f0",
+        "doc_sha256": "7968216ae186f5db21eb6d992dbbfa7fa7ceda8c37b48079d644fc65b9b95e75",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:42Z",
-        "tree_hash": "09a515b9da35d8226a5d075c232823e4b5344f634a548648562b3325b3df0042",
-        "log_index": 62,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:11Z",
+        "tree_hash": "cfb9ad16ffb7bb44f23fadfdfcddc3980fd72d56935216931751adafd9e90d4a",
+        "log_index": 570,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -461,27 +538,34 @@
       ],
       "canon_anchor": {
         "archival_id": 560467,
-        "title": "政治的概念",
-        "author": "[德]卡尔·施米特",
-        "year": "2019",
-        "chapter_anchor": "[施米特原典研读] 敌友划分、主权决断与政治神学概念",
+        "title": "Der Begriff des Politischen (政治的概念)",
+        "author": "Carl Schmitt",
+        "year": "1932",
+        "chapter_anchor": "政治的概念 · 第二节：朋友与敌人的划分",
         "canon_sha256": "bfbd79347ed1b4a1d1bb230b97534706f7235071b19dc117ab6946005dfea6ee",
-        "verbatim_excerpt": "政治的划分就是敌友的划分。政治敌人不需要在道德上是邪恶的，在审美上是丑陋的，或者在经济上是有害的；但他就是存在意义上的他者和异己。"
+        "verbatim_excerpt": "这样一来，战争就被认为构成了人类“绝对的和最后的战争",
+        "char_offset": [
+          19993,
+          20473
+        ],
+        "raw_sha16": "7d19b4b43f1b0f98",
+        "chunk_sha16": "0199e1cea2b66d07",
+        "anchor_score": 0.75
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_a57b7eb620bcb4f8",
+        "receipt_id": "vsk_rcpt_6d2f63f5e07f5e8c",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-POL-002:bfbd79347ed1b4a1d1bb230b97534706f7235071b19dc117ab6946005dfea6ee:c3710b9178b56e8c7462622fe5ef647fac88e1c66028e1e2b772e7170305cfd0:c3710b9178b56e8c:2026-11-12T19:40:42Z",
-        "signature": "vsk_sig:be0f845ed36e8b6c1423462242f82bed8888c958c987511171bd28d10256a5d3932d03881936c4f74f86978abf7d5c2ebc5667d4d90d43e37b22a81e00d2890f",
-        "slice_sha256_16": "c3710b9178b56e8c",
-        "doc_sha256": "c3710b9178b56e8c7462622fe5ef647fac88e1c66028e1e2b772e7170305cfd0",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-POL-002:bfbd79347ed1b4a1d1bb230b97534706f7235071b19dc117ab6946005dfea6ee:49e4bc35f1b36d7aeaf26a3bdcaa9552c2544b4b6e270d9051b22755245d3216:0199e1cea2b66d07:2026-11-14T19:31:12Z",
+        "signature": "vsk_sig:7859a1851884a4bd9824e1cf55a9394dd54e28ed3cb79ccd9aa6441d267a5d07a0da8ab66961ef1953ab23b5180ff5cc2879914a3106b8ed980b06a705ea220a",
+        "slice_sha256_16": "0199e1cea2b66d07",
+        "doc_sha256": "49e4bc35f1b36d7aeaf26a3bdcaa9552c2544b4b6e270d9051b22755245d3216",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:42Z",
-        "tree_hash": "bb8aee825df21b448d42a79908a72192af12ccd209db2fb6a4f207768fa24952",
-        "log_index": 63,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:12Z",
+        "tree_hash": "caa7b234b80435429cd60772f9e0b0a13686ece3e5c63c9e14acd286e2ab4f4f",
+        "log_index": 571,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -502,26 +586,33 @@
       "canon_anchor": {
         "archival_id": 588922,
         "title": "Eichmann in Jerusalem: A Report on the Banality of Evil",
-        "author": "Arendt, Hannah",
-        "year": "1965",
-        "chapter_anchor": "原典实物核心章节",
+        "author": "Hannah Arendt",
+        "year": "1963",
+        "chapter_anchor": "Chapter VIII: Duties of a Law-Abiding Citizen",
         "canon_sha256": "2637daddfc2059f23888eaf7586dacc811d930ca0d877924681e4940f5ca7561",
-        "verbatim_excerpt": "平庸之恶的麻烦就在于：有太多像艾希曼这样的人，他们既非变态，也非狂热，他们曾是并且现在依旧是极其恐怖地正常。这种正常比所有暴行都更为可怕。"
+        "verbatim_excerpt": "The war, however, between these opposed readings of the meaning of the banality of evil was truly being fought byarmies that were clashing in the dark of night.",
+        "char_offset": [
+          49206,
+          49977
+        ],
+        "raw_sha16": "4049ec484deec3fa",
+        "chunk_sha16": "634fe538979905eb",
+        "anchor_score": 0.7
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_b233bfc14d0fb0dd",
+        "receipt_id": "vsk_rcpt_853982e668d31746",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-POL-003:2637daddfc2059f23888eaf7586dacc811d930ca0d877924681e4940f5ca7561:c1ea195ed959aedb2328a1c1b5509a3488a339ce4e3b5b713a6d8a00ad59a3a9:c1ea195ed959aedb:2026-11-12T19:40:42Z",
-        "signature": "vsk_sig:0a281e4bcef74d0169774bb141320910736f23e08584f1b8a8c76b4fe485fc48192f11712556ccafb0bceb3089343536a009d2e743247a11954a897985fc2a06",
-        "slice_sha256_16": "c1ea195ed959aedb",
-        "doc_sha256": "c1ea195ed959aedb2328a1c1b5509a3488a339ce4e3b5b713a6d8a00ad59a3a9",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-POL-003:2637daddfc2059f23888eaf7586dacc811d930ca0d877924681e4940f5ca7561:00b9fc66be170369fea587166bc52bf311b6c9690ecbdbade60eee979be50d1f:634fe538979905eb:2026-11-14T19:31:13Z",
+        "signature": "vsk_sig:17a7bedb102e365465ceac9c2ef653987899f07bcafc96798a9c52e2b2e0ba0ab9e2bff48ac4545fbd9121407f3f34b1e1c2d1c44e668f50bf9e7ac9dad91b06",
+        "slice_sha256_16": "634fe538979905eb",
+        "doc_sha256": "00b9fc66be170369fea587166bc52bf311b6c9690ecbdbade60eee979be50d1f",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:42Z",
-        "tree_hash": "dc24b664ffc6a07938354eeb43585be6ef519175ece9eab72dd2d2432e250b4c",
-        "log_index": 64,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:13Z",
+        "tree_hash": "e1073c0c099061f8682cb0b24273e548dc362b3b2bf75a49dfb3864a0d140d5d",
+        "log_index": 572,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -540,28 +631,35 @@
         "波考克剑桥学派共和主义重释：指出《李维史陀论》展现了马基雅维利的公民共和主义面孔，强调公民参与与制度平衡对抵抗腐化的核心意义。"
       ],
       "canon_anchor": {
-        "archival_id": 40723,
-        "title": "Discourses on Livy",
-        "author": "Machiavelli, Niccolò",
-        "year": "1998",
-        "chapter_anchor": "原典实物核心章节",
-        "canon_sha256": "668fe0077de28a6055b30438004cbcab245ca9eba98b7a5ccb2a4375d9ab8a19",
-        "verbatim_excerpt": "君主必须懂得怎样善于运用野兽的方法，他应当同时效法狐狸与狮子。因为狮子不能防御陷阱，而狐狸不能抗拒豺狼。所以必须是狐狸以识别陷阱，同时是狮子以威慑豺狼。"
+        "archival_id": 461440,
+        "title": "Il Principe (君主论)",
+        "author": "Niccolò Machiavelli",
+        "year": "1532",
+        "chapter_anchor": "Chapter XXV: How Much Fortune Can Do in Human Affairs",
+        "canon_sha256": "336293bb75074bcd5214c3e9c4cb987dd252d1d209b08264f392c3e08478a55d",
+        "verbatim_excerpt": "Virtue against fury shall advance the fight,",
+        "char_offset": [
+          198125,
+          198620
+        ],
+        "raw_sha16": "818430969f4c24d1",
+        "chunk_sha16": "360520c7545bdc79",
+        "anchor_score": 0.35
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_958d00412c6e9a7c",
+        "receipt_id": "vsk_rcpt_3f1c1f958719901d",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-POL-004:668fe0077de28a6055b30438004cbcab245ca9eba98b7a5ccb2a4375d9ab8a19:050c640ef77a0281735e339f1482be030ee58603f31f835f474ab09660c7e3ef:050c640ef77a0281:2026-11-12T19:40:42Z",
-        "signature": "vsk_sig:b215ed3ef3d2e1e06c69890848bfad3614f5ed21cda48dc398cafe0c18b9a05e7433be0d1a38dffb3f68a5eb40ed3adb6f61fabe398ddf0cd7ac429223b9930c",
-        "slice_sha256_16": "050c640ef77a0281",
-        "doc_sha256": "050c640ef77a0281735e339f1482be030ee58603f31f835f474ab09660c7e3ef",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-POL-004:336293bb75074bcd5214c3e9c4cb987dd252d1d209b08264f392c3e08478a55d:8a7e9bdbd69e0e26d9ed5df3503090d1cb84624ec380e8cddb77758fd4d9ab7e:360520c7545bdc79:2026-11-14T19:31:14Z",
+        "signature": "vsk_sig:21b8ad9feabfa300bcb2a5cf7ee763736271cb1fd550f75e83b6e762b0d4babc04d6e7ae16d947a5f5128c5eeef7b1a0ab240d0a44a724276cd8adf08e274801",
+        "slice_sha256_16": "360520c7545bdc79",
+        "doc_sha256": "8a7e9bdbd69e0e26d9ed5df3503090d1cb84624ec380e8cddb77758fd4d9ab7e",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:42Z",
-        "tree_hash": "d2cbeb73ef07f4cc82c41115e91f7f7b5dd718f1422841bc795dbec143a3d213",
-        "log_index": 65,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:14Z",
+        "tree_hash": "7fdc26eb90a851c947a93a42986c40eaf3c5fb218c17e53d9027360fbffbe737",
+        "log_index": 573,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -580,28 +678,35 @@
         "温特建构主义挑战：提出'无政府状态是国家造就的'（Anarchy is what states make of it），强调国际认同与社会化互动决定了无政府文化的霍布斯式、洛克式或康德式走向。"
       ],
       "canon_anchor": {
-        "archival_id": 444878,
-        "title": "西方政治思想史",
-        "author": "唐士其",
-        "year": "2008",
-        "chapter_anchor": "[西方政治思想通史精读] 政治价值谱系与政制设计批判: 肯尼思·沃尔兹国际政治理论：结构现实主义与两极稳定公理",
-        "canon_sha256": "c208b0734416cfb3eacfd30cb80e69aee7c2524dcacce4fe18f8ae5005b6841d",
-        "verbatim_excerpt": "无政府状态并不意味着混乱不堪，它指的是缺乏中央强制统治权威。在自救体系中，每个单元必须把自身的所有精力置于求生自助的根本前提之上。"
+        "archival_id": 477798,
+        "title": "The Tragedy of Great Power Politics (大国政治的悲剧)",
+        "author": "John Mearsheimer",
+        "year": "2001",
+        "chapter_anchor": "第二章：无政府状态与权力争夺",
+        "canon_sha256": "575d6ad763a050963ecb7f22e1de22ed561b806d73217007f982fccd9039786b",
+        "verbatim_excerpt": "现实主义的挑战者——制度主义、建构主义等其他国际关系理论流派——在修正“无政府状态”假定和“国内—国际”二分法，然而本质上并未动摇其逻辑，而是国际关系不完全是西方基督教世界内部关系的折射及西方无法主导世界的反映，但毕竟国际社会迄今未走出西方世界或西方化世界的影子",
+        "char_offset": [
+          2562,
+          3134
+        ],
+        "raw_sha16": "7ebf1ceba58efa49",
+        "chunk_sha16": "5bfe62beb7ebb367",
+        "anchor_score": 1.0
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_d99fa7daceea1ddb",
+        "receipt_id": "vsk_rcpt_f399e5da2f49a147",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-POL-005:c208b0734416cfb3eacfd30cb80e69aee7c2524dcacce4fe18f8ae5005b6841d:6ac1069526bc287677036c64571c580445b5ed982d03b85c113ff7ea06512f82:6ac1069526bc2876:2026-11-12T19:40:42Z",
-        "signature": "vsk_sig:873adc8ae777f707c8ec562f30735dacdf3ae183043200a9f028671a5b35744fdea8f7108f6b9cd6a2e4d85c1e2d497808cbbd154a63daa513a137acc669790f",
-        "slice_sha256_16": "6ac1069526bc2876",
-        "doc_sha256": "6ac1069526bc287677036c64571c580445b5ed982d03b85c113ff7ea06512f82",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-POL-005:575d6ad763a050963ecb7f22e1de22ed561b806d73217007f982fccd9039786b:20e5b059e0a4269f5148ad440b7793e66c13df8824e39d4ee0d94955279ce232:5bfe62beb7ebb367:2026-11-14T19:31:15Z",
+        "signature": "vsk_sig:f46cdc80ab3a5467fc6ddd674ca31ed58f66089f0e1478acc2b319e03af5e0c54fc5bd4c55061ecefc19b129cab6bde9dfd51e17f5e1c28fe4b8a765610e5d02",
+        "slice_sha256_16": "5bfe62beb7ebb367",
+        "doc_sha256": "20e5b059e0a4269f5148ad440b7793e66c13df8824e39d4ee0d94955279ce232",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:42Z",
-        "tree_hash": "0779c63c733801fce125ce39f4eb3dfd42280daf6ecb81acccb343653e973d7e",
-        "log_index": 66,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:15Z",
+        "tree_hash": "1e996ee968e9fcc18682e913aabfb924b09ae7134898db51f561d4afc203f1bf",
+        "log_index": 574,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -626,22 +731,29 @@
         "year": "1776",
         "chapter_anchor": "Book IV: Of Systems of Political Economy · Chapter II",
         "canon_sha256": "544259c17790926ab87cb4da5768d61715de3216359582f74679970f17fdbe47",
-        "verbatim_excerpt": "我们每天所需的食物和饮料，不是出自屠户、酿酒家或烙面师的恩惠，而是出于他们自利的打算。他受一只看不见的手的指导，去尽力达到一个并非他本意想要达到的目的。"
+        "verbatim_excerpt": "As it is the power of exchanging that gives occasion to the division of labour, so the extent of this division must always be limited by the extent of that power, or, in other words, by the extent of the market.",
+        "char_offset": [
+          116474,
+          117013
+        ],
+        "raw_sha16": "e7d91be1cbc9df03",
+        "chunk_sha16": "ceee70730bb6d3bc",
+        "anchor_score": 0.65
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_3afdaa4212787fc9",
+        "receipt_id": "vsk_rcpt_49d7ed65f13ba2aa",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-ECON-001:544259c17790926ab87cb4da5768d61715de3216359582f74679970f17fdbe47:46903a5542519f69c1ea21b05f30961f6528127ad7679dee112d5c460f4cb508:46903a5542519f69:2026-11-12T19:40:42Z",
-        "signature": "vsk_sig:f385c63646728bff913b7be2124899eda260a9412886145693c16177c3d907234d94f0dcbda44e01c48425d0200e604e59b43b6253f1c6edb3ea2c5da49e7704",
-        "slice_sha256_16": "46903a5542519f69",
-        "doc_sha256": "46903a5542519f69c1ea21b05f30961f6528127ad7679dee112d5c460f4cb508",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-ECON-001:544259c17790926ab87cb4da5768d61715de3216359582f74679970f17fdbe47:731044ed9a5112a1d6cf44256a3a50374408921d428f15c93f06bd848ca8da79:ceee70730bb6d3bc:2026-11-14T19:31:19Z",
+        "signature": "vsk_sig:959c13dffa007325d05e34b3d1ddf9b1abad6ec7255d45225b4f6a34b2d2c02b61285e3ab2e3437b432570310627b1b91f281f0f9ad3de5ff4eafc2cf374ea01",
+        "slice_sha256_16": "ceee70730bb6d3bc",
+        "doc_sha256": "731044ed9a5112a1d6cf44256a3a50374408921d428f15c93f06bd848ca8da79",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:42Z",
-        "tree_hash": "1791aa72903b4b1b13cbc1731c573becb9c10581c5c69a5711828fe559037fed",
-        "log_index": 67,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:19Z",
+        "tree_hash": "6cba4620f28b66449383143a61df4f6300da127decbb6fe04e67c2989302e35b",
+        "log_index": 575,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -660,28 +772,35 @@
         "明斯基金融不稳定性假说：从内生货币视角发展凯恩斯理论，揭示平稳繁荣期必然诱发投机与庞氏融资，走向'明斯基时刻'崩溃。"
       ],
       "canon_anchor": {
-        "archival_id": 292541,
-        "title": "Keynes Effective Demand & Multiplier.",
-        "author": "Updike, John",
-        "year": "1988",
-        "chapter_anchor": "CITATION_CANON ｜ 源站著录（citation_mla）所指的该条目主题原典",
-        "canon_sha256": "9bd41dc62ed16f1d11773f8081add8662e304eded2d21b824a3c4f5398fb69cd",
-        "verbatim_excerpt": "当就业量增加时，总消费量虽亦增加，但不如收入增加之多。因此，除非投资增加以填补这一差额，否则有效需求就会不足，从而导致生产萎缩与失业。"
+        "archival_id": 440151,
+        "title": "The General Theory of Employment, Interest and Money (就业、利息和货币通论)",
+        "author": "John Maynard Keynes",
+        "year": "1936",
+        "chapter_anchor": "第三篇：消费倾向 · 第八章：消费倾向的客观因素",
+        "canon_sha256": "4ab8eaf0575bf93aad7a0eb3d5f0e4b70424a157752755cc81e5f9c3c51af0f6",
+        "verbatim_excerpt": "因为他未能清楚地解释（只能诉诸日常观察到的事实）有效需求如何以及为什么会不足或者过度，也未能提出过另外的思想架构",
+        "char_offset": [
+          46778,
+          47275
+        ],
+        "raw_sha16": "bea0751a48209769",
+        "chunk_sha16": "fa78c9b080391cc0",
+        "anchor_score": 1.0
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_9eb3f852f84b76c4",
+        "receipt_id": "vsk_rcpt_7a7f45610a472110",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-ECON-002:9bd41dc62ed16f1d11773f8081add8662e304eded2d21b824a3c4f5398fb69cd:4b1ea8f0c92036fa807bfd85a9571c4dfd623f6b70155c95d6720b1c890b26e4:4b1ea8f0c92036fa:2026-11-12T19:40:42Z",
-        "signature": "vsk_sig:de20103ab5a90e78c9d7cc6cda6b7fa4bee913f13a5bf3e2132e40e635b92b70eb2218601e242d3d17a2d1bbcd64d651b25b182d390f7ba6ca22530d07a95304",
-        "slice_sha256_16": "4b1ea8f0c92036fa",
-        "doc_sha256": "4b1ea8f0c92036fa807bfd85a9571c4dfd623f6b70155c95d6720b1c890b26e4",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-ECON-002:4ab8eaf0575bf93aad7a0eb3d5f0e4b70424a157752755cc81e5f9c3c51af0f6:d6f12d6de778948cc2f89fb9d3e4911603622e06b0da46d95287b61a8640fc83:fa78c9b080391cc0:2026-11-14T19:31:20Z",
+        "signature": "vsk_sig:9c5c96ab7d4a2f3931622c2b0ac04983be19740e108cd3c9ee946af1b69678555849ea59fc5c1e7141d64cb495a785832d738e18c62ee7c18585989fdbf85e01",
+        "slice_sha256_16": "fa78c9b080391cc0",
+        "doc_sha256": "d6f12d6de778948cc2f89fb9d3e4911603622e06b0da46d95287b61a8640fc83",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:42Z",
-        "tree_hash": "48d6374b05f480cfeb6a0d03cf69b659c34cedcc8580505b2329970b84aa51d3",
-        "log_index": 68,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:20Z",
+        "tree_hash": "f6ac067d5232ecc025c1feaa93e22947f9cf4c0d6249da1fe8105e8063fcda60",
+        "log_index": 576,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -700,28 +819,35 @@
         "斯密德与演化经济学：吸纳哈耶克的自发演化思想，但强调路径依赖与技术锁定可能导致自发秩序锁定于低效劣质均衡。"
       ],
       "canon_anchor": {
-        "archival_id": 44165,
-        "title": "Spontaneous Order & Knowledge Problem.",
-        "author": "Berger, John",
-        "year": "2011",
-        "chapter_anchor": "CITATION_CANON ｜ 源站著录（citation_mla）所指的该条目主题原典",
-        "canon_sha256": "fc919ad33344efff9f2cee4923f1a512ec768384c0795d95e26770f53b1ab130",
-        "verbatim_excerpt": "价格体系的奇妙之处正在于：在没有中央指挥的前提下，任何单个行动者只需获悉极少数关键信息，就能自发地与全社会上亿人的经济决策保持精密协调。"
+        "archival_id": 71005,
+        "title": "The Road to Serfdom (通往奴役之路)",
+        "author": "Friedrich A. Hayek",
+        "year": "1944",
+        "chapter_anchor": "第六章：规划与法治 - Planning and the Rule of Law",
+        "canon_sha256": "f3ad3ec8488917cdd7d3124e3f4187ddd00a98b4038362acaf66160b31f97eec",
+        "verbatim_excerpt": "While every law restricts individual freedom to some extent by altering the means which people may use in the pursuit of their aims, under the Rule of Law the government is prevented from stultifying individual efforts by ad hoc action.",
+        "char_offset": [
+          432394,
+          432869
+        ],
+        "raw_sha16": "dffb345bb8011952",
+        "chunk_sha16": "2468e571e3c4c3c0",
+        "anchor_score": 1.0
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_e76f560bb837f150",
+        "receipt_id": "vsk_rcpt_bf10ff9b25edd205",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-ECON-003:fc919ad33344efff9f2cee4923f1a512ec768384c0795d95e26770f53b1ab130:34331ae9b5bda03734dedf3b97cd3886b9eb2f6a1fbec616f169dbd6a9ddc596:34331ae9b5bda037:2026-11-12T19:40:43Z",
-        "signature": "vsk_sig:3bf33591cd9edf84dc834821a9b5c298b315875d1d5087356f726a83118d3a4c9157bb5fc3b13400ccd3f9f66ddbed26ccda564230f34bbe4c35bfb037e9c909",
-        "slice_sha256_16": "34331ae9b5bda037",
-        "doc_sha256": "34331ae9b5bda03734dedf3b97cd3886b9eb2f6a1fbec616f169dbd6a9ddc596",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-ECON-003:f3ad3ec8488917cdd7d3124e3f4187ddd00a98b4038362acaf66160b31f97eec:bd57c6ded55524da8d48c4621d9d755ee49c70ef59aa0a7e0bdf13590b928b51:2468e571e3c4c3c0:2026-11-14T19:31:22Z",
+        "signature": "vsk_sig:5ff8c7dac47e5a7fc366617ad2df19991eb099c02eb2d9c44e46e4a0e900eb09978c89e8f9616a2559246d82e0d817bbec3ac44e62ab225f58cf2ded4615a30c",
+        "slice_sha256_16": "2468e571e3c4c3c0",
+        "doc_sha256": "bd57c6ded55524da8d48c4621d9d755ee49c70ef59aa0a7e0bdf13590b928b51",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:43Z",
-        "tree_hash": "925c7d00a6ed5209785438d514a34da36f2d533c497fd3362969b7b28a9c4f22",
-        "log_index": 69,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:22Z",
+        "tree_hash": "e6239ef0d3b77433589b04d3cd63a67e527b95c27298d770b957506136d9d11d",
+        "log_index": 577,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -741,27 +867,34 @@
       ],
       "canon_anchor": {
         "archival_id": 77766,
-        "title": "經濟發展理論（創新之父熊彼得．百年經典重譯版）",
-        "author": "約瑟夫．熊彼得 (Joseph A. Schumpeter)",
-        "year": "2015",
-        "chapter_anchor": "原典实物核心章节",
+        "title": "The Theory of Economic Development (经济发展理论)",
+        "author": "Joseph A. Schumpeter",
+        "year": "1911",
+        "chapter_anchor": "第二章：经济发展的基本现象 · 企业家与创新",
         "canon_sha256": "bca251af0466d1847931e649c9b63f348dc3819c017bbc8dfeea9ecd4a4428ad",
-        "verbatim_excerpt": "开创新市场、新产品或新工业组织的过程，不断地从内部使旧的经济结构革命化，不断地破坏旧的，不断地创造新的。这个创造性破坏的过程就是资本主义的本质要素。"
+        "verbatim_excerpt": "許多企業組織的創新和商業組合的創新，都包括在這裡頭",
+        "char_offset": [
+          96807,
+          97268
+        ],
+        "raw_sha16": "2d17e2100e63a5ec",
+        "chunk_sha16": "091e5933d8027459",
+        "anchor_score": 0.9
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_739dfded29af321e",
+        "receipt_id": "vsk_rcpt_12a69f1a4bc0da76",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-ECON-004:bca251af0466d1847931e649c9b63f348dc3819c017bbc8dfeea9ecd4a4428ad:c9cd499b5da8060122b01bc7f65d68c68e66faa9387d0975df9a547a29d059b3:c9cd499b5da80601:2026-11-12T19:40:43Z",
-        "signature": "vsk_sig:7c410c4a5a460e072c0bf92e84abfa01a80aa787509f70b43d52b7ee10b1f6f54b81f9bbaf7a290ab16dd8fef8a591587300bf22bd4c722b083fd98ea7a16b0c",
-        "slice_sha256_16": "c9cd499b5da80601",
-        "doc_sha256": "c9cd499b5da8060122b01bc7f65d68c68e66faa9387d0975df9a547a29d059b3",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-ECON-004:bca251af0466d1847931e649c9b63f348dc3819c017bbc8dfeea9ecd4a4428ad:640558f05e883ffa26c480b5e46fe3c7c110fcd1235487d2e093c4a3e60380e1:091e5933d8027459:2026-11-14T19:31:22Z",
+        "signature": "vsk_sig:41c4cf9ea87b21dd7e7a846881c6f25818b32d75677f71ebefad33f3eca8b265ba6eae2de6221eed9628d48d4c9a15943d37da8819a0e4c619401dd879da6a0b",
+        "slice_sha256_16": "091e5933d8027459",
+        "doc_sha256": "640558f05e883ffa26c480b5e46fe3c7c110fcd1235487d2e093c4a3e60380e1",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:43Z",
-        "tree_hash": "1bba72a2b4e491fa8ace9ae5f43b36c9140ec768f900f3253466c53ee3c6c0fa",
-        "log_index": 70,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:22Z",
+        "tree_hash": "51b27499ed04386fb5b8b0a57ac5b5fdcb7c3f4582216581a6ccf327b4f1434b",
+        "log_index": 578,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -781,27 +914,34 @@
       ],
       "canon_anchor": {
         "archival_id": 626735,
-        "title": "The Principles of Political Economy and Taxation",
+        "title": "On the Principles of Political Economy and Taxation (政治经济学及赋税原理)",
         "author": "David Ricardo",
-        "year": "2016",
-        "chapter_anchor": "原典实物核心章节",
+        "year": "1817",
+        "chapter_anchor": "Chapter VII: On Foreign Trade · Comparative Advantage",
         "canon_sha256": "ab17aaf8574ac664c708df3cb8d7de050e7f573ad98ec38cf84678b91ee3b709",
-        "verbatim_excerpt": "在完全自由的商业体系下，每个国家自然会将其资本和劳动投入到对自己最有利的用途上。这种对个体利益的追求与全社会的普遍福利最为和谐地结合在一起。"
+        "verbatim_excerpt": "This, however, is only a seeming advantage to Portugal, for the quantity of cloth and wine together produced in that country would be diminished, while the quantity produced in England would be increased.",
+        "char_offset": [
+          222728,
+          223267
+        ],
+        "raw_sha16": "9838324cc9df1f69",
+        "chunk_sha16": "b72e12e424ddb61e",
+        "anchor_score": 0.5
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_fbaf471443627abe",
+        "receipt_id": "vsk_rcpt_80dfc76808c16c07",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-ECON-005:ab17aaf8574ac664c708df3cb8d7de050e7f573ad98ec38cf84678b91ee3b709:ec519376f9b66a03822e84bdd7a0584d17350fc7a22c383736e1028271fd2260:ec519376f9b66a03:2026-11-12T19:40:43Z",
-        "signature": "vsk_sig:2a0c9026459e13176989104afb05a533a9daa40365415d4cec87f51a5e842730fed85bc336a46881eca4fd6b0025127fbcbe69c66b7cdbcc1957e4b25306c605",
-        "slice_sha256_16": "ec519376f9b66a03",
-        "doc_sha256": "ec519376f9b66a03822e84bdd7a0584d17350fc7a22c383736e1028271fd2260",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-ECON-005:ab17aaf8574ac664c708df3cb8d7de050e7f573ad98ec38cf84678b91ee3b709:2fa953beda6af3534c0560d4e03eb44b816e64265d481583365d3df3670fe771:b72e12e424ddb61e:2026-11-14T19:31:24Z",
+        "signature": "vsk_sig:c83bf841a98133730f32f1b523d1f0f698c5ce3472e22e872e12159236078552de845f2bc0de5b9521e4cf1097b71bf533d1738e96d8827cc566cb739717460d",
+        "slice_sha256_16": "b72e12e424ddb61e",
+        "doc_sha256": "2fa953beda6af3534c0560d4e03eb44b816e64265d481583365d3df3670fe771",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:43Z",
-        "tree_hash": "520c395b83b3181a05c3100f757f60957b356c3ac8f544bc0e7e7e95c399d173",
-        "log_index": 71,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:24Z",
+        "tree_hash": "45ded1d4b9dbb5cae8c8cf161c411c8e726d2a7db88f27c3fe919622d99a045b",
+        "log_index": 579,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -820,28 +960,35 @@
         "哈特承认规则替代：用社会经验事实上的二级承认规则（Rule of Recognition）取代凯尔森超验先验的基础规范假设。"
       ],
       "canon_anchor": {
-        "archival_id": 10367,
-        "title": "《Justice Corrupted》",
-        "author": "Cruz, Ted",
-        "year": "2010",
-        "chapter_anchor": "法学总论与法制史核心章",
-        "canon_sha256": "c0f98205c782f732322f0c7928a625b15feebb111ad68572052aa2495699c84b",
-        "verbatim_excerpt": "基础规范是一切实在法效力的终极假设。它是整个法律秩序的共同源泉，正是由于它的预设，由它所派生出的所有规范才具有相互关联的规范效力。"
+        "archival_id": 319109,
+        "title": "Reine Rechtslehre (纯粹法学说)",
+        "author": "Hans Kelsen",
+        "year": "1934",
+        "chapter_anchor": "第五章：法律动态与基础规范",
+        "canon_sha256": "c742c0f0ed4643598a0fa9c850ed035bd46c4dd969e8de1b22e64f5a21756b9b",
+        "verbatim_excerpt": "V Dinâmica jurídica 1.      O fundamento de validade de uma ordem normativa: a norma fundamental a)      Sentido da",
+        "char_offset": [
+          525406,
+          525987
+        ],
+        "raw_sha16": "7e435eb950ebc639",
+        "chunk_sha16": "558ea632d32d6b4d",
+        "anchor_score": 0.5
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_38192c38a05a2924",
+        "receipt_id": "vsk_rcpt_9a543d38033a17f0",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-LAW-001:c0f98205c782f732322f0c7928a625b15feebb111ad68572052aa2495699c84b:4b431e03839167d4c1de6cd1b1c45e74f972393991ad55006ed21a4e7871386d:4b431e03839167d4:2026-11-12T19:40:43Z",
-        "signature": "vsk_sig:b758c103e389e265be7d89400568c5c19e5229ad62d9beff21e0fd9c8be7772637573a0a8131fa2f72e752470ff8e3c33f0c8a9690c74b9618cdad6a39218e09",
-        "slice_sha256_16": "4b431e03839167d4",
-        "doc_sha256": "4b431e03839167d4c1de6cd1b1c45e74f972393991ad55006ed21a4e7871386d",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-LAW-001:c742c0f0ed4643598a0fa9c850ed035bd46c4dd969e8de1b22e64f5a21756b9b:59036e067a8417c0485cf8427b72824107179575368ec69cddb4a00dd87ed8a3:558ea632d32d6b4d:2026-11-14T19:31:25Z",
+        "signature": "vsk_sig:265aa5dc487ae328d812279bc791200c9b8dda02d0acbcf20243592cf1c2cba9aeb46c925475a8d20d3fce17f064ddc18fd435a06c0906f6ed77c651fb9d4901",
+        "slice_sha256_16": "558ea632d32d6b4d",
+        "doc_sha256": "59036e067a8417c0485cf8427b72824107179575368ec69cddb4a00dd87ed8a3",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:43Z",
-        "tree_hash": "66de32e9dee949a1d467ac180f13baad7d5bb3a3a375f57801d95f20286c3eaa",
-        "log_index": 72,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:25Z",
+        "tree_hash": "104bd1ef94b1dfaf69fcf2d6ee2e2cad42c562542df405d4b480b620de48ac25",
+        "log_index": 580,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -860,28 +1007,35 @@
         "拉兹排他性法律实证主义：坚持权威源泉命题，主张法律的认定必须完全依据社会渊源，不依赖任何道德论证。"
       ],
       "canon_anchor": {
-        "archival_id": 91091,
-        "title": "La loi naturelle et les droits de l’homme 自然法和人權",
-        "author": "Manent, Pierre",
-        "year": "典藏",
-        "chapter_anchor": "《La loi naturelle et les droits de l’homme 自然法和人權》核心章卷同轴义理对勘",
-        "canon_sha256": "38026ee6d13ea98fb928924465e8aeb5b4189c9ad71d6a0274f1132f30488276",
-        "verbatim_excerpt": "法律体系的根基由第一性义务规则与第二性授权规则的有机结合所构成。承认规则确定了辨识哪些规则属于本法律体系有效成员的终极权威标准。"
+        "archival_id": 169911,
+        "title": "The Oxford Handbook of Jurisprudence (牛津法理学: 承认规则)",
+        "author": "H.L.A. Hart",
+        "year": "2002",
+        "chapter_anchor": "Chapter 1: Legal Positivism and the Rule of Recognition",
+        "canon_sha256": "70f52ba008cd7c16d7b9e14367dfa988f7bbe6910a807f697ce0caf52fe3992f",
+        "verbatim_excerpt": "As we have seen, Hart believes a legal system comes into existence when (1) officials take the internal point of view towards a conventional rule of recognition; and (2) citizens general y obey the laws valid under the rule of recognition.",
+        "char_offset": [
+          516582,
+          517160
+        ],
+        "raw_sha16": "524ad14fb0a5c15c",
+        "chunk_sha16": "746bde24eda65ae3",
+        "anchor_score": 1.0
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_de30f936e87979c3",
+        "receipt_id": "vsk_rcpt_f7151dcdaaf6b5ca",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-LAW-002:38026ee6d13ea98fb928924465e8aeb5b4189c9ad71d6a0274f1132f30488276:9719c7755dd26e7c715c9a56f1bcd0738f5b9256f1edb2ccc39759e68e08d8b4:9719c7755dd26e7c:2026-11-12T19:40:43Z",
-        "signature": "vsk_sig:19dc761fc65df3f0561123dccf5ef0e5ba060dabdf28b5efcf4383137729f8e17276fb76fbad0fafc198f40244eae915df5b27de389a6064de4aa51346aec807",
-        "slice_sha256_16": "9719c7755dd26e7c",
-        "doc_sha256": "9719c7755dd26e7c715c9a56f1bcd0738f5b9256f1edb2ccc39759e68e08d8b4",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-LAW-002:70f52ba008cd7c16d7b9e14367dfa988f7bbe6910a807f697ce0caf52fe3992f:34117a090098b1f6801a7d4460cf58080f72dae9b71e0a9890d5a78d3fa8f0da:746bde24eda65ae3:2026-11-14T19:31:33Z",
+        "signature": "vsk_sig:fbc8fc28694237f97ee7f18b6c297cadba332038a7d0bd7eb837b14918d566904fb48ee31b11697cc1922ba3d09759a6aef708b66e6da2f564b2185bee9d9506",
+        "slice_sha256_16": "746bde24eda65ae3",
+        "doc_sha256": "34117a090098b1f6801a7d4460cf58080f72dae9b71e0a9890d5a78d3fa8f0da",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:43Z",
-        "tree_hash": "9db883e9dc810951193c8a95732dba118af6e5309c69e6062d23aa1b9f61ad8a",
-        "log_index": 73,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:33Z",
+        "tree_hash": "c0bcb30558588ce05005b273eca6a3b1be3c97b9f5067e1648146a0e0529eb4c",
+        "log_index": 581,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -901,27 +1055,34 @@
       ],
       "canon_anchor": {
         "archival_id": 2793,
-        "title": "《法律的道德性》 (The Morality of Law)",
-        "author": "富勒",
-        "year": "2005",
-        "chapter_anchor": "Foundational Monograph & Anchor Chapter",
+        "title": "The Morality of Law (法律的道德性)",
+        "author": "Lon L. Fuller",
+        "year": "1964",
+        "chapter_anchor": "第二章：使法律成为可能的道德 · 法治八原则",
         "canon_sha256": "7e5b5eea5eee76089b56af26b3a44d15239f60d3998fe6c3357efde1b092962d",
-        "verbatim_excerpt": "法律的内在道德本质上是一种程序道德。在八个方向中任何一个方向上的彻底失败，所产生的不仅仅是一个坏的法律体系，而是导致根本不能被称作法律体系的后果。"
+        "verbatim_excerpt": "现在这一点应该是清楚的了：法律的内在道德也呈现出所有这些面向",
+        "char_offset": [
+          33975,
+          34438
+        ],
+        "raw_sha16": "94eb87f8f9b97aa5",
+        "chunk_sha16": "22c1cc90d81722c1",
+        "anchor_score": 1.0
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_aef2e58b23946363",
+        "receipt_id": "vsk_rcpt_b6adf270639b1b26",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-LAW-003:7e5b5eea5eee76089b56af26b3a44d15239f60d3998fe6c3357efde1b092962d:b8a5ad7fff81bc0e40a9cee33cbb412c62d66f85f2898c23cffe6c62e3458842:b8a5ad7fff81bc0e:2026-11-12T19:40:43Z",
-        "signature": "vsk_sig:f76c5eb5d7efe9c34b5ed87465ee1dd6b443eba37ea60591dec9ad474659b9a8e1a197d9b9fe942435058e392700038edd647e4d2a5a60aeb0e43e6a3754f40d",
-        "slice_sha256_16": "b8a5ad7fff81bc0e",
-        "doc_sha256": "b8a5ad7fff81bc0e40a9cee33cbb412c62d66f85f2898c23cffe6c62e3458842",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-LAW-003:7e5b5eea5eee76089b56af26b3a44d15239f60d3998fe6c3357efde1b092962d:6f731cd7827f8342e93c4a2cb7c675697295dea94f773998e83dd379321b5c24:22c1cc90d81722c1:2026-11-14T19:31:34Z",
+        "signature": "vsk_sig:5d564f6032492fc556e75f0c92e7f6d8ed901983a96e9845957620f08cf27c485f0cdfaf77939035944d26649eee968ea1c2b34dd2651ae37ff994a9126ee204",
+        "slice_sha256_16": "22c1cc90d81722c1",
+        "doc_sha256": "6f731cd7827f8342e93c4a2cb7c675697295dea94f773998e83dd379321b5c24",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:43Z",
-        "tree_hash": "4c16697011f3d26d54dd5380f2d8fb4f2e24f40798560e32762a70f85e85e638",
-        "log_index": 74,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:34Z",
+        "tree_hash": "b8b4cd0e17f6c2f5ed4d83e60c88d70b3992af2b620b98ba9254e218042e55fe",
+        "log_index": 582,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -941,27 +1102,34 @@
       ],
       "canon_anchor": {
         "archival_id": 223542,
-        "title": "正义论 (外国伦理学名著译丛)",
-        "author": "约翰•罗尔斯",
-        "year": "2001",
-        "chapter_anchor": "sha16=fb018ac88821679d ｜ chapter=第一编 理论 / 第一章 作为公平的正义 / 2.正义的主题 ｜ line=558-566 ｜ via=fulltext ｜ hit=Fairness,fairness,Justice,justice",
+        "title": "A Theory of Justice (正义论)",
+        "author": "John Rawls",
+        "year": "1971",
+        "chapter_anchor": "第一编：理论 · 第三章：原初状态与无知之幕",
         "canon_sha256": "08d9a0731defdf3d4bda730df73776d625741e1b03765d02519dd74f908f2dc6",
-        "verbatim_excerpt": "无知之幕的假定在于：没有人知道他在社会中的地位、阶级出身、天资禀赋。正是由于各方都处在类似的情况中，没有任何人能够设计出有利于自己特殊条件的原则，正义原则便是公平协议的结果。"
+        "verbatim_excerpt": "正义的原则是在一种无知之幕（veil of ignorance）后被选择的",
+        "char_offset": [
+          34624,
+          35102
+        ],
+        "raw_sha16": "4e0144f153b357f8",
+        "chunk_sha16": "883e502e22bba0be",
+        "anchor_score": 1.0
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_13e23b320e9de283",
+        "receipt_id": "vsk_rcpt_ad58045b3855a4f4",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-LAW-004:08d9a0731defdf3d4bda730df73776d625741e1b03765d02519dd74f908f2dc6:919757680bc9d646d40de0d3688efd8278026d549c61663b0a4824ec07ccf212:919757680bc9d646:2026-11-12T19:40:43Z",
-        "signature": "vsk_sig:46f4565d9acb8704353400b1fc787dbe378d3cdbe537c263360cfcdc5b51994d8078fcfcf0aad9343e2cdacc8811995a446bdd76a1c9d83390cdede48a95e304",
-        "slice_sha256_16": "919757680bc9d646",
-        "doc_sha256": "919757680bc9d646d40de0d3688efd8278026d549c61663b0a4824ec07ccf212",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-LAW-004:08d9a0731defdf3d4bda730df73776d625741e1b03765d02519dd74f908f2dc6:78c4f18c79abcb9598da3d7567ff56cdf01c24337134a015280a3e4efc33dbb9:883e502e22bba0be:2026-11-14T19:31:35Z",
+        "signature": "vsk_sig:35de82b3c05f272a46f2c0e92725715c47d7accfdc659a3ce749cad73fa10ae16f3433e9d8196528a73013fdab4959d88d18b787aee5ecc0f0fcad76c8f1660b",
+        "slice_sha256_16": "883e502e22bba0be",
+        "doc_sha256": "78c4f18c79abcb9598da3d7567ff56cdf01c24337134a015280a3e4efc33dbb9",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:43Z",
-        "tree_hash": "aa6e6f6f8051532d944f651475d0d9c5fa724663154a3cdef3eb48c10c0c76a9",
-        "log_index": 75,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:35Z",
+        "tree_hash": "0cb9e6228e02117c10a017ed594d8f885df34da5e868fbb0629bb1dfd7595fbf",
+        "log_index": 583,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -980,28 +1148,35 @@
         "行为法律经济学修正：引入展望理论与有限理性，证明心理禀赋效应（Endowment effect）会使人们对已有财产估值畸高，导致科斯谈判断裂。"
       ],
       "canon_anchor": {
-        "archival_id": 37137,
-        "title": "社会选择与个人价值 (Social Choice and Individual Values)",
-        "author": "Arrow",
-        "year": "1965",
-        "chapter_anchor": "New Haven: Yale University Press, 2nd edition",
-        "canon_sha256": "1b3f8ce1f7ea8bcfb723bd3b0eee99fd77deaa1cab15affa6c930f648ef4ed7c",
-        "verbatim_excerpt": "当市场交易成本过高以致阻碍了自愿谈判时，法律责任的初始安排将对经济效率产生决定性影响。法律应当把权利赋予那些若交易无成本时原本能够买下它的人。"
+        "archival_id": 561716,
+        "title": "The Firm, the Market, and the Law (企业、市场与法律)",
+        "author": "Ronald H. Coase",
+        "year": "1988",
+        "chapter_anchor": "第五章：社会成本问题与科斯定理",
+        "canon_sha256": "889ae1cbf2fd9d41ab45a4c438959b5003e6bf49cbdd0658fd0899ac7f97ec17",
+        "verbatim_excerpt": "在文章第三、四部分的大部分内容中，我忽略分析的其他方面而集中讨论了所谓的“科斯定理",
+        "char_offset": [
+          14563,
+          15055
+        ],
+        "raw_sha16": "8ee2a6aded6ddb40",
+        "chunk_sha16": "a50065906dd4e78f",
+        "anchor_score": 1.0
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_ccbdcd55f1104499",
+        "receipt_id": "vsk_rcpt_6bc0339477e5378d",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-LAW-005:1b3f8ce1f7ea8bcfb723bd3b0eee99fd77deaa1cab15affa6c930f648ef4ed7c:e117702965795ef6e4ac147673813183c02600cf4a61472ac2af9bd9145447df:e117702965795ef6:2026-11-12T19:40:43Z",
-        "signature": "vsk_sig:38df3087d0f403d62600275b2546ddaa591d6d36a89fd73a743814ccb8cc4dd0ea62340a70183a94319d64ae94af08e10751c7cabc543370fe39a21a40b7ef09",
-        "slice_sha256_16": "e117702965795ef6",
-        "doc_sha256": "e117702965795ef6e4ac147673813183c02600cf4a61472ac2af9bd9145447df",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-LAW-005:889ae1cbf2fd9d41ab45a4c438959b5003e6bf49cbdd0658fd0899ac7f97ec17:5436aa1e600bcf86a6e2cca196fffa4fb82762049aa346925f2c6787be9bebd6:a50065906dd4e78f:2026-11-14T19:31:36Z",
+        "signature": "vsk_sig:772ec5bab7343296bedf72b43ce8a70ebf6605898f60a00e06c98ae64f3621a30c5909bc02912866e65f8acb86377e55842936fa568b9833eb2de973c12a750f",
+        "slice_sha256_16": "a50065906dd4e78f",
+        "doc_sha256": "5436aa1e600bcf86a6e2cca196fffa4fb82762049aa346925f2c6787be9bebd6",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:43Z",
-        "tree_hash": "51a4151dd08457c96bd3f7ccb206b7ed454d033bc2ea18a127486c01a14ffcd8",
-        "log_index": 76,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:36Z",
+        "tree_hash": "030014d25c272b1b465854475dd45934582dffa95be29331d7a8a252df71d0d3",
+        "log_index": 584,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1020,28 +1195,35 @@
         "本雅明历史哲学论纲：激烈批判黑格尔-历史主义的进步神话，指出所谓'文明的丰碑同时也是野蛮的记录'，呼唤弥赛亚式的现在时间（Jetztzeit）救赎。"
       ],
       "canon_anchor": {
-        "archival_id": 617861,
-        "title": "The Habsburg Empire: A Very Short Introduction (Very Short Introductions)",
-        "author": "Rady, Martyn",
-        "year": "2017",
-        "chapter_anchor": "原典实物核心章节",
-        "canon_sha256": "7ab20b8f8a21fdb37d9b5d7e0888301b236f5d3373ffe4016645364e048b304a",
-        "verbatim_excerpt": "世界历史无非是'自由'意识的进展。这种进展在它的必然性上展开；东方的东方人只知道一个人是自由的，希腊和罗马的世界只知道少数人是自由的，而日耳曼人知道一切人都是自由的。"
+        "archival_id": 517014,
+        "title": "Vorlesungen über die Philosophie der Geschichte (历史哲学讲演录)",
+        "author": "G.W.F. Hegel",
+        "year": "1837",
+        "chapter_anchor": "导论：理性的历史与世界精神的开展",
+        "canon_sha256": "2bcd58b4d58de989bb5b480f14992e05bda8f05603d7330d8093831e1131b335",
+        "verbatim_excerpt": "Gott will nicht engherzige Gemüter und leere Köpfe zu seinen Kindern, sondern solche, deren Geist von sich selbst arm, aber reich an Erkenntnis seiner ist, und die in diese Erkenntnis Gottes allein allen Wert setzen.",
+        "char_offset": [
+          34887,
+          35498
+        ],
+        "raw_sha16": "238384ffe936ef5c",
+        "chunk_sha16": "48ce0daae17ad9ff",
+        "anchor_score": 0.4
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_b197844544055bee",
+        "receipt_id": "vsk_rcpt_7d1838f522d635f1",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-HIST-001:7ab20b8f8a21fdb37d9b5d7e0888301b236f5d3373ffe4016645364e048b304a:3a52104d955424e0ad06d21a6059444468184e592e282de48a7b247eb021df63:3a52104d955424e0:2026-11-12T19:40:43Z",
-        "signature": "vsk_sig:0f6e0576ff41df174a10dcf351a7f6216e4d4d832321ba4835485ed8b9aafa4ad1be262d91fe9d0206d4049ef5f5d3ec2ea10b4f67e19b53333491e621f71403",
-        "slice_sha256_16": "3a52104d955424e0",
-        "doc_sha256": "3a52104d955424e0ad06d21a6059444468184e592e282de48a7b247eb021df63",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-HIST-001:2bcd58b4d58de989bb5b480f14992e05bda8f05603d7330d8093831e1131b335:94994f8130a67a83951afad69ea7a9ebadce0fcd45457f388c725409c1292070:48ce0daae17ad9ff:2026-11-14T19:31:38Z",
+        "signature": "vsk_sig:2c1f6ff841cbf2d874894b9eb9736e06b6e9f7d060c3e414f54281c699aa251a4f1a9a9dee1bfa2a9da931b291f6bd0303dc4c7547d4689ef37ef73daaf18403",
+        "slice_sha256_16": "48ce0daae17ad9ff",
+        "doc_sha256": "94994f8130a67a83951afad69ea7a9ebadce0fcd45457f388c725409c1292070",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:43Z",
-        "tree_hash": "ce87eff123174ca3beadae59ff719491f738818191f2c06ab424f324d4650de6",
-        "log_index": 77,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:38Z",
+        "tree_hash": "158597404d81fc1696cf4ed17bc5db53827ca7f1a788f01de9aecf88754c994d",
+        "log_index": 585,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1060,28 +1242,35 @@
         "剑桥学派历史语境主义（斯金纳）：发展柯林武德问答逻辑，要求将政治文本还原至当时具体的言语行动（Speech act）论战语境中。"
       ],
       "canon_anchor": {
-        "archival_id": 28069,
-        "title": "历史的观念",
-        "author": "柯林武德",
-        "year": "2006",
-        "chapter_anchor": "原典实物核心章节",
-        "canon_sha256": "f6d6e50d297c36b0d2e93604cafff0af9029f2f26ec118722f495d0bc1a54167",
-        "verbatim_excerpt": "历史事件绝不是外在发生的偶发物。历史的事件具有内在的思想。因此，一切历史都是思想史，历史学就是历史学家在自身心灵中重演过去的思想。"
+        "archival_id": 560475,
+        "title": "The Idea of History (历史的观念)",
+        "author": "R.G. Collingwood",
+        "year": "1946",
+        "chapter_anchor": "第五部分：认识论探讨 · 思想的重演",
+        "canon_sha256": "cf530f156e6ed64682a56fc67178f08a77b5c74a51787cb5152c8a36ecdbc003",
+        "verbatim_excerpt": "History can show examples to prove that there is nothing chimercal in",
+        "char_offset": [
+          201686,
+          202270
+        ],
+        "raw_sha16": "f6cf0493ac4790c8",
+        "chunk_sha16": "e54aa0f8bd44ee81",
+        "anchor_score": 0.15
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_5ccde0d515ce71d0",
+        "receipt_id": "vsk_rcpt_0987fd6dde8eb0cc",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-HIST-002:f6d6e50d297c36b0d2e93604cafff0af9029f2f26ec118722f495d0bc1a54167:903bc55146f3b0f769d95ba96a914b8cbf08ae607f50eb0ff3b3b4655b8227c6:903bc55146f3b0f7:2026-11-12T19:40:43Z",
-        "signature": "vsk_sig:d7960f4f47d4efb1bc8323f8bbabfb53e973441ecf1c2883a52772eb537d696db7e13f012d3f254cfa24a52310b6e6ea193192a6b990c75fc555cf8b7a20db0f",
-        "slice_sha256_16": "903bc55146f3b0f7",
-        "doc_sha256": "903bc55146f3b0f769d95ba96a914b8cbf08ae607f50eb0ff3b3b4655b8227c6",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-HIST-002:cf530f156e6ed64682a56fc67178f08a77b5c74a51787cb5152c8a36ecdbc003:f8639acd5aaf5eab071e72fc0f02f2098cbab23480aed037c11fd8a830724aaf:e54aa0f8bd44ee81:2026-11-14T19:31:38Z",
+        "signature": "vsk_sig:c3f3c8dd434581f38e1e49d898c3e1345af29f6d802c415a70de6d3d52015a3153c8b906ca034e8cbd0861df064c066a2458f6596737048a1e66760c6766480b",
+        "slice_sha256_16": "e54aa0f8bd44ee81",
+        "doc_sha256": "f8639acd5aaf5eab071e72fc0f02f2098cbab23480aed037c11fd8a830724aaf",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:43Z",
-        "tree_hash": "e2c97d397382d1d8b99aebc061e50335ea70742f0f6ec8c26f71313697751aed",
-        "log_index": 78,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:38Z",
+        "tree_hash": "3c79fb7b25ea13bf3cc4b99aa582d44bdb8c90c00d1ae62ef2bcb86d8f0f91d4",
+        "log_index": 586,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1100,28 +1289,35 @@
         "人类世地质时间冲击（查克拉巴蒂）：在气候变迁时代，长时段进一步与深层地球演化史（Deep time）撞击，重塑人类历史主体的根本定义。"
       ],
       "canon_anchor": {
-        "archival_id": 187750,
-        "title": "《国防论》",
-        "author": "蒋百里,马汉,雷纳图斯,阿尔弗雷德·塞耶·马汉,杜黑,弗龙蒂努斯等",
-        "year": "2015",
-        "chapter_anchor": "Foundational Monograph & Strategic Canon",
-        "canon_sha256": "1ec63e7d911d2d1eecc4f66fd29082a2270e79553914fdaea1cdba0f606b4e31",
-        "verbatim_excerpt": "事件只如同一阵风掠过水面，它们是短暂的、激动的。而在更深处，是一部变化缓慢、几乎觉察不到的历史，一部人同周围环境打交道的长时段历史。"
+        "archival_id": 422565,
+        "title": "The Mediterranean in the Ancient World (古代地中海与长时段)",
+        "author": "Fernand Braudel",
+        "year": "2001",
+        "chapter_anchor": "Chapter 1: The Long Term · La Longue Durée and Historical Geography",
+        "canon_sha256": "19bd23ef0f198b906a3cb32b96dd4ad38526ae277e0426ea48887a2db2cefd63",
+        "verbatim_excerpt": "the long perspective (la longue duree) and also through geography: the latter is present from the",
+        "char_offset": [
+          59708,
+          60514
+        ],
+        "raw_sha16": "fa4e1f137565b19f",
+        "chunk_sha16": "ae28c4004a00fece",
+        "anchor_score": 1.0
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_ad2a4b1f5c4fc52f",
+        "receipt_id": "vsk_rcpt_d777696508272ab8",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-HIST-003:1ec63e7d911d2d1eecc4f66fd29082a2270e79553914fdaea1cdba0f606b4e31:54aba9d39b8c583323c169917fbb2dbe211ec0a4474e554f334a148551a73bc6:54aba9d39b8c5833:2026-11-12T19:40:43Z",
-        "signature": "vsk_sig:3d3a3f7b71144dc1e76bfebf1e16cc33241e7fe653561aea9786c5f8a9c9d26962496dc3fb9fec3a4a11ed964e606b2d0ffca53b4fb2e75565ebba559e0eaa03",
-        "slice_sha256_16": "54aba9d39b8c5833",
-        "doc_sha256": "54aba9d39b8c583323c169917fbb2dbe211ec0a4474e554f334a148551a73bc6",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-HIST-003:19bd23ef0f198b906a3cb32b96dd4ad38526ae277e0426ea48887a2db2cefd63:d880b3998905915188163936566d1b6f57f89658caa5c584b37b6d25cad646fe:ae28c4004a00fece:2026-11-14T19:31:41Z",
+        "signature": "vsk_sig:1c882aa0d353fd9ba3c31c9ed6f922d84c569040bb4a5c38797667bdec4a3445eccd6299bb00651e92d864f98f09b548dc1217ad27d546a6c0de96108a1ad80e",
+        "slice_sha256_16": "ae28c4004a00fece",
+        "doc_sha256": "d880b3998905915188163936566d1b6f57f89658caa5c584b37b6d25cad646fe",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:43Z",
-        "tree_hash": "be19c9b8857243a6bda3485f5955e333c976fc98840c86611b99ce26e6ba3d11",
-        "log_index": 79,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:41Z",
+        "tree_hash": "05b936a69569823c8b0e463a333b678aea856811c4e7f685024d488cb58dc6bd",
+        "log_index": 587,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1140,28 +1336,35 @@
         "亨廷顿文明冲突论借用：将冷战后的国际政治重塑为基督教、伊斯兰、儒家等断层线上的文明角逐，吸纳了汤因比的文明内核认同分析。"
       ],
       "canon_anchor": {
-        "archival_id": 497756,
-        "title": "Filosofia Limbajului",
-        "author": "Devitt, Michael",
-        "year": "2014",
-        "chapter_anchor": "原典实物核心章节",
-        "canon_sha256": "253852f9436f9bd2bea8e66cd67632453df92106ff46bec29afe2e851e09ad46",
-        "verbatim_excerpt": "人的成功不是来自轻而易举的优裕环境，而是来自面对严酷逆境的奋起应战。太优越的环境使得人趋于停滞，而适度的严峻挑战才能激发文明的勃兴。"
+        "archival_id": 557626,
+        "title": "A Study of History (历史研究)",
+        "author": "Arnold J. Toynbee",
+        "year": "1934",
+        "chapter_anchor": "第三编：文明的生长 · 挑战与应战",
+        "canon_sha256": "f935e4519f122333cb4f83393f2169c08cb8427c5062c803ed926733b8708ed0",
+        "verbatim_excerpt": "卷起巨浪，\n\n  \n\n火热的激情，\n\n  \n\n此起彼伏，\n\n  \n\n把生命点亮\n\n  \n\n我坐在时间的纺车旁，\n\n  \n\n为神灵纺织色彩斑斓的衣裳。[1]\n\n  \n\n尘世的精灵在时间的纺车上不停地来回穿梭就构成了人类社会短暂的诞生、生长、衰落和解体的历史，在生命的急流和行动的暴风雨里，我们能够听到一种自然的节律，节律的不断变化就是挑战和应战，归隐和复出，溃败和重整，亲体和子体，分裂和重生。这种自然",
+        "char_offset": [
+          457252,
+          457752
+        ],
+        "raw_sha16": "50d605c8bf0e73ae",
+        "chunk_sha16": "2f588816d13437a6",
+        "anchor_score": 1.0
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_a193574e3c91be76",
+        "receipt_id": "vsk_rcpt_e3afd367dce4c71e",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-HIST-004:253852f9436f9bd2bea8e66cd67632453df92106ff46bec29afe2e851e09ad46:130ff3b0fc97d7958cf2349125fbe6fcb837c777e225db4946710d9e57992a1f:130ff3b0fc97d795:2026-11-12T19:40:43Z",
-        "signature": "vsk_sig:b3adb5b58a473b4dfb6a4f673ec9f4fca7b5380457a6d7de5b4fb532ad050ded71f499cc14f33bc77e4c3847d46935d135b66f20e8420badb9270fa48c74d002",
-        "slice_sha256_16": "130ff3b0fc97d795",
-        "doc_sha256": "130ff3b0fc97d7958cf2349125fbe6fcb837c777e225db4946710d9e57992a1f",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-HIST-004:f935e4519f122333cb4f83393f2169c08cb8427c5062c803ed926733b8708ed0:8d5f491f6e39571cb0f28ce16c5ce4c41a3e3f0e22cb1d1f76fe9cf77fa415e1:2f588816d13437a6:2026-11-14T19:31:44Z",
+        "signature": "vsk_sig:6861cb0052c12ce1a92a99b005c8f0940df4de1bf7a5898c7d67b030f9f6e3dd6f2f476514a4fccae3a9ad0ba17fef0de3cccfec2b73a49af433c239c64be10c",
+        "slice_sha256_16": "2f588816d13437a6",
+        "doc_sha256": "8d5f491f6e39571cb0f28ce16c5ce4c41a3e3f0e22cb1d1f76fe9cf77fa415e1",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:43Z",
-        "tree_hash": "c5e8583fbe654a797382e3887d098a05121afdc91f4042c49a307be2e75e2feb",
-        "log_index": 80,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:44Z",
+        "tree_hash": "5da44f1af4118a9b8f0c31b846e44fcdb786dda8018a458578269e02441c7672",
+        "log_index": 588,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1180,28 +1383,35 @@
         "马克思生产实践论契合：在《资本论》脚注中盛赞维柯'人类史不同于自然史之处在于人类史是我们自己创造的'，以此确立唯物史观基石。"
       ],
       "canon_anchor": {
-        "archival_id": 51632,
-        "title": "近代文学批评史（全八卷）",
-        "author": "雷纳·韦勒克 (René Wellek)",
-        "year": "典藏",
-        "chapter_anchor": "第一卷：新科学与诗性智慧原始人类学",
-        "canon_sha256": "feda01efca0f50383709bba5d2435f13d445f3fb7c24497652074bbff9cfd270",
-        "verbatim_excerpt": "民政世界确实是由人类创造出来的，因此它的原则必然可以在我们自己人类心智的各种变态中找到。凡是创造这事物的人，就能说明这事物的真理。"
+        "archival_id": 545390,
+        "title": "Scienza Nuova (新科学)",
+        "author": "Giambattista Vico",
+        "year": "1725",
+        "chapter_anchor": "Book I: Establishments of Principles · Poetic Wisdom",
+        "canon_sha256": "b0fe1be3a3e126335e56af69e5e16587e35352623ccd250803a2523c905d8379",
+        "verbatim_excerpt": "through the light—extolled for wisdom, and may our Lord unite his spirit with the saints.",
+        "char_offset": [
+          142477,
+          143099
+        ],
+        "raw_sha16": "fc9da3370a610d4e",
+        "chunk_sha16": "c3ce3bfae83fef08",
+        "anchor_score": 0.3
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_7fbeaa104df21de5",
+        "receipt_id": "vsk_rcpt_8228d4f47082b54d",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-HIST-005:feda01efca0f50383709bba5d2435f13d445f3fb7c24497652074bbff9cfd270:eef9dcd31ea4fc93a84c16962cc0b613e9ee85e70fcf541aea08c9789134dd09:eef9dcd31ea4fc93:2026-11-12T19:40:43Z",
-        "signature": "vsk_sig:13041a5d913a57de2f1f5c38919e17a914431e1a9fc3619258f665b7d62a25dbde85466a8cbbaa236ecf4e77317d51dde0a400a5eda14cf4c576ab499f600904",
-        "slice_sha256_16": "eef9dcd31ea4fc93",
-        "doc_sha256": "eef9dcd31ea4fc93a84c16962cc0b613e9ee85e70fcf541aea08c9789134dd09",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-HIST-005:b0fe1be3a3e126335e56af69e5e16587e35352623ccd250803a2523c905d8379:0c6b1fbc2635e484084625526187d57a46a76a9bc9749078693559c81fe0eedc:c3ce3bfae83fef08:2026-11-14T19:31:45Z",
+        "signature": "vsk_sig:f9472d8839a31678edce3aa4a159b5f2ebb36399cdd55d236971df4460c35156a1856c023aa289003152fdf479b57b59db32cf37bfe656e372e5c82e2b79410e",
+        "slice_sha256_16": "c3ce3bfae83fef08",
+        "doc_sha256": "0c6b1fbc2635e484084625526187d57a46a76a9bc9749078693559c81fe0eedc",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:43Z",
-        "tree_hash": "ee16bb9e605f6640478df30787d6b4c625118e30fb918bf7a59d798d02fc0af1",
-        "log_index": 81,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:45Z",
+        "tree_hash": "1cb98dd35cb92459d09b30f06cdcee55d93b08ac6a156b2eb0933451f599d2a0",
+        "log_index": 589,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1220,28 +1430,35 @@
         "尼采《悲剧的诞生》双元冲动：重构希腊艺术，指出悲剧是阿波罗日神造型冲动与狄奥尼索斯酒神原始狂欢的神秘融合。"
       ],
       "canon_anchor": {
-        "archival_id": 2568,
-        "title": "西西弗神话",
-        "author": "阿尔贝·加缪",
-        "year": "典藏",
-        "chapter_anchor": "原典实物核心章节",
-        "canon_sha256": "f6ee352afb6c6a61e95de8835341eca4338c689682d5527f5544a3e0ae17f8bc",
-        "verbatim_excerpt": "诗是一种比历史更富于哲学意味、更严肃的事情，因为诗倾向于表现普遍的事理，而历史却往往只记录个别的事实。悲剧借由怜悯与恐惧，促成此类情感的净化。"
+        "archival_id": 34170,
+        "title": "Poetics (诗学)",
+        "author": "Aristotle",
+        "year": "-335",
+        "chapter_anchor": "Chapter VI: Definition and Parts of Tragedy · Catharsis",
+        "canon_sha256": "ba69409da86df5fbcb4ccf4cc27411e36ae3c68631196d72e25d9184e88cc731",
+        "verbatim_excerpt": "The most important of the six elements of tragedy are, then, the story and the morality",
+        "char_offset": [
+          39335,
+          39796
+        ],
+        "raw_sha16": "472c48c18837e369",
+        "chunk_sha16": "eebf4a46b474267d",
+        "anchor_score": 0.35
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_f7112cbb711a4fbe",
+        "receipt_id": "vsk_rcpt_d1371f18516480d4",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-LIT-001:f6ee352afb6c6a61e95de8835341eca4338c689682d5527f5544a3e0ae17f8bc:6689a5b7a3eae7f0332a369738f585dcba87c9c42cc511e4726ec9bce76575d1:6689a5b7a3eae7f0:2026-11-12T19:40:43Z",
-        "signature": "vsk_sig:844b5d909943a8d584bf7703c45e2bbd9a51276c72cc7b6301271a740c5bd06583d74e44338276bfc609717205c718ce44bf31aaa714c36bd01def6fc1d6ac0c",
-        "slice_sha256_16": "6689a5b7a3eae7f0",
-        "doc_sha256": "6689a5b7a3eae7f0332a369738f585dcba87c9c42cc511e4726ec9bce76575d1",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-LIT-001:ba69409da86df5fbcb4ccf4cc27411e36ae3c68631196d72e25d9184e88cc731:33635edc12b53a38ab3aac73ed3a4945a53d1f9b98fa9d99a1a10ec243faf45f:eebf4a46b474267d:2026-11-14T19:31:46Z",
+        "signature": "vsk_sig:0eddb8ae1cddd0f6c33173fb359ab9e3cbda0b4f689c24779e8ffe1f037f1946377aa30297346e843eb35edf088502ee0cf7ab1d5414a48e0799655e61c33f02",
+        "slice_sha256_16": "eebf4a46b474267d",
+        "doc_sha256": "33635edc12b53a38ab3aac73ed3a4945a53d1f9b98fa9d99a1a10ec243faf45f",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:43Z",
-        "tree_hash": "b0153d43787a6e69b85ec31f2aff556b0d53e47ce682aa8973fa7f0f38647afb",
-        "log_index": 82,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:46Z",
+        "tree_hash": "9edda826f2f218db3f49312ca286f404bc8747c98ea68d698f68d89c97f30657",
+        "log_index": 590,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1260,28 +1477,35 @@
         "新批评（New Criticism）跨洋共振：英美细读法（Close reading）吸纳形式自足性原则，强调抵制'意图谬见'与'感受谬见'。"
       ],
       "canon_anchor": {
-        "archival_id": 54816,
-        "title": "二十世纪西方文学理论",
-        "author": "特雷·伊格尔顿 (Terry Eagleton)",
-        "year": "1983",
-        "chapter_anchor": "二十世纪西方文学理论流派演进与核心批评范式",
-        "canon_sha256": "707a405d500665288127bba47df3efd2f73470929b22b53b1c915e40b5caf483",
-        "verbatim_excerpt": "艺术之所以存在，就是为了使人恢复对生命的感知；艺术是感受事物之为事物的方法。艺术的手法是使事物奇特化的手法，是使形式变得晦涩、增加感受难度与延长时间的手法。"
+        "archival_id": 60234,
+        "title": "Russian Formalism: A Metapoetics (俄国形式主义: 陌生化理论)",
+        "author": "Viktor Shklovsky",
+        "year": "1984",
+        "chapter_anchor": "Chapter 1: The Principle of Defamiliarization · Ostranenie",
+        "canon_sha256": "4844737af925d23412df532fb398c2096c401743ec9ba121ad2254b19a12280e",
+        "verbatim_excerpt": "Only the creation of new forms of art can bring back to man his experience of the world, resurrect things and kill pessimism.”10 表中的第一個概念「陌生化」（ostranenie）如今已廣受認可",
+        "char_offset": [
+          96849,
+          97302
+        ],
+        "raw_sha16": "ed249f933a7ef23c",
+        "chunk_sha16": "ca203d4548178dad",
+        "anchor_score": 0.5
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_16594e3d3aa812a4",
+        "receipt_id": "vsk_rcpt_73aa642d4e440c67",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-LIT-002:707a405d500665288127bba47df3efd2f73470929b22b53b1c915e40b5caf483:4a877a7e850f30f2286f7b9bff5ffc778fdd2e942851608d38a602b4e9d7932b:4a877a7e850f30f2:2026-11-12T19:40:43Z",
-        "signature": "vsk_sig:0e751b724ca072911a8a0478bd04d1bbf45475a5f6fd79ed7e825c251b0063c4d03f7734b734cbc9418f84fa2569406d5086bd607a78b09be2b6b2968761e00b",
-        "slice_sha256_16": "4a877a7e850f30f2",
-        "doc_sha256": "4a877a7e850f30f2286f7b9bff5ffc778fdd2e942851608d38a602b4e9d7932b",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-LIT-002:4844737af925d23412df532fb398c2096c401743ec9ba121ad2254b19a12280e:d9f7827fc178d90161e66d347ba08ad357edc63e23d9d7bfbeef0a1b41e5bc3f:ca203d4548178dad:2026-11-14T19:31:47Z",
+        "signature": "vsk_sig:226389ec6a8b6e3a49994b3a6ce6300562d8e382b249fc048d69950500cf9fdfe5b62b71f2e62218f5d9ef5c472074a192113253edeba9e1df49f9da4984a204",
+        "slice_sha256_16": "ca203d4548178dad",
+        "doc_sha256": "d9f7827fc178d90161e66d347ba08ad357edc63e23d9d7bfbeef0a1b41e5bc3f",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:43Z",
-        "tree_hash": "5834c5a75cd5dac5aa7118c30f462144f70219a5f621c51130d79eb778e2124b",
-        "log_index": 83,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:47Z",
+        "tree_hash": "aecf47067578ed69625ed1b999bacc40bf4c5a2a41c6eac18da50c51ecd0d634",
+        "log_index": 591,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1300,28 +1524,35 @@
         "伊格尔顿政治狂欢论警告：指出官方许可的狂欢节往往只是体制排泄社会不满的'安全阀'，并未真正撼动封建统治根基。"
       ],
       "canon_anchor": {
-        "archival_id": 1076,
-        "title": "霍普金斯文学理论和批评指南 (The Johns Hopkins Guide to Literary Theory and Criticism)",
-        "author": "迈克尔·格罗登 等主编 (Michael Groden, Martin Kreiswirth, Imre Szeman, eds.)",
-        "year": "2005",
-        "chapter_anchor": "[JHG 专章研读] Bakhtin: Polyphony, Dialogism & Carnivalesque: 批评源流综论、形式定义与当代争鸣",
-        "canon_sha256": "2e9583f3907a620b26968f853f05a33aeca2d3285fb58668fe8dd84981e713a9",
-        "verbatim_excerpt": "陀思妥耶夫斯基创造的不是众多受作者统一意志摆布的客体，而是大量平等的不同意识及其各自的世界。这些声音并列共存、激烈交锋，在未完成的对话中永恒回荡。"
+        "archival_id": 47563,
+        "title": "The Dialogic Imagination (对话的想象)",
+        "author": "Mikhail Bakhtin",
+        "year": "1975",
+        "chapter_anchor": "Discourse in the Novel · Polyphony & Heteroglossia",
+        "canon_sha256": "a24ec6491df8573b73e10460e3bd0fa3e51468929e2b386edb7101701f1486ef",
+        "verbatim_excerpt": "calling forth any sharp dialogic cacophony between context and what is said, in other words, the",
+        "char_offset": [
+          964877,
+          965383
+        ],
+        "raw_sha16": "204ea474c2217ad1",
+        "chunk_sha16": "1e5c0aaeb099f73c",
+        "anchor_score": 0.4
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_0b0cfbc9fd1ad337",
+        "receipt_id": "vsk_rcpt_bc6b545e71530d9e",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-LIT-003:2e9583f3907a620b26968f853f05a33aeca2d3285fb58668fe8dd84981e713a9:7bb0bbfcea2128c7c1423a26db0117ed0c338f4ddc54211070c4282b287f6253:7bb0bbfcea2128c7:2026-11-12T19:40:44Z",
-        "signature": "vsk_sig:7637fc2131c22e3b3fc1182e9c9c542f42cd1485e5564376fce34b5d41fdef7b6b83b86eaded05e483b3deb6722f6023e07b0667fe5420690a7111191b12550b",
-        "slice_sha256_16": "7bb0bbfcea2128c7",
-        "doc_sha256": "7bb0bbfcea2128c7c1423a26db0117ed0c338f4ddc54211070c4282b287f6253",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-LIT-003:a24ec6491df8573b73e10460e3bd0fa3e51468929e2b386edb7101701f1486ef:0e3e14d9960790bc55ae27124c8587ce7cff36552d27b586feb3b7a65cd78df0:1e5c0aaeb099f73c:2026-11-14T19:31:50Z",
+        "signature": "vsk_sig:91a3a542f0eb2085cc99574a20da8cf99b7e392cc8a91e1ba09ec5644e7e289469703a62d011621f96442dbf5eb8bacdf3b7f3ab83cbe71146de66c9b1a9f604",
+        "slice_sha256_16": "1e5c0aaeb099f73c",
+        "doc_sha256": "0e3e14d9960790bc55ae27124c8587ce7cff36552d27b586feb3b7a65cd78df0",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:44Z",
-        "tree_hash": "e52c6d6ec15bb3b6856a4861806362e2b3d26de1008157d126f4e497fd618ed4",
-        "log_index": 84,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:50Z",
+        "tree_hash": "5ddd9deb075a23dae4e0847f2dc57a69490e153ffeef1a595ae6c1054d37046a",
+        "log_index": 592,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1340,28 +1571,35 @@
         "斯皮瓦克后殖民解构运用：将解构工具转化为后殖民批判的利刃，追问'底层能否发声'，揭露西方殖民帝国话语内在的断裂与自我解体。"
       ],
       "canon_anchor": {
-        "archival_id": 54816,
-        "title": "二十世纪西方文学理论",
-        "author": "特雷·伊格尔顿 (Terry Eagleton)",
-        "year": "1983",
-        "chapter_anchor": "二十世纪西方文学理论流派演进与核心批评范式",
-        "canon_sha256": "707a405d500665288127bba47df3efd2f73470929b22b53b1c915e40b5caf483",
-        "verbatim_excerpt": "没有纯粹的在场，也没有一个绝对自足的始基。符号的意义在于延异；在能指与所指的无穷交织中，替补总是在先于并构成了本原自身。"
+        "archival_id": 42921,
+        "title": "Of Grammatology (论文字学)",
+        "author": "Jacques Derrida",
+        "year": "1967",
+        "chapter_anchor": "Chapter 2: Linguistics and Grammatology · Différance",
+        "canon_sha256": "1ea9e16002808dd7f2ad8c25ff2a18ba89accf289bdab4ffe77a3cf44011d067",
+        "verbatim_excerpt": "one is the differance of the other;",
+        "char_offset": [
+          172416,
+          172928
+        ],
+        "raw_sha16": "708cac7f18b8c736",
+        "chunk_sha16": "304981a4e03776b4",
+        "anchor_score": 0.4
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_585a62f79842b52d",
+        "receipt_id": "vsk_rcpt_c28704a0897d09d6",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-LIT-004:707a405d500665288127bba47df3efd2f73470929b22b53b1c915e40b5caf483:e800e846773d0ccc570c32a930f009c3764e0779a6c306b12a2ce842c9bce2ce:e800e846773d0ccc:2026-11-12T19:40:44Z",
-        "signature": "vsk_sig:dcdc7ec2a546bc1cb11e8833b33e952feac5cf664e1946d61fc4d9ad6e714b0d08eb847da178147ae77be56dc96fb108f403e20a03003ee2efc183d969061f0e",
-        "slice_sha256_16": "e800e846773d0ccc",
-        "doc_sha256": "e800e846773d0ccc570c32a930f009c3764e0779a6c306b12a2ce842c9bce2ce",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-LIT-004:1ea9e16002808dd7f2ad8c25ff2a18ba89accf289bdab4ffe77a3cf44011d067:a0cc6e05da0fa3d0cf7a391fbbbb1e46c1d223004db49f1c084bef56053547b8:304981a4e03776b4:2026-11-14T19:31:52Z",
+        "signature": "vsk_sig:9ab1367a580b8ee08409c373b43c265fd55313630eb2b0bdfb0e8c6dcd81c81b6c0c58b44562ec0322a9053ce4eb8a466d08d9557b3e86a476ae41e35b1c4506",
+        "slice_sha256_16": "304981a4e03776b4",
+        "doc_sha256": "a0cc6e05da0fa3d0cf7a391fbbbb1e46c1d223004db49f1c084bef56053547b8",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:44Z",
-        "tree_hash": "6f0559f6b395ce40d446f5f69b4b9c40be94874e208e7f1078e602c488b735b6",
-        "log_index": 85,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:52Z",
+        "tree_hash": "377ef7076c620fe0e749ef53b957db54a0c605f3f49990213511997a2ae43a64",
+        "log_index": 593,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1380,28 +1618,35 @@
         "大卫·哈维时空压缩理论：从地理学与弹性积累体制（Flexible accumulation）印证詹姆逊命题，揭示后现代审美正是资本为加速周转率而缩短时空界限的直接空间生产。"
       ],
       "canon_anchor": {
-        "archival_id": 50365,
-        "title": "符号交换与死亡 (Symbolic Exchange and Death)",
-        "author": "Baudrillard, Ian Hamilton Grant (trans.)",
-        "year": "1976",
-        "chapter_anchor": "London: Sage Publications, 1993. (Page reference is to the 1993 translation.)",
-        "canon_sha256": "b4635d543b6e973e358ea2ba42074ca6390bace1d1d54216e07a08aa27f00e9b",
-        "verbatim_excerpt": "后现代主义最惊人的特征是深度的消失以及由此产生的新型平面感；现代主义探索本质的隐喻被字面的空间并置所取代，拼贴戏拟吞噬了真正的历史。"
+        "archival_id": 83866,
+        "title": "Postmodernism, or, the Cultural Logic of Late Capitalism",
+        "author": "Fredric Jameson",
+        "year": "1991",
+        "chapter_anchor": "Chapter 1: The Cultural Logic of Late Capitalism",
+        "canon_sha256": "2f6930b27e1ff564e2b06ac4ba54727b60ef4f09e92566517ade03f0e460d908",
+        "verbatim_excerpt": "Agency, however, raises the issue of the other unit of my title, \"late capitalism,\" about which something further needs to be said.",
+        "char_offset": [
+          26436,
+          26938
+        ],
+        "raw_sha16": "b8314bd37cf62585",
+        "chunk_sha16": "9797f5fc9aead03b",
+        "anchor_score": 0.65
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_f0eebc191cefea2d",
+        "receipt_id": "vsk_rcpt_8ca4840e4b8232cc",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-LIT-005:b4635d543b6e973e358ea2ba42074ca6390bace1d1d54216e07a08aa27f00e9b:2566417db018a98cffac767e475dae599ecb65dbb3d8038649377f48adff3d0b:2566417db018a98c:2026-11-12T19:40:44Z",
-        "signature": "vsk_sig:58bd4dd65673e58602c7a0ea004186b3a5ea0c709ec9acf935268bac8c9991fe1ed7557dfcf766de8d500795806a9f674b963b2b23ff3c625fa4706628a20609",
-        "slice_sha256_16": "2566417db018a98c",
-        "doc_sha256": "2566417db018a98cffac767e475dae599ecb65dbb3d8038649377f48adff3d0b",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-LIT-005:2f6930b27e1ff564e2b06ac4ba54727b60ef4f09e92566517ade03f0e460d908:025f2fae884bd6317d27101e583184d221fb167daadb368f49a8aa0cabbdb179:9797f5fc9aead03b:2026-11-14T19:31:54Z",
+        "signature": "vsk_sig:56fe4c6c25e411c61708cd0113ee605adbb994650505b5b7461c8e345b9fba3f5dd11cb3c38ace59434b4aafc7e5d51c80909a9c07f8145e2848dc4e34aff30e",
+        "slice_sha256_16": "9797f5fc9aead03b",
+        "doc_sha256": "025f2fae884bd6317d27101e583184d221fb167daadb368f49a8aa0cabbdb179",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:44Z",
-        "tree_hash": "8bd96dcf73032fdf83e88f3eedf6d04d0c15bd9e9ed1d096c4fc70e162f0db39",
-        "log_index": 86,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:54Z",
+        "tree_hash": "4b38d55e9deaed5efe1fa3dbe8f5ec59d025e7145f71e0c80e7505bbce243399",
+        "log_index": 594,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1421,27 +1666,34 @@
       ],
       "canon_anchor": {
         "archival_id": 589826,
-        "title": "自我与本我",
-        "author": "弗洛伊德",
-        "year": "2011",
-        "chapter_anchor": "权威原典存证章目",
+        "title": "Das Ich und das Es (自我与本我)",
+        "author": "Sigmund Freud",
+        "year": "1923",
+        "chapter_anchor": "第二章：自我与本我",
         "canon_sha256": "a63df7be7e51a67a9009a9151cf46e95602c313db1b5e5d0b32269c632f91eb6",
-        "verbatim_excerpt": "自我不仅是被本我驱使的骑手，它还不得不使马匹听从它的意志；骑手若不想从马背上跌落，就往往不得不顺着马匹想要去奔跑的方向走。"
+        "verbatim_excerpt": "如果我们努力对它进行形象化的描述，我们可以补充说自我并不全部包住本我，而只是包住了一个范围，在这个范围里知觉系统构成了它的[自我的]表层，多少有些象胚盘依托在卵细胞上一样",
+        "char_offset": [
+          8870,
+          9321
+        ],
+        "raw_sha16": "84a747e6d8570131",
+        "chunk_sha16": "87f627bd6aa248c1",
+        "anchor_score": 0.45
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_f083012e7a0119ca",
+        "receipt_id": "vsk_rcpt_9c883df978f90d94",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-PSY-001:a63df7be7e51a67a9009a9151cf46e95602c313db1b5e5d0b32269c632f91eb6:f69dc2828269daa9c076298557e8ab6b6969fbeabe8add618e1d843b9092a6f5:f69dc2828269daa9:2026-11-12T19:40:44Z",
-        "signature": "vsk_sig:d104ce7c4c9cd271741692aec42a8328e4099da1359c04bef3a683b8aab2ee2adee8681eb9ceb3a03e37452ff89c2db7dddb1119a5ad9d1599741eaef23d2207",
-        "slice_sha256_16": "f69dc2828269daa9",
-        "doc_sha256": "f69dc2828269daa9c076298557e8ab6b6969fbeabe8add618e1d843b9092a6f5",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-PSY-001:a63df7be7e51a67a9009a9151cf46e95602c313db1b5e5d0b32269c632f91eb6:c4ead39862bd5098195d74e51512dfde8a05c17c59eb1aaebf45833a8a02687f:87f627bd6aa248c1:2026-11-14T19:31:55Z",
+        "signature": "vsk_sig:0fca29d21c1158288a5390b008e7b388b009af5af4cb06176e19e3df91bc372f1e60cb8cfdd9f1d3ddc43a2c4ad47a026e3901565a852f909e3a3ca5b173d30c",
+        "slice_sha256_16": "87f627bd6aa248c1",
+        "doc_sha256": "c4ead39862bd5098195d74e51512dfde8a05c17c59eb1aaebf45833a8a02687f",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:44Z",
-        "tree_hash": "953b2c81b043bd79c42bae47cae78afc8e1e6a1a5d091d33a52f44b9600bde1d",
-        "log_index": 87,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:55Z",
+        "tree_hash": "d58b4ee760d08f859c84ee29e50caf7d219c86546ee672861613068fb9c8006e",
+        "log_index": 595,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1460,28 +1712,35 @@
         "进化心理学认知重估：从现代进化生物学视角重新解释原型为人类远古生存适应性进化所形成的模块化认知本能。"
       ],
       "canon_anchor": {
-        "archival_id": 1776,
-        "title": "《文化的解释》",
-        "author": "克利福德·格尔茨",
-        "year": "1973",
-        "chapter_anchor": "第六章：两名乩童扶柳木笔在沙盘上疾书七言绝句：神启降世对乡民疑难困惑的诗意解疑",
-        "canon_sha256": "2070368620468e3520c26b7c60280dd4afa82850650dc38b37a13385df305584",
-        "verbatim_excerpt": "集体潜意识是人类心灵中不依赖于个体经验而先于经验存在的部分。它是由先天遗传的原型形式构成的，如同肉体解剖结构一样，属于全人类共有的精神遗产。"
+        "archival_id": 560032,
+        "title": "The Archetypes and the Collective Unconscious (原型与集体无意识)",
+        "author": "Carl Gustav Jung",
+        "year": "1934",
+        "chapter_anchor": "第一章：论集体无意识的概念与原型",
+        "canon_sha256": "130830114c39be07cc027b8afae11a3ddc9f016da23261597191ae451f502d18",
+        "verbatim_excerpt": "虽然从本质上讲，构成个人无意识的内容有时属于意识，但是它们已然因为被遗忘或者被压抑而从意识中消失",
+        "char_offset": [
+          29401,
+          29856
+        ],
+        "raw_sha16": "3fcd3fcae2fb8b52",
+        "chunk_sha16": "452923a0a12ef474",
+        "anchor_score": 1.0
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_379bd1aa8b1f78cb",
+        "receipt_id": "vsk_rcpt_09481502923099a2",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-PSY-002:2070368620468e3520c26b7c60280dd4afa82850650dc38b37a13385df305584:fb4f27eebfe6dd8c7e3064eb3e6e6c5e8e78fc3655c66919bb49b6488844d063:fb4f27eebfe6dd8c:2026-11-12T19:40:44Z",
-        "signature": "vsk_sig:25ffc874cf932def42e306824f590c30364352a46bcfd06e97a0f2771fe09e0c6f6e24de132ad37f1d21aadb9d40c2a629b3ad5924821ae1325196975403e509",
-        "slice_sha256_16": "fb4f27eebfe6dd8c",
-        "doc_sha256": "fb4f27eebfe6dd8c7e3064eb3e6e6c5e8e78fc3655c66919bb49b6488844d063",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-PSY-002:130830114c39be07cc027b8afae11a3ddc9f016da23261597191ae451f502d18:88899ced49912dc74c4569cd445f2d542a23fed589595d31ebef706d0a0a4eae:452923a0a12ef474:2026-11-14T19:31:55Z",
+        "signature": "vsk_sig:1d7832ea7823cdc0c9f1bd5f89b5198d72c02d8664b5b0f4891e43146633f222cd020fb4e453a5c0221644c8ab0e291d44b592887db1eaaddaceeb291f4e630c",
+        "slice_sha256_16": "452923a0a12ef474",
+        "doc_sha256": "88899ced49912dc74c4569cd445f2d542a23fed589595d31ebef706d0a0a4eae",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:44Z",
-        "tree_hash": "a05e1def182e92d28f562b71e9b221648fad3a38a5b5ddd7a22bc78d09271cc0",
-        "log_index": 88,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:55Z",
+        "tree_hash": "ce2e3cf9fb7414ecdbdb9b8a8d2e2f4180dff4680e68c10b8320affa516fcf3e",
+        "log_index": 596,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1500,28 +1759,35 @@
         "女性主义精神分析批判（伊里加莱）：批判拉康阳具中心主义象征秩序（Phallogocentrism）将女性界定为纯粹的'否定性匮乏'。"
       ],
       "canon_anchor": {
-        "archival_id": 54816,
-        "title": "二十世纪西方文学理论",
-        "author": "特雷·伊格尔顿 (Terry Eagleton)",
-        "year": "1983",
-        "chapter_anchor": "第五章：镜像阶段与欲望主体 / 无意识如语言般结构",
-        "canon_sha256": "707a405d500665288127bba47df3efd2f73470929b22b53b1c915e40b5caf483",
-        "verbatim_excerpt": "镜像阶段是一个戏剧性的过程，它促使主体从内在无能的碎裂感知投射出一个虚幻完整的外部形象。这一自我从其形成的第一天起，就是建立在原初异化与误认的基础之上的。"
+        "archival_id": 310709,
+        "title": "Écrits: A Selection (拉康选集)",
+        "author": "Jacques Lacan",
+        "year": "1966",
+        "chapter_anchor": "The Mirror Stage as Formative of the I Function",
+        "canon_sha256": "b43a9f088219fb8926eeb8d12444627ed20bc57979ffeaf1f145f8c31cc4d1b2",
+        "verbatim_excerpt": "imaginary couple of the mirror stage, through that counter-nature that it manifests, if it must",
+        "char_offset": [
+          559394,
+          560226
+        ],
+        "raw_sha16": "5d82cfdcc49ba801",
+        "chunk_sha16": "0728c181b3f1d4e8",
+        "anchor_score": 0.9
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_0f6dc7b82fa57344",
+        "receipt_id": "vsk_rcpt_200615961b1e3a7d",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-PSY-003:707a405d500665288127bba47df3efd2f73470929b22b53b1c915e40b5caf483:31449f2eb8490f6f462cc012d13b2a24bbcfea9a5402276b9000e34048bed986:31449f2eb8490f6f:2026-11-12T19:40:44Z",
-        "signature": "vsk_sig:b367687b690367f4296c53332548338b1fffeb31aa53e89aa92d075eb13cee3a8a6e0d1c3382f819bb4774edfcce6eb179c999c7e6b63c2b48b70d483ed1ee02",
-        "slice_sha256_16": "31449f2eb8490f6f",
-        "doc_sha256": "31449f2eb8490f6f462cc012d13b2a24bbcfea9a5402276b9000e34048bed986",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-PSY-003:b43a9f088219fb8926eeb8d12444627ed20bc57979ffeaf1f145f8c31cc4d1b2:cac2570054b464cceabd38b7d6b2e9440526781ce386b9e23700bfc74f71778f:0728c181b3f1d4e8:2026-11-14T19:31:57Z",
+        "signature": "vsk_sig:2141ddb4162fa3d3be35eea4d2459cd3ef112589b94bdcb90fcda52f702884a2c6e0fd892594305086b61a49b766aea528b58e450bdce81864682c4ef328c807",
+        "slice_sha256_16": "0728c181b3f1d4e8",
+        "doc_sha256": "cac2570054b464cceabd38b7d6b2e9440526781ce386b9e23700bfc74f71778f",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:44Z",
-        "tree_hash": "a31b35a6a488b311e0a99750a870a10a6e7ae6146feb283fd89116f7e3cfa76e",
-        "log_index": 89,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:57Z",
+        "tree_hash": "8ea1f9db07fd5bdf7d8c08419d89b7732e81cd40dbd8e637572fedd583dc2eab",
+        "log_index": 597,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1542,26 +1808,33 @@
       "canon_anchor": {
         "archival_id": 35534,
         "title": "Mind in Society: The Development of Higher Psychological Processes",
-        "author": "Vygotsky, L. S.",
-        "year": "1980",
-        "chapter_anchor": "原典实物核心章节",
+        "author": "Lev Vygotsky",
+        "year": "1978",
+        "chapter_anchor": "Chapter 6: Interaction Between Learning and Development · ZPD",
         "canon_sha256": "ff3c84665fe249fdbcdca4d2ca854f5c2089a3e70baa2bbf8816c90315606b21",
-        "verbatim_excerpt": "最近发展区是实际发展水平与潜在发展水平之间的距离。前者由独立解决问题的能力决定，而后者则是在成人指导下或在更有能力的同伴协助下解决问题所展现的能力。"
+        "verbatim_excerpt": "To implement the concept of the zone of proximal development in instruction, psychologists and educators",
+        "char_offset": [
+          318242,
+          319105
+        ],
+        "raw_sha16": "1b5c11e6c9ea7599",
+        "chunk_sha16": "4491399760aa382f",
+        "anchor_score": 0.975
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_7fd9971c881d47e5",
+        "receipt_id": "vsk_rcpt_20663fe40254697e",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-PSY-004:ff3c84665fe249fdbcdca4d2ca854f5c2089a3e70baa2bbf8816c90315606b21:f2f04b91bf0f95bd5445259844fd63e2330d30bb4bf2eabf9f18bfed3c29df19:f2f04b91bf0f95bd:2026-11-12T19:40:44Z",
-        "signature": "vsk_sig:6bab087a70f5bab741789ce544de6e543cc2b2666fd4f3d18edee55bbebef215b74d3c6bbbca040ebc4f143f6eb55416e8e48d38ddd6b7e7cc51ab7b936bbc0b",
-        "slice_sha256_16": "f2f04b91bf0f95bd",
-        "doc_sha256": "f2f04b91bf0f95bd5445259844fd63e2330d30bb4bf2eabf9f18bfed3c29df19",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-PSY-004:ff3c84665fe249fdbcdca4d2ca854f5c2089a3e70baa2bbf8816c90315606b21:1e98b8b2ee803da9784f858d18eac065410382d482f5ffa9b723618b0f867a1b:4491399760aa382f:2026-11-14T19:31:58Z",
+        "signature": "vsk_sig:053d575ebb65ed24f62b748ce1ceed2d6479e212436a39f5e6e0449e96ee027626c63fe478a64a3b56117b1f35da67d73a9793de04dab42bffa958398e5f4a00",
+        "slice_sha256_16": "4491399760aa382f",
+        "doc_sha256": "1e98b8b2ee803da9784f858d18eac065410382d482f5ffa9b723618b0f867a1b",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:44Z",
-        "tree_hash": "b4a223284c7500d0a0989eadb40a86a5ba19c68852a3dfef9c6437be91973d42",
-        "log_index": 90,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:58Z",
+        "tree_hash": "c8f8b061912f02c5027d8f90871129beb1b6afab4a89a437d011b6c76108a62f",
+        "log_index": 598,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1580,28 +1853,35 @@
         "当代婴儿认知实验反驳：现代视线偏好实验证明婴儿早在几个月大时已具备朴素物理学知识，指责皮亚杰因动作测试缺陷而严重低估幼童早期心智能力。"
       ],
       "canon_anchor": {
-        "archival_id": 452451,
-        "title": "A Psicologia da Inteligência",
-        "author": "Piaget, Jean",
-        "year": "2013",
-        "chapter_anchor": "原典实物核心章节",
-        "canon_sha256": "ff3f8cbc8a2399a7cab829b40902f7814768ed40fb008fe84a7948a7dcbb555a",
-        "verbatim_excerpt": "认知并非由客体所印刻，亦非单纯由主体所先验预制。认识起源于主体与客体之间的相互作用，是通过同化与顺应的连续平衡过程在活动中建构出来的。"
+        "archival_id": 617435,
+        "title": "The Psychology of the Child (儿童心理学与认知图式)",
+        "author": "Jean Piaget",
+        "year": "1969",
+        "chapter_anchor": "Chapter 3: The Concrete Operations and Cognitive Schemas",
+        "canon_sha256": "c4c8f5bb842efd4a5f8e621d5145f1e410a111efe83cc866d10b5d0d5ba1dbc3",
+        "verbatim_excerpt": "We have just described the cognitive aspect of the developmental process which connects the structures of the initial sensori-motor level with those of the level of concrete operations that is reached between seven and eleven.",
+        "char_offset": [
+          184421,
+          184920
+        ],
+        "raw_sha16": "a956c810b5acadae",
+        "chunk_sha16": "940a9e185e3e5c1f",
+        "anchor_score": 0.6
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_fa92ec238f88b657",
+        "receipt_id": "vsk_rcpt_e078f25a0dbbbe60",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-PSY-005:ff3f8cbc8a2399a7cab829b40902f7814768ed40fb008fe84a7948a7dcbb555a:0aa06b3cade4fc54f7aa8b38ceb603f03ddb0c558e02a7da048fb5f997dd2744:0aa06b3cade4fc54:2026-11-12T19:40:44Z",
-        "signature": "vsk_sig:40c7b7ac7846a88c4515b91d21dd7add8ee6a167a53428a6cd52d0feb9240a6561a0b36ea9e136be049f0245c174d1f9a85d6274dcc54fafacc3ad72c95dae0f",
-        "slice_sha256_16": "0aa06b3cade4fc54",
-        "doc_sha256": "0aa06b3cade4fc54f7aa8b38ceb603f03ddb0c558e02a7da048fb5f997dd2744",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-PSY-005:c4c8f5bb842efd4a5f8e621d5145f1e410a111efe83cc866d10b5d0d5ba1dbc3:64ca57c3ed38da3c947c30881e1ae36595927dc5c69dfbf3d274b791328eeef4:940a9e185e3e5c1f:2026-11-14T19:31:59Z",
+        "signature": "vsk_sig:4c653d6b904a957aa2470ef10df3a672e97e81fd4fd3be28ea6b1f8f9f1ba077da6ff0660da9717e07e45dfc008127fc9778908d7fb182459dbd3efd75e3cf0b",
+        "slice_sha256_16": "940a9e185e3e5c1f",
+        "doc_sha256": "64ca57c3ed38da3c947c30881e1ae36595927dc5c69dfbf3d274b791328eeef4",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:44Z",
-        "tree_hash": "6bf7896cad32e08a97f3768ec497f67da2d34d000a144c5f0a74e5c9346ac3af",
-        "log_index": 91,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:31:59Z",
+        "tree_hash": "e44007122371607286d5114c56c3eba4534848e327283912c2e63df5d9c8c5ff",
+        "log_index": 599,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1621,27 +1901,34 @@
       ],
       "canon_anchor": {
         "archival_id": 809,
-        "title": "《理解媒介》第一章",
-        "author": "马歇尔·麦克卢汉 (Marshall McLuhan)",
+        "title": "Understanding Media: The Extensions of Man (理解媒介)",
+        "author": "Marshall McLuhan",
         "year": "1964",
-        "chapter_anchor": "Foundational Monograph & Anchor Chapter",
+        "chapter_anchor": "Chapter 1: The Medium is the Message",
         "canon_sha256": "0f5a0ccbf480e89fc0f19211388b9f7a4205f8f6cb666bf10f8d594d99d6f609",
-        "verbatim_excerpt": "任何媒介（即人的任何延伸）对个人和社会产生的影响，都是由于新的尺度所引起的；因为任何一种延伸，都在我们事务中引入了新的尺度。媒介即是讯息。"
+        "verbatim_excerpt": "一般意义是：人的行为的尺度、速度或模式的变化，新媒介的互动，因此（就革新而言），我们说“（新）媒介即讯息",
+        "char_offset": [
+          320610,
+          321081
+        ],
+        "raw_sha16": "a5f59a3742662afc",
+        "chunk_sha16": "229c3060e3e05fea",
+        "anchor_score": 1.0
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_c601355d63cef801",
+        "receipt_id": "vsk_rcpt_90b1e328aebacebb",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-COMM-001:0f5a0ccbf480e89fc0f19211388b9f7a4205f8f6cb666bf10f8d594d99d6f609:b9f3cd6b879b9ecb3d73b0c9a0347bb0b45cdeebda8ba82e697c4f435f9ff1e0:b9f3cd6b879b9ecb:2026-11-12T19:40:44Z",
-        "signature": "vsk_sig:ace74d7d74b784d49dd2bbae1d02d5580a7857453761c20265b4e5b50e303e8d034d867d58ba53e722e23da9703edd9809bb653c6eee8ffe3ee046377ffb2601",
-        "slice_sha256_16": "b9f3cd6b879b9ecb",
-        "doc_sha256": "b9f3cd6b879b9ecb3d73b0c9a0347bb0b45cdeebda8ba82e697c4f435f9ff1e0",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-COMM-001:0f5a0ccbf480e89fc0f19211388b9f7a4205f8f6cb666bf10f8d594d99d6f609:e2e4c97290ec1e4f7fbd2efab1f55e3172b2282ca87352c34cd226f09f36b34f:229c3060e3e05fea:2026-11-14T19:32:00Z",
+        "signature": "vsk_sig:4ba1767648cc6219cb43870e6736db373bae6a8526975385fbcbd727b6a62c87eeb8b7ce9ea56a58e480a842f9b8e9a16e99c49196e70c34a41ee99429b88e07",
+        "slice_sha256_16": "229c3060e3e05fea",
+        "doc_sha256": "e2e4c97290ec1e4f7fbd2efab1f55e3172b2282ca87352c34cd226f09f36b34f",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:44Z",
-        "tree_hash": "02ed102d842b83b3a6167fee3698a1fa3c10469305a12f1c08d3217486657758",
-        "log_index": 92,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:32:00Z",
+        "tree_hash": "05ed82943d818cb98cf39d1da0c1979e3803e6c6a38efd35555840bf2f04eeff",
+        "log_index": 600,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1660,28 +1947,35 @@
         "数字时代区块链NFT原真性反讽：在纯数字无损复制时代，资本试图通过加密密码学SHA-256哈希强行制造人工稀缺性，试图在数字废墟上重构人造'灵光'。"
       ],
       "canon_anchor": {
-        "archival_id": 2714,
-        "title": "巴黎，19世纪的首都（拱廊街计划）",
-        "author": "[德] 瓦尔特·本雅明",
-        "year": "典藏",
-        "chapter_anchor": "拱廊街计划 / 波德莱尔与现代生活抒情诗的英雄主义",
-        "canon_sha256": "698beb715a3acb123109fa2bf3678ef99e370abf0bc689d3209163d3ecc3681c",
-        "verbatim_excerpt": "哪怕最完美的复制品也缺少一种要素：艺术作品的此时此地性——即它在产生地点所拥有的独一无二的存在。原真性完全逃离了技术的复制，艺术作品的灵光在机械复制时代凋谢了。"
+        "archival_id": 126936,
+        "title": "La obra de arte en la época de su reproductibilidad técnica (机械复制时代的艺术作品)",
+        "author": "Walter Benjamin",
+        "year": "1936",
+        "chapter_anchor": "Capítulo II: El aquí y ahora de la obra de arte · El concepto de aura",
+        "canon_sha256": "e287ac6e8172dcceaccaca48163699967f0cc8e93d75ced37c3e8565a9c63733",
+        "verbatim_excerpt": "Benjamin denomina aura a esta lejanía: es el aquí y ahora, que en la originalidad de la obra expresa el misterio, la conmoción o la angustia del creador en el proceso creativo.",
+        "char_offset": [
+          318,
+          846
+        ],
+        "raw_sha16": "a25b7e3aa4b0fa59",
+        "chunk_sha16": "181d5221f8d896cc",
+        "anchor_score": 0.65
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_d172c1a580e5e6d9",
+        "receipt_id": "vsk_rcpt_15f4f2f7b853885f",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-COMM-002:698beb715a3acb123109fa2bf3678ef99e370abf0bc689d3209163d3ecc3681c:6c0d98fd7b9c1dfce7b60b2b0f33206aeecf3cc84427bb155e84f3598293f2c5:6c0d98fd7b9c1dfc:2026-11-12T19:40:44Z",
-        "signature": "vsk_sig:75ac716145e3db50b234ea1a0727cf257f03ac63245f702348abe8ec0dabed0331bc3caabfafe1282c195da65de5746e8e3e2f11f8c300f0716dbad7ce852306",
-        "slice_sha256_16": "6c0d98fd7b9c1dfc",
-        "doc_sha256": "6c0d98fd7b9c1dfce7b60b2b0f33206aeecf3cc84427bb155e84f3598293f2c5",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-COMM-002:e287ac6e8172dcceaccaca48163699967f0cc8e93d75ced37c3e8565a9c63733:5f79092be52c67ff5ba3bb68c5159f04ff032355f991366bacb9eee5d981a186:181d5221f8d896cc:2026-11-14T19:32:00Z",
+        "signature": "vsk_sig:acc5bc64bcdca6852cf4a07c14d39e1b1bdc4b15b64f763d04bef44cbb8c76a25f29c1d4fc1ecf78bc28d9d28021dfa4d617eaeb27354dbce5ebd11f1eeb3e04",
+        "slice_sha256_16": "181d5221f8d896cc",
+        "doc_sha256": "5f79092be52c67ff5ba3bb68c5159f04ff032355f991366bacb9eee5d981a186",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:44Z",
-        "tree_hash": "5134947f57d836854b7aa8eeac31e1ac44068abc2a4a51344c5775fcbf5c8bb9",
-        "log_index": 93,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:32:00Z",
+        "tree_hash": "3517fbd3a3b359739ff1b4cefd0521173cd5420b6eb0feb39999293f4479e260",
+        "log_index": 601,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1701,38 +1995,45 @@
       ],
       "canon_anchor": {
         "archival_id": 224369,
-        "title": "《娱乐至死》 (Amusing Ourselves to Death)",
-        "author": "尼尔·波兹曼",
-        "year": "2011",
-        "chapter_anchor": "Foundational Monograph & Anchor Chapter",
+        "title": "Amusing Ourselves to Death (娱乐至死)",
+        "author": "Neil Postman",
+        "year": "1985",
+        "chapter_anchor": "第一章：媒介即隐喻",
         "canon_sha256": "e031fcaaca35a7c691a821688330fdf91fa8e02b7152d54c4e5324156ed6d33d",
-        "verbatim_excerpt": "奥威尔害怕的是那些剥夺我们信息的人。赫胥黎害怕的则是有人给我们太多信息，使我们陷入被动和自私。奥威尔害怕真理被隐瞒，赫胥黎害怕真理被淹没在无聊的琐事海洋中。"
+        "verbatim_excerpt": "我们的政治、宗教、新闻、体育、教育和商业都心甘情愿地成为娱乐的附庸，毫无怨言，甚至无声无息，其结果是我们成了一个娱乐至死的物种",
+        "char_offset": [
+          1060,
+          1522
+        ],
+        "raw_sha16": "499c0eceddf554c2",
+        "chunk_sha16": "5d2cda48ee954bb9",
+        "anchor_score": 1.0
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_e91908bdc4214167",
+        "receipt_id": "vsk_rcpt_5ff187cc0c000b1b",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-COMM-003:e031fcaaca35a7c691a821688330fdf91fa8e02b7152d54c4e5324156ed6d33d:87e1a28726f5b57201904d3137b5d87487156ab265d0b26e57d91542f8bb6763:87e1a28726f5b572:2026-11-12T19:40:44Z",
-        "signature": "vsk_sig:ddb1340e723a01904a19041ef72411905562a6b3330535e2ac8083f8d49d8eb0a38e496d88043df973a5805750bd0c8309ee446abc09b343eaa961a5d0dffe02",
-        "slice_sha256_16": "87e1a28726f5b572",
-        "doc_sha256": "87e1a28726f5b57201904d3137b5d87487156ab265d0b26e57d91542f8bb6763",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-COMM-003:e031fcaaca35a7c691a821688330fdf91fa8e02b7152d54c4e5324156ed6d33d:f8e00c693f5e8c7e7893c53236b1b6263d790a1bcef4012143e9e5f238d4a5c8:5d2cda48ee954bb9:2026-11-14T19:32:01Z",
+        "signature": "vsk_sig:5f08a10a30c5f67304cf88df8ea0698f94f9910a61cd1215bc6da77d13703f56e0a59c26056a862a911a9af96c86bb811b7e08b5ccefa328e85eb9abe4154802",
+        "slice_sha256_16": "5d2cda48ee954bb9",
+        "doc_sha256": "f8e00c693f5e8c7e7893c53236b1b6263d790a1bcef4012143e9e5f238d4a5c8",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:44Z",
-        "tree_hash": "31dd11339f2440f7273cd78d04363c2e740e78444a079fadbe0005855c1b27c4",
-        "log_index": 94,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:32:01Z",
+        "tree_hash": "666fe9214602b88b33dfc23216db94887ac791f10ba2ded269bec369388fd7b5",
+        "log_index": 602,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
       "concept_id": "VS-COMM-004",
-      "name_zh": "公共领域的结构转型（The Structural Transformation of the Public Sphere）",
-      "name_en": "The Structural Transformation of the Public Sphere",
+      "name_zh": "公共领域与交往理性（The Public Sphere and Communicative Rationality）",
+      "name_en": "The Public Sphere and Communicative Rationality",
       "discipline": "传播学与政治社会学",
       "discipline_code": "COMM",
       "primary_thinker": "于尔根·哈贝马斯 (Jürgen Habermas)",
-      "historical_period": "法兰克福学派第二代开山之作 (1962)",
-      "core_thesis": "18世纪由独立市民在沙龙与咖啡馆依靠平等、非功利理性批判对话构成的资产阶级公共领域，在垄断资本主义与大众传媒公关操弄下蜕化为被动消费大众与政商公关表演的剧场，引发交往理性危机。",
+      "historical_period": "后法兰克福学派商谈民主理论 (2005)",
+      "core_thesis": "现代民主宪政国家依赖于政治公共领域中公民平等的相互承认与交往理性；信教与世俗公民必须超越世界观边界进行理性商谈，将规范性共识建立在反思性学习与论证的基础上。",
       "formal_kernel": "哈贝马斯在《公共领域的结构转型》中考察了中介于市民社会与国家之间批判性维度的兴衰。古代属于'代表型公开性'（君王通过炫耀仪式展现威权）。18世纪伴随早期商品经济与启蒙报刊，私人聚集在咖啡馆与沙龙就共同事务展开无强制力量、只服从'较好论据的力量'（Zwangloser Zwang des besseren Arguments）的公共理性商谈，形成批判性公众。20世纪晚期资本主义跨国财团与福利国家科层制相互渗透，大众传媒被广告与政治公关技术（Spin doctors）所俘获，公共领域发生封建化退化（Refeudalization），公民退化为被动接受政治广告营销的冷漠消费者。",
       "dialectical_disputes": [
         "多元亚文化公共领域批评（南希·弗雷泽）：指责哈贝马斯的古典公共领域预设了阶级与性别的排他性（白人资产阶级男性特权），忽视了工人阶层与女性'次属反公众'（Subaltern counterpublics）的历史斗争；",
@@ -1740,28 +2041,35 @@
         "交往行动理论最终定型：哈贝马斯在1981年出版两卷本《交往行动理论》，将公共领域进一步形式化为主体间通过论辩寻求真理、正当与真诚共识的无限制交往共同体。"
       ],
       "canon_anchor": {
-        "archival_id": 73004,
-        "title": "分裂的西方（指明21世纪国际政治的核心思路） (译文经典)",
-        "author": "尤尔根·哈贝马斯(Jurgen Habermas)",
-        "year": "2019",
-        "chapter_anchor": "原典实物核心章节",
-        "canon_sha256": "eae3968f95c1d472dd44702e3117dc85a24b9106f9d2fa49be22cc72f4b3db48",
-        "verbatim_excerpt": "资产阶级公共领域的基本原则是：把所有私人事务置于公众面前，不凭权威而单凭论据的力量来证明其合理性。在现代消费社会中，理性的商谈退化为制造共识的操纵技术。"
+        "archival_id": 72968,
+        "title": "Zwischen Naturalismus und Religion (在自然主义与宗教之间)",
+        "author": "Jürgen Habermas",
+        "year": "2005",
+        "chapter_anchor": "第五章 公共领域中的宗教：公共理性使用的认知预设",
+        "canon_sha256": "1afc7c5c2309cc30cc4e627abf9b344ef78db5dd6367f8a2fcee4acf36e47f39",
+        "verbatim_excerpt": "在政治的公共领域（Öffentlichkeit）中，即使那种在小硬币上涉及的国民团结，也必须超越世界观的边界而加以掂量。例如，相互承认意味着，信教的和世俗的公民都准备好，在公开辩论中，相互倾听和学习。在文明环境的政治美德中，表达出某些认识态度（kognitive Einstellungen）。这些不能被规定，只能学着做。从这种情况出发，可能得出一个结论——在我们的关系中，对之尤其感兴趣的结论。自由国家要求她的国民能够超越世界观的局限进行合作，这种在宗教和世俗两方面都必需的认识态度，已经作为历史学习过程的结果而存在，这一前提必须由国家确保",
+        "char_offset": [
+          3474,
+          3745
+        ],
+        "raw_sha16": "d35ac38888ab513a",
+        "chunk_sha16": "d35ac38888ab513a",
+        "anchor_score": 1.0
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_3937f3c3c71af16b",
+        "receipt_id": "vsk_rcpt_38f15296ad46c758",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-COMM-004:eae3968f95c1d472dd44702e3117dc85a24b9106f9d2fa49be22cc72f4b3db48:a58501d5a3518b48cc0c197cb41ee0a96f15f5395f5b99b34cd916ab9df44dfe:a58501d5a3518b48:2026-11-12T19:40:44Z",
-        "signature": "vsk_sig:d4f1e37329c7da61ac4b908b3225b4d5dfc67cc35c3d6bcb206a2d1938244cb817b522a214703495dd7fb250ee7067cfc00d415f5b94aeddec79e01fcf6d3c02",
-        "slice_sha256_16": "a58501d5a3518b48",
-        "doc_sha256": "a58501d5a3518b48cc0c197cb41ee0a96f15f5395f5b99b34cd916ab9df44dfe",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-COMM-004:1afc7c5c2309cc30cc4e627abf9b344ef78db5dd6367f8a2fcee4acf36e47f39:9a13aa52caa5e2241e454631c26db1bd087380faddedb6053a2925dfd7f00415:d35ac38888ab513a:2026-11-26T17:12:58Z",
+        "signature": "vsk_sig:b55b56db3fafa18c31ea09d1f3f737e721785c0768f2c71b120250093b6e83b2a7d207248b7596d1f6fbf4dfb23e7925c1e4ab2e2be4155b84bb8df2b7997c0a",
+        "slice_sha256_16": "d35ac38888ab513a",
+        "doc_sha256": "9a13aa52caa5e2241e454631c26db1bd087380faddedb6053a2925dfd7f00415",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:44Z",
-        "tree_hash": "841641a2935940c9006eb0b74a68157fc9e313e079ba98f2304e042bd8f7bf11",
-        "log_index": 95,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-26T17:12:58Z",
+        "tree_hash": "fab1b91083092b4be8387b1722f755682dab891b94190655b8069ab7efec37a7",
+        "log_index": 2867,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1780,28 +2088,35 @@
         "虚拟现实元宇宙与生成式AI验证：大语言模型（LLM）基于符号自身概率分布自我生成现实，完美印证鲍德里亚'符号制造超真实'的先知预言。"
       ],
       "canon_anchor": {
-        "archival_id": 221,
-        "title": "象征之林",
-        "author": "[英]维克多•特纳",
-        "year": "2012",
-        "chapter_anchor": "《象征之林》社会学正典理论互镜补充原本",
-        "canon_sha256": "267058c20eae617aef4d96228bdd797417d0db8a1a764074dc343def311a6c17",
-        "verbatim_excerpt": "仿真不再是关于某个领地、某个所指存在物或某个实体的仿真。它是凭借模型来生成一个没有原初实体或现实的真实——一种超真实。"
+        "archival_id": 85405,
+        "title": "Simulacres et Simulation (拟像与仿真)",
+        "author": "Jean Baudrillard",
+        "year": "1981",
+        "chapter_anchor": "Chapitre I: La précession des simulacres",
+        "canon_sha256": "b28fca08785af03502285c45af1b5ee6e965bc7f39729d451481f1a97288632e",
+        "verbatim_excerpt": "Les seconds inaugurent l’ère des simulacres et de la simulation, où il n’y a plus de Dieu pour reconnaître",
+        "char_offset": [
+          13605,
+          14096
+        ],
+        "raw_sha16": "09944a72fd60ce81",
+        "chunk_sha16": "122e8beae219fbdc",
+        "anchor_score": 0.3
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_7882ad10bc42641b",
+        "receipt_id": "vsk_rcpt_ef4cbb9741fbba80",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-COMM-005:267058c20eae617aef4d96228bdd797417d0db8a1a764074dc343def311a6c17:97ec6d81be4bafcf7328b1e500919521f3a921aa7e2160ccffc3b87898520cc6:97ec6d81be4bafcf:2026-11-12T19:40:44Z",
-        "signature": "vsk_sig:77ec841367fcb2acace2ea41c9055aa3f4fd0c63b1e5065e5e2a3ac5ceedde6a537fc59a3d7544e04e4ddba5fdd49dc05b796726463285c5f947583a926ad20d",
-        "slice_sha256_16": "97ec6d81be4bafcf",
-        "doc_sha256": "97ec6d81be4bafcf7328b1e500919521f3a921aa7e2160ccffc3b87898520cc6",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-COMM-005:b28fca08785af03502285c45af1b5ee6e965bc7f39729d451481f1a97288632e:b7bc0f6340add61e982f61e31ad49f08c5fccea5d4c941715416ec0a0d1e3f33:122e8beae219fbdc:2026-11-14T19:32:02Z",
+        "signature": "vsk_sig:ee154bcdf5fe2094dfeaf6624b507153c6f96d0c88938e7b236b5f75c5519824015ed5604bdf3c199a12a2bf67cb397ce7a37612b52cd8f35ea47692eee1c900",
+        "slice_sha256_16": "122e8beae219fbdc",
+        "doc_sha256": "b7bc0f6340add61e982f61e31ad49f08c5fccea5d4c941715416ec0a0d1e3f33",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:44Z",
-        "tree_hash": "d7957266ea24abe3c63d808153585e7207664ebc0b5637c626394b6b1f6941bf",
-        "log_index": 96,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:32:02Z",
+        "tree_hash": "e8f1280089320cda03078258aaa2888ebfe6d1c610eb4fdf99b3041ea12a54f6",
+        "log_index": 604,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1820,28 +2135,35 @@
         "拉卡托斯精致证伪主义折中：将波普尔朴素证伪升级为科学研究纲领理论，保护带可以调整，硬核由消极启发法屏蔽保护。"
       ],
       "canon_anchor": {
-        "archival_id": 575,
-        "title": "《实在论与科学的目标: 科学发现的逻辑后记I》",
-        "author": "卡尔·波普尔 (Karl R. Popper)",
-        "year": "1983",
-        "chapter_anchor": "Foundational Monograph & Anchor Chapter",
-        "canon_sha256": "1f9e8c251f93f89784a92e2fe6895aba73407ce876db82d9d46c2fd2a0629cd8",
-        "verbatim_excerpt": "我要求一个经验科学系统的形式必须能使它在经验的意义上通过反驳而被检验。衡量一种理论之科学地位的标准是它的可证伪性、可反驳性或可检验性。"
+        "archival_id": 747994,
+        "title": "Conjectures and Refutations: The Growth of Scientific Knowledge (猜想与反驳)",
+        "author": "Karl R. Popper",
+        "year": "1963",
+        "chapter_anchor": "Chapter 1: Science: Conjectures and Refutations · Falsification",
+        "canon_sha256": "c04561a465ed91bb02bbd8c0299547dee4884bf94f09c8c296ae55491a55e643",
+        "verbatim_excerpt": "See chapter 10, below.) 既然這裡的“正確”指的是“適用”，那麼這個斷言實際上就等於說“經典力學的概念在它適用的地方就適用”——這本身並沒有多大意義",
+        "char_offset": [
+          453609,
+          454183
+        ],
+        "raw_sha16": "211f0d1a62d02941",
+        "chunk_sha16": "da9f1f8247eacf77",
+        "anchor_score": 0.4
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_f25e3213836b331c",
+        "receipt_id": "vsk_rcpt_cebdcd69c5136ce3",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-SCI-001:1f9e8c251f93f89784a92e2fe6895aba73407ce876db82d9d46c2fd2a0629cd8:ccf73fabcc70f7e2651f80ed7312006d0efda6682a025637d34ec8ce222b341c:ccf73fabcc70f7e2:2026-11-12T19:40:44Z",
-        "signature": "vsk_sig:801a4a64fd307ce3d01db2638ec0218d5234068de533d926c7e28741bf6461a15bc36389906716a40c2ab1fb2f111eb6fdfc94d00ff769930a47482bd3550b08",
-        "slice_sha256_16": "ccf73fabcc70f7e2",
-        "doc_sha256": "ccf73fabcc70f7e2651f80ed7312006d0efda6682a025637d34ec8ce222b341c",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-SCI-001:c04561a465ed91bb02bbd8c0299547dee4884bf94f09c8c296ae55491a55e643:95d23c450af6da4060e279e9d15a41aad837321c4460d03e85cbff7ff8872313:da9f1f8247eacf77:2026-11-14T19:32:05Z",
+        "signature": "vsk_sig:9f299ffe1825cbe21d677279203d4510e38d2e4f2e8de5cb728be15880d8153d8cb4db8dd229d9e34e34e30f8fe153332698392ac9e770de927b775692d56701",
+        "slice_sha256_16": "da9f1f8247eacf77",
+        "doc_sha256": "95d23c450af6da4060e279e9d15a41aad837321c4460d03e85cbff7ff8872313",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:44Z",
-        "tree_hash": "d28a16b0e624c8be1bfffdf4a62c1f98d121131a1c7d3c28d64bf8fc5ea5c2f2",
-        "log_index": 97,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:32:05Z",
+        "tree_hash": "6754a51a6798d47a5a0bc0cc99bc7dbf0834894d58a5fe00ee57fed156cb9604",
+        "log_index": 605,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1860,28 +2182,35 @@
         "夏佩尔与劳丹理性渐进主义修正：反驳不可通约性神话，证明不同理论在具体经验问题解决能力上依然存在客观合理的评价比较标准。"
       ],
       "canon_anchor": {
-        "archival_id": 12935,
-        "title": "科学革命的结构",
-        "author": "[美]托马斯·库恩 & [美]伊安·哈金 (导读)",
-        "year": "2019",
-        "chapter_anchor": "原典实物核心章节",
-        "canon_sha256": "94bd2450931566420b7a80374bbbf193e2cbf591176b42018a53e65326c6f877",
-        "verbatim_excerpt": "科学革命是那些非累积性的发展事件，在其中，旧范式全部或部分地被一个不相容的新范式所取代。当范式改变时，科学家所研究的世界本身也被重新看待了。"
+        "archival_id": 70932,
+        "title": "The Structure of Scientific Revolutions (科学革命的结构)",
+        "author": "Thomas S. Kuhn",
+        "year": "1962",
+        "chapter_anchor": "Chapter II: The Route to Normal Science and Paradigms",
+        "canon_sha256": "3db7b5c65fdac7cce763846a04b0195146394b1d7842fd4feb5efeb884491529",
+        "verbatim_excerpt": "That is the structure of scientific revolutions: normal science with a paradigm and a dedication to solving puzzles; followed by serious anomalies, which lead to a crisis; and finally resolution of the crisis by a new paradigm.",
+        "char_offset": [
+          12578,
+          13031
+        ],
+        "raw_sha16": "dd972c097f722e87",
+        "chunk_sha16": "265751010f09c0f8",
+        "anchor_score": 0.5
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_719d4bb3f5bd1100",
+        "receipt_id": "vsk_rcpt_cbc83da52aea9007",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-SCI-002:94bd2450931566420b7a80374bbbf193e2cbf591176b42018a53e65326c6f877:390e2eb55c8f27d10ae816b69a27229b48df76fbe0e09b78bb9c6d97c88a3eb4:390e2eb55c8f27d1:2026-11-12T19:40:44Z",
-        "signature": "vsk_sig:9f84b106a41357e4ecbef66c45cf71362da9d3803220162203e182429d6ccc7a46df258435119f24edc2be05cc63797e8237d01edc0cfe596d1add8e8c26c708",
-        "slice_sha256_16": "390e2eb55c8f27d1",
-        "doc_sha256": "390e2eb55c8f27d10ae816b69a27229b48df76fbe0e09b78bb9c6d97c88a3eb4",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-SCI-002:3db7b5c65fdac7cce763846a04b0195146394b1d7842fd4feb5efeb884491529:f34196d33afc2ae72b01287a42dceb9c0249ea8fe3e1da276020f17388f46a74:265751010f09c0f8:2026-11-14T19:32:07Z",
+        "signature": "vsk_sig:9b05f8d75169c5d826d19ec88b2b16a0a9a58df0e85c4cfe1d0807215792d17b131d99c64d9674931b232277746a3233dafd926fa7e13046159d2b9907451706",
+        "slice_sha256_16": "265751010f09c0f8",
+        "doc_sha256": "f34196d33afc2ae72b01287a42dceb9c0249ea8fe3e1da276020f17388f46a74",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:44Z",
-        "tree_hash": "397e126c79f38dfd554419826dff3bd5ca18381d791f43386e951a4d663c450c",
-        "log_index": 98,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:32:07Z",
+        "tree_hash": "e81d38f3c7d0f4579825aaf6ad4083cfb39f0a019c4347598ae62d467d872af6",
+        "log_index": 606,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1900,28 +2229,35 @@
         "物理学前沿弦理论评估：当代物理哲学家用拉卡托斯模型拷问弦理论四十年无新实验检验的困境，争辩其究竟是数学进步还是经验退化。"
       ],
       "canon_anchor": {
-        "archival_id": 84243,
-        "title": "Essays in memory of Imre Lakatos",
-        "author": "Emerson, Ralph Waldo",
-        "year": "2019",
-        "chapter_anchor": "原典实物核心章节",
-        "canon_sha256": "ed1c9ee83a3c443b2c4644a5f5bc16e7e67ca312c987f28193a3bb6220e5d3a6",
-        "verbatim_excerpt": "科学研究纲领由消极启发法与积极启发法所界定。消极启发法规定了纲领的硬核是不可动摇的，必须由一圈可调整的辅助假设保护带所包围；而积极启发法指导着如何修正和扩充这一保护带。"
+        "archival_id": 476820,
+        "title": "The Methodology of Scientific Research Programmes (科学研究纲领方法论)",
+        "author": "Imre Lakatos",
+        "year": "1978",
+        "chapter_anchor": "第一章：证伪与科学研究纲领方法论",
+        "canon_sha256": "d03c8782b22bd27911ae11926a63ba5aafbc78aa1e4931d3ceb27c071ad45396",
+        "verbatim_excerpt": "边样，我们可以说，我们必须要求研究纲领的每个步骤是一贯地增加内容的：即每一步骤都构成一个一贯进步的理论问题转换",
+        "char_offset": [
+          36681,
+          37145
+        ],
+        "raw_sha16": "cccd8ae5d0118240",
+        "chunk_sha16": "b4a039dba407aae5",
+        "anchor_score": 1.0
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_b80864107376ae0b",
+        "receipt_id": "vsk_rcpt_0924e7bd6721f73b",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-SCI-003:ed1c9ee83a3c443b2c4644a5f5bc16e7e67ca312c987f28193a3bb6220e5d3a6:f1d535a2673c25d28973a9ffac0551afe8960c3d811081abcdd62fe9379d9804:f1d535a2673c25d2:2026-11-12T19:40:45Z",
-        "signature": "vsk_sig:960ec1b807e0cfd60ff5fbdeac570d30dc13c2516ef0138ea6199c2ab27e410930180d55d3f3281ff4bcfd2443a7e27e4a06c74b9e494d16ffbed033b59a7403",
-        "slice_sha256_16": "f1d535a2673c25d2",
-        "doc_sha256": "f1d535a2673c25d28973a9ffac0551afe8960c3d811081abcdd62fe9379d9804",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-SCI-003:d03c8782b22bd27911ae11926a63ba5aafbc78aa1e4931d3ceb27c071ad45396:22ecc6cbd894e3d1ba268112db5b29eeece214623c523a54ed80e9dcd21b2cf2:b4a039dba407aae5:2026-11-14T19:32:07Z",
+        "signature": "vsk_sig:2cebf924a9ead3d9d9a9512aeeefaa7cc8151ed68ba85544378a8ad2e74c4e89d0804377a342fd0d7443315f1b6e35c8434bab3b82a80b02cdd6b1b30486280e",
+        "slice_sha256_16": "b4a039dba407aae5",
+        "doc_sha256": "22ecc6cbd894e3d1ba268112db5b29eeece214623c523a54ed80e9dcd21b2cf2",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:45Z",
-        "tree_hash": "7b32b9334844f981588c5f49115b3c9c3dee618623c22f2db41fb0e3a9b6c1eb",
-        "log_index": 99,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:32:07Z",
+        "tree_hash": "0fe8e5a1da3d0f42025be8be8a833535f20b9436e7ce65f852b1f78b3495e86b",
+        "log_index": 607,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1941,27 +2277,34 @@
       ],
       "canon_anchor": {
         "archival_id": 85815,
-        "title": "Against Method: Outline of an Anarchist Theory of Knowledge (1975",
-        "author": "Feyerabend, Paul",
-        "year": "1993",
-        "chapter_anchor": "原典实物核心章节",
+        "title": "Against Method: Outline of an Anarchist Theory of Knowledge (反对方法)",
+        "author": "Paul Feyerabend",
+        "year": "1975",
+        "chapter_anchor": "Chapter 1: Anything Goes and Epistemological Anarchism",
         "canon_sha256": "273b55f61a3a8f6487c1ed2a666c7a19bdf1ce17767ea462cca3ec5d699504d2",
-        "verbatim_excerpt": "一切方法论都有其局限性，在历史的所有关头，唯一能在一切境遇下都可以被捍卫的原则就是：怎么都行。科学绝非神圣不可侵犯，它应当服从于民主自由社会的检验。"
+        "verbatim_excerpt": "Anything goes” does not mean that I shall read every single paper that",
+        "char_offset": [
+          446674,
+          447729
+        ],
+        "raw_sha16": "60009656bd113b65",
+        "chunk_sha16": "1587e2964acfe32e",
+        "anchor_score": 0.6
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_c04c0b7a9c236eb1",
+        "receipt_id": "vsk_rcpt_c78b5778e2545206",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-SCI-004:273b55f61a3a8f6487c1ed2a666c7a19bdf1ce17767ea462cca3ec5d699504d2:b533f0a432b5b5961521b8595c38160a32c0a899007a3f77bc28ebca9fd98750:b533f0a432b5b596:2026-11-12T19:40:45Z",
-        "signature": "vsk_sig:c001084e05f243118b3268747c0b650cc028b17ff72d7931c446985133026a3ea09d28f1d44b90a67b48bac4f3a49620522d842d2fa6ba3ac0a5cd73e1e8480e",
-        "slice_sha256_16": "b533f0a432b5b596",
-        "doc_sha256": "b533f0a432b5b5961521b8595c38160a32c0a899007a3f77bc28ebca9fd98750",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-SCI-004:273b55f61a3a8f6487c1ed2a666c7a19bdf1ce17767ea462cca3ec5d699504d2:86fdca57b210257276ccaaeff58976cd724ee2181dba95b6c61a7363bf24497f:1587e2964acfe32e:2026-11-14T19:32:09Z",
+        "signature": "vsk_sig:f5c7bab2f257dad109611247efa68c3f11c9fabb382cf08af4a8f388dff234d1404681226b243c810231ea45c4c81e0c32bde0bee58a82ba2c4350300662c507",
+        "slice_sha256_16": "1587e2964acfe32e",
+        "doc_sha256": "86fdca57b210257276ccaaeff58976cd724ee2181dba95b6c61a7363bf24497f",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:45Z",
-        "tree_hash": "5e813b90e084ab67688b35f6f6efe6852e4bc60e1516391f009ad256c318d7e3",
-        "log_index": 100,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:32:09Z",
+        "tree_hash": "d4843b036a6ef1ff4469da6481e925866c39776027b1f6d08d9c66791ed3cd5d",
+        "log_index": 608,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     },
     {
@@ -1980,28 +2323,35 @@
         "可重复性危机（Replication crisis）与开放科学运动：当代学术界面临撤稿风波与论文工厂，重新激活默顿CUDOS规范作为推动开放数据（Open Access）与透明评审的行动伦理纲领。"
       ],
       "canon_anchor": {
-        "archival_id": 22504,
-        "title": "西方社会学理论：默顿中层理论与社会结构越轨分析",
-        "author": "罗伯特·K·默顿 (Robert K. Merton)",
-        "year": "1949",
-        "chapter_anchor": "[默顿原典研读] 显功能潜功能分析与目标-手段失范理论",
-        "canon_sha256": "a047602873b1849dbd1fa2cfe997a0bfcdeab2b23ffc4d5b47b388b84d8ae533",
-        "verbatim_excerpt": "科学的精神气质是带有情感色彩的一套价值和规范复合体，它是被科学共同体所信奉的公约。普遍主义、公有主义、无私利性和有组织的怀疑论，共同构成了现代科学的道德内核。"
+        "archival_id": 2658,
+        "title": "The Sociology of Science (科学社会学: 科学的精神气质)",
+        "author": "Robert K. Merton",
+        "year": "1973",
+        "chapter_anchor": "Chapter 13: The Normative Structure of Science · CUDOS",
+        "canon_sha256": "9d2aaf1e5efb39dc0cde1b48808c7ded4f2da2b0af3ccf3bb992bf6915c6f960",
+        "verbatim_excerpt": "不过，把重点放在描述17世纪科学实践者的价值观的特征上，就为以后的研究打下了基础，从而得以探索科学的精神特质，并用它来把科学定义为社会和文明的子系统",
+        "char_offset": [
+          63876,
+          64334
+        ],
+        "raw_sha16": "99fde44140351cf9",
+        "chunk_sha16": "eda04c0f7840485d",
+        "anchor_score": 1.0
       },
       "cryptographic_receipt": {
-        "receipt_id": "vsk_rcpt_8c4c5510f0b554dc",
+        "receipt_id": "vsk_rcpt_215d8c07f7b60aee",
         "version": "v2",
         "kid": "ed25519-v1",
         "algorithm": "Ed25519",
-        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-SCI-005:a047602873b1849dbd1fa2cfe997a0bfcdeab2b23ffc4d5b47b388b84d8ae533:c4e2a630349fbf5d7a01b5632373746068229c666ab0b624ebf6872926e851c3:c4e2a630349fbf5d:2026-11-12T19:40:45Z",
-        "signature": "vsk_sig:a05c69fbe2db511d19adb727e6bc12a28564ad356457e4731d82078686d8f6b8798b4601b3f8fc377d03fea4ed172749d5f3e640b6387e2000de9ba5ae443d02",
-        "slice_sha256_16": "c4e2a630349fbf5d",
-        "doc_sha256": "c4e2a630349fbf5d7a01b5632373746068229c666ab0b624ebf6872926e851c3",
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:VS-SCI-005:9d2aaf1e5efb39dc0cde1b48808c7ded4f2da2b0af3ccf3bb992bf6915c6f960:6ccbc59cbfe1340c770a47052d7e150eaba7a0d4714b9fc62258f159ad0aa713:eda04c0f7840485d:2026-11-14T19:32:11Z",
+        "signature": "vsk_sig:8cea3fecb9e36c96073969f85b3b3aeb46dd216d22d419b98649c1f27b157f8a6f9da33f0eefe5b277d44dd9b788d8ac09e7bfc648137ed4487450945395c008",
+        "slice_sha256_16": "eda04c0f7840485d",
+        "doc_sha256": "6ccbc59cbfe1340c770a47052d7e150eaba7a0d4714b9fc62258f159ad0aa713",
         "public_key": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
-        "timestamp": "2026-11-12T19:40:45Z",
-        "tree_hash": "f22253c630b2c967eeee31497174438a1735dfa7b94d7d3f1a34fc80abd62277",
-        "log_index": 101,
-        "sovereign_issuer": "VeriScope Sovereign Evidence Port (VeriScope Authoritative Canon Vault)"
+        "timestamp": "2026-11-14T19:32:11Z",
+        "tree_hash": "e41861b0d62a9241c25443303b81f0de087096cd72afa89b16a76696e4f48106",
+        "log_index": 609,
+        "sovereign_issuer": "VeriScope Sovereign Evidence Harbor"
       }
     }
   ]

@@ -176,7 +176,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-### 📚 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
+### 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
 - [WorldCat 全球公立图书馆藏考据](https://www.worldcat.org/search?q=Nassim%20Nicholas%20Taleb%2C%20Skin%20in%20the%20Game%3A%20Hidden%20Asymmetries%20in%20Daily%20Life%2C%20Random%20House%20%282018%29%2C%20Introduction%20%26%20Chapter%201.)
 - [京东官方正版自营寻源](https://search.jd.com/Search?keyword=Nassim%20Nicholas%20Taleb%2C%20Skin%20in%20the%20Game%3A%20Hidden%20Asymmetries%20in%20Daily%20Life%2C%20Random%20House%20%282018%29%2C%20Introduction%20%26%20Chapter%201.)
 - [Amazon 原版图书寻源](https://www.amazon.com/s?k=Nassim%20Nicholas%20Taleb%2C%20Skin%20in%20the%20Game%3A%20Hidden%20Asymmetries%20in%20Daily%20Life%2C%20Random%20House%20%282018%29%2C%20Introduction%20%26%20Chapter%201.)
@@ -194,7 +194,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-## 📖 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
+## 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
 
 > 当在研究报告、咨询方案、学术论文或 AI 生成内容中采纳本标准件的核心裁决与因果链时，请按照以下规范保留出处归属与法定存证编码：
 

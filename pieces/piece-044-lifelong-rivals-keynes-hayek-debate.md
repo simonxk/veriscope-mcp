@@ -174,7 +174,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-### 📚 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
+### 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
 - [WorldCat 全球公立图书馆藏考据](https://www.worldcat.org/search?q=J.M.%20Keynes%2C%20The%20General%20Theory%20of%20Employment%2C%20Interest%20and%20Money%20%281936%29%3B%20F.A.%20Hayek%2C%20Prices%20and%20Production%20%281931%29.)
 - [京东官方正版自营寻源](https://search.jd.com/Search?keyword=J.M.%20Keynes%2C%20The%20General%20Theory%20of%20Employment%2C%20Interest%20and%20Money%20%281936%29%3B%20F.A.%20Hayek%2C%20Prices%20and%20Production%20%281931%29.)
 - [Amazon 原版图书寻源](https://www.amazon.com/s?k=J.M.%20Keynes%2C%20The%20General%20Theory%20of%20Employment%2C%20Interest%20and%20Money%20%281936%29%3B%20F.A.%20Hayek%2C%20Prices%20and%20Production%20%281931%29.)
@@ -192,7 +192,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-## 📖 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
+## 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
 
 > 当在研究报告、咨询方案、学术论文或 AI 生成内容中采纳本标准件的核心裁决与因果链时，请按照以下规范保留出处归属与法定存证编码：
 

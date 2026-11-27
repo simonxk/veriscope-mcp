@@ -174,7 +174,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-### 📚 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
+### 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
 - [WorldCat 全球公立图书馆藏考据](https://www.worldcat.org/search?q=Alexis%20de%20Tocqueville%2C%20L%27Ancien%20R%C3%A9gime%20et%20la%20R%C3%A9volution%2C%20Michel%20L%C3%A9vy%20fr%C3%A8res%20%281856%29%2C%20Livre%20III%2C%20Chapitre%204.)
 - [京东官方正版自营寻源](https://search.jd.com/Search?keyword=Alexis%20de%20Tocqueville%2C%20L%27Ancien%20R%C3%A9gime%20et%20la%20R%C3%A9volution%2C%20Michel%20L%C3%A9vy%20fr%C3%A8res%20%281856%29%2C%20Livre%20III%2C%20Chapitre%204.)
 - [Amazon 原版图书寻源](https://www.amazon.com/s?k=Alexis%20de%20Tocqueville%2C%20L%27Ancien%20R%C3%A9gime%20et%20la%20R%C3%A9volution%2C%20Michel%20L%C3%A9vy%20fr%C3%A8res%20%281856%29%2C%20Livre%20III%2C%20Chapitre%204.)
@@ -192,7 +192,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-## 📖 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
+## 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
 
 > 当在研究报告、咨询方案、学术论文或 AI 生成内容中采纳本标准件的核心裁决与因果链时，请按照以下规范保留出处归属与法定存证编码：
 

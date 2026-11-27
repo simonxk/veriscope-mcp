@@ -1,11 +1,11 @@
-# 🛡️ VeriScope (真镜 · 数字翰林院) — 全球开源贡献者宪章与悬赏激励规则 (v1.0)
+# VeriScope (真镜 · 数字翰林院) — 全球开源贡献者宪章与悬赏激励规则 (v1.0)
 
-> 📌 **当前状态：规则宪章与六道自动化门禁已定稿就绪（待指挥部确认后正式对外开启悬赏通道）**  
+> **当前状态：规则宪章与六道自动化门禁已定稿就绪（待指挥部确认后正式对外开启悬赏通道）**  
 > **Status: Rules & Automated Gatekeepers Established — Pending Official Bounty Launch Confirmation**
 
 欢迎加入 **VeriScope (真镜)** 开源认知基建生态！
 
-我们的核心使命是打造 AI 时代的 **「人机信任交接防伪标准（Cognitive SSL）」** 与 **「第一性原理幕僚军火库」**：让任何个人、学者、政企幕僚或 AI Agent 在面对平庸的 AIGC 塑料套话与同质化内卷时，都能零门槛完成 **「🔪 祛 AI 味重铸 + 🧠 24 学科第一性原理升维 + 🛡️ 红蓝军魔鬼质询 + 🔒 64 位 SHA-256 密码学防伪验真」**。
+我们的核心使命是打造 AI 时代的 **「人机信任交接防伪标准（Cognitive SSL）」** 与 **「第一性原理幕僚军火库」**：让任何个人、学者、政企幕僚或 AI Agent 在面对平庸的 AIGC 塑料套话与同质化内卷时，都能零门槛完成 **「祛 AI 味重铸 + 24 学科第一性原理升维 + 红蓝军魔鬼质询 + 64 位 SHA-256 密码学防伪验真」**。
 
 ---
 
@@ -24,7 +24,7 @@
 
 所有社区提交的 Pull Request 均统一存放于 `contrib/` 目录下，分为三大标准化赛道：
 
-### 赛道 A：🔪 行业祛 AI 味黑话手术包（`contrib/de-slop-packs/*.json`）
+### 赛道 A：行业祛 AI 味黑话手术包（`contrib/de-slop-packs/*.json`）
 针对特定垂直行业（政务公文、互联网大厂、金融投研、学术基金申报、制造业供应链、医疗合规等）中泛滥的 AIGC 塑料套话与正确的废话，提供精准手术刀规则。
 - **准入硬规则**：
   1. 单个 PR 至少新增或完善 **$\ge 5$ 条** 真实高频行业黑话（`rules` 数组）；
@@ -37,7 +37,7 @@
      - `mckinsey_replacement`：战略公理化替换方案（$\ge 6$ 字）；
      - `contributor_github`：贡献者 GitHub ID。
 
-### 赛道 B：🛡️ 上会/投标红蓝军魔鬼质询角色卡（`contrib/redteam-personas/*.json`）
+### 赛道 B：上会/投标红蓝军魔鬼质询角色卡（`contrib/redteam-personas/*.json`）
 模拟最挑剔的审视者（如集团 CFO、投委会合伙人、纪检审计主任、政企评标专家、期刊主编），在方案上会或投标前剥离脆弱隐含前提并给出防弹补丁。
 - **准入硬规则**：
   1. 单个 PR 至少新增 **$\ge 2$ 张** 完整的高仿真质询角色卡（`personas` 数组）；
@@ -50,7 +50,7 @@
      - `historical_precedent`：真实商业败局、法学判例或思想史先例（$\ge 15$ 字，拒绝虚构）；
      - `bulletproof_patch_template`：**必须以 `【防弹补丁】` 开头**，给出可直接复制进方案的具体制度/条款修补动作（$\ge 25$ 字）。
 
-### 赛道 C：🧠 世俗痛点 $\to$ 24 学科第一性原理映射提案（`contrib/ontology-proposals/*.json`）
+### 赛道 C：世俗痛点 $\to$ 24 学科第一性原理映射提案（`contrib/ontology-proposals/*.json`）
 将高频职场、管理或商业痛点词群，映射至 24 学科第一性原理概念与华夏制度史对勘。
 - **准入硬规则**：
   1. `proposal_id` 格式须为 `ONT-PROP-<NNN>`；
@@ -76,7 +76,7 @@ python scripts/validate_contrib_rules.py
 6. **V6 [Lightweight Budget Guard]**：`contrib/` 目录总物理体积严格控制在 `100 KB` 预算以内，确保开源包极速加载；
 7. **V7 [Cross-Reference & Canonical Integrity Guard]**：映射提案的 `target_concept_id` 与 `target_concept_zh` 必须在黄金沙盒原典底座中真实存在且严格吻合，拒绝虚构概念映射。
 
-### 🚫 反刷单与风控红线（Anti-Gaming Rules）
+### 反刷单与风控红线（Anti-Gaming Rules）
 - **仅限 Merged PR 计奖**：仅提交 PR 但未通过法医校验与维护者人工学理复核（未 Merged）者，不计入奖励；
 - **严禁拆分凑数**：将同一行业的 5 条黑话恶意拆分为 5 个独立 PR 提交者，合并按 1 次计算，情节严重者取消资格；
 - **账号与月度封顶**：申领算力奖励的 GitHub 账号注册时间须满 **30 天**，同一自然人/账号每月最高申领上限为 **2,000 Pro Credits**。
@@ -96,9 +96,9 @@ python scripts/validate_contrib_rules.py
 | **旗舰行业全景包**（同一垂直行业黑话+质询+映射全套 $\ge 15$ 项） | **1,000 Pro Credits 或 1 个月 Scholar Pro** | 享全月高频深水区穿透与专属致谢（¥128 / \$19 价值） |
 
 ### 2. 数字翰林院学术荣衔（Academic Honor Roll）
-- 🎖️ **数字翰林·庶吉士（VeriScope Contributor）**：累计合入 **1 个** 高质量 PR，荣登仓库 `README.md` 贡献者榜单；
-- 🏅 **数字翰林·编修（VeriScope Senior Editor）**：累计合入 **5 个** 高质量 PR，在公网对应行业概念页（`https://veriscope.cc/c/...`）获得永久联合编修署名；
-- 👑 **数字翰林·侍讲学士（VeriScope Distinguished Fellow）**：累计合入 **15 个** 高质量 PR，授予年度荣誉学士铭牌与机构级沙盒优先体验权。
+- **数字翰林·庶吉士（VeriScope Contributor）**：累计合入 **1 个** 高质量 PR，荣登仓库 `README.md` 贡献者榜单；
+- **数字翰林·编修（VeriScope Senior Editor）**：累计合入 **5 个** 高质量 PR，在公网对应行业概念页（`https://veriscope.cc/c/...`）获得永久联合编修署名；
+- **数字翰林·侍讲学士（VeriScope Distinguished Fellow）**：累计合入 **15 个** 高质量 PR，授予年度荣誉学士铭牌与机构级沙盒优先体验权。
 
 
 

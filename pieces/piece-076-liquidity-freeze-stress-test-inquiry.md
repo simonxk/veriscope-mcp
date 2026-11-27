@@ -176,7 +176,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-### 📚 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
+### 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
 - [WorldCat 全球公立图书馆藏考据](https://www.worldcat.org/search?q=Basel%20Committee%20on%20Banking%20Supervision%2C%20Basel%20III%3A%20The%20Liquidity%20Coverage%20Ratio%20and%20liquidity%20risk%20monitoring%20tools%20%282013%29%3B%20Guillermo%20Calvo%2C%20Capital%20Flows%20and%20Capital-Market%20Crises%20%281998%29.)
 - [京东官方正版自营寻源](https://search.jd.com/Search?keyword=Basel%20Committee%20on%20Banking%20Supervision%2C%20Basel%20III%3A%20The%20Liquidity%20Coverage%20Ratio%20and%20liquidity%20risk%20monitoring%20tools%20%282013%29%3B%20Guillermo%20Calvo%2C%20Capital%20Flows%20and%20Capital-Market%20Crises%20%281998%29.)
 - [Amazon 原版图书寻源](https://www.amazon.com/s?k=Basel%20Committee%20on%20Banking%20Supervision%2C%20Basel%20III%3A%20The%20Liquidity%20Coverage%20Ratio%20and%20liquidity%20risk%20monitoring%20tools%20%282013%29%3B%20Guillermo%20Calvo%2C%20Capital%20Flows%20and%20Capital-Market%20Crises%20%281998%29.)
@@ -194,7 +194,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-## 📖 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
+## 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
 
 > 当在研究报告、咨询方案、学术论文或 AI 生成内容中采纳本标准件的核心裁决与因果链时，请按照以下规范保留出处归属与法定存证编码：
 

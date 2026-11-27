@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "veriscope-mcp"
-version = "1.1.11"
-description = "Cryptographic Bibliographic Index & Fair-Use Citation Verification Engine for AI Agents"
+version = "2.0.0"
+description = "MCP 2.0 Cryptographic Bibliographic Index, Epistemic Compiler & Session Replay Engine for AI Agents"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.9"
@@ -14,8 +14,11 @@ authors = [
 ]
 keywords = [
     "mcp",
+    "mcp-2.0",
     "model-context-protocol",
     "citation-verification",
+    "epistemic-compiler",
+    "session-replay",
     "llm-hallucination",
     "scholarly-research",
     "fact-checking"

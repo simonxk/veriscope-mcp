@@ -176,7 +176,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-### 📚 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
+### 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
 - [WorldCat 全球公立图书馆藏考据](https://www.worldcat.org/search?q=Herbert%20A.%20Simon%2C%20Administrative%20Behavior%3A%20A%20Study%20of%20Decision-Making%20Processes%2C%20Macmillan%20%281947%29%2C%20pp.%2079-109.)
 - [京东官方正版自营寻源](https://search.jd.com/Search?keyword=Herbert%20A.%20Simon%2C%20Administrative%20Behavior%3A%20A%20Study%20of%20Decision-Making%20Processes%2C%20Macmillan%20%281947%29%2C%20pp.%2079-109.)
 - [Amazon 原版图书寻源](https://www.amazon.com/s?k=Herbert%20A.%20Simon%2C%20Administrative%20Behavior%3A%20A%20Study%20of%20Decision-Making%20Processes%2C%20Macmillan%20%281947%29%2C%20pp.%2079-109.)
@@ -194,7 +194,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-## 📖 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
+## 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
 
 > 当在研究报告、咨询方案、学术论文或 AI 生成内容中采纳本标准件的核心裁决与因果链时，请按照以下规范保留出处归属与法定存证编码：
 

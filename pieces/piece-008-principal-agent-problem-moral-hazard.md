@@ -176,7 +176,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-### 📚 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
+### 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
 - [WorldCat 全球公立图书馆藏考据](https://www.worldcat.org/search?q=Michael%20C.%20Jensen%20%26%20William%20H.%20Meckling%2C%20Theory%20of%20the%20Firm%3A%20Managerial%20Behavior%2C%20Agency%20Costs%20and%20Ownership%20Structure%2C%20Journal%20of%20Financial%20Economics%2C%20Vol.%203%2C%20No.%204%20%281976%29%2C%20pp.%20305-360.)
 - [京东官方正版自营寻源](https://search.jd.com/Search?keyword=Michael%20C.%20Jensen%20%26%20William%20H.%20Meckling%2C%20Theory%20of%20the%20Firm%3A%20Managerial%20Behavior%2C%20Agency%20Costs%20and%20Ownership%20Structure%2C%20Journal%20of%20Financial%20Economics%2C%20Vol.%203%2C%20No.%204%20%281976%29%2C%20pp.%20305-360.)
 - [Amazon 原版图书寻源](https://www.amazon.com/s?k=Michael%20C.%20Jensen%20%26%20William%20H.%20Meckling%2C%20Theory%20of%20the%20Firm%3A%20Managerial%20Behavior%2C%20Agency%20Costs%20and%20Ownership%20Structure%2C%20Journal%20of%20Financial%20Economics%2C%20Vol.%203%2C%20No.%204%20%281976%29%2C%20pp.%20305-360.)
@@ -194,7 +194,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-## 📖 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
+## 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
 
 > 当在研究报告、咨询方案、学术论文或 AI 生成内容中采纳本标准件的核心裁决与因果链时，请按照以下规范保留出处归属与法定存证编码：
 

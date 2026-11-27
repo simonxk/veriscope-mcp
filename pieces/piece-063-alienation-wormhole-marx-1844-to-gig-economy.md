@@ -176,7 +176,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-### 📚 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
+### 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
 - [WorldCat 全球公立图书馆藏考据](https://www.worldcat.org/search?q=Karl%20Marx%2C%20%C3%96konomisch-philosophische%20Manuskripte%20aus%20dem%20Jahre%201844%2C%20Marx-Engels-Gesamtausgabe%20%28MEGA%29%20I/3.)
 - [京东官方正版自营寻源](https://search.jd.com/Search?keyword=Karl%20Marx%2C%20%C3%96konomisch-philosophische%20Manuskripte%20aus%20dem%20Jahre%201844%2C%20Marx-Engels-Gesamtausgabe%20%28MEGA%29%20I/3.)
 - [Amazon 原版图书寻源](https://www.amazon.com/s?k=Karl%20Marx%2C%20%C3%96konomisch-philosophische%20Manuskripte%20aus%20dem%20Jahre%201844%2C%20Marx-Engels-Gesamtausgabe%20%28MEGA%29%20I/3.)
@@ -194,7 +194,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-## 📖 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
+## 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
 
 > 当在研究报告、咨询方案、学术论文或 AI 生成内容中采纳本标准件的核心裁决与因果链时，请按照以下规范保留出处归属与法定存证编码：
 

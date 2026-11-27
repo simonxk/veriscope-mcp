@@ -176,7 +176,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-### 📚 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
+### 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
 - [WorldCat 全球公立图书馆藏考据](https://www.worldcat.org/search?q=Fernand%20Braudel%2C%20La%20M%C3%A9diterran%C3%A9e%20et%20le%20Monde%20M%C3%A9diterran%C3%A9en%20%C3%A0%20l%27%C3%A9poque%20de%20Philippe%20II%2C%20Armand%20Colin%20%281949%29%3B%20Histoire%20et%20Sciences%20sociales%3A%20La%20longue%20dur%C3%A9e%20%281958%29.)
 - [京东官方正版自营寻源](https://search.jd.com/Search?keyword=Fernand%20Braudel%2C%20La%20M%C3%A9diterran%C3%A9e%20et%20le%20Monde%20M%C3%A9diterran%C3%A9en%20%C3%A0%20l%27%C3%A9poque%20de%20Philippe%20II%2C%20Armand%20Colin%20%281949%29%3B%20Histoire%20et%20Sciences%20sociales%3A%20La%20longue%20dur%C3%A9e%20%281958%29.)
 - [Amazon 原版图书寻源](https://www.amazon.com/s?k=Fernand%20Braudel%2C%20La%20M%C3%A9diterran%C3%A9e%20et%20le%20Monde%20M%C3%A9diterran%C3%A9en%20%C3%A0%20l%27%C3%A9poque%20de%20Philippe%20II%2C%20Armand%20Colin%20%281949%29%3B%20Histoire%20et%20Sciences%20sociales%3A%20La%20longue%20dur%C3%A9e%20%281958%29.)
@@ -194,7 +194,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-## 📖 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
+## 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
 
 > 当在研究报告、咨询方案、学术论文或 AI 生成内容中采纳本标准件的核心裁决与因果链时，请按照以下规范保留出处归属与法定存证编码：
 

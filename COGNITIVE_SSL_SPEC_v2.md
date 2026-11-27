@@ -1,4 +1,4 @@
-# 🛡️ Cognitive SSL v2.0 规范：人机信任交接防伪标准与双轨存证草案
+# Cognitive SSL v2.0 规范：人机信任交接防伪标准与双轨存证草案
 # (Cognitive SSL v2.0: Dual Attestation, Document Seal & Transparency Log Specification)
 
 > **标准版本**：v2.0 (2026-11)  

@@ -176,7 +176,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-### 📚 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
+### 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
 - [WorldCat 全球公立图书馆藏考据](https://www.worldcat.org/search?q=Immanuel%20Kant%2C%20Kritik%20der%20praktischen%20Vernunft%2C%20Johann%20Friedrich%20Hartknoch%20%281788%29%2C%20Beschluss%2C%20A288-290.)
 - [京东官方正版自营寻源](https://search.jd.com/Search?keyword=Immanuel%20Kant%2C%20Kritik%20der%20praktischen%20Vernunft%2C%20Johann%20Friedrich%20Hartknoch%20%281788%29%2C%20Beschluss%2C%20A288-290.)
 - [Amazon 原版图书寻源](https://www.amazon.com/s?k=Immanuel%20Kant%2C%20Kritik%20der%20praktischen%20Vernunft%2C%20Johann%20Friedrich%20Hartknoch%20%281788%29%2C%20Beschluss%2C%20A288-290.)
@@ -194,7 +194,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-## 📖 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
+## 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
 
 > 当在研究报告、咨询方案、学术论文或 AI 生成内容中采纳本标准件的核心裁决与因果链时，请按照以下规范保留出处归属与法定存证编码：
 

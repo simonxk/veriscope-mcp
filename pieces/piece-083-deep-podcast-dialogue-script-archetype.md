@@ -176,7 +176,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-### 📚 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
+### 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
 - [WorldCat 全球公立图书馆藏考据](https://www.worldcat.org/search?q=Plato%20%28%E6%9F%8F%E6%8B%89%E5%9B%BE%29%2C%20The%20Republic%20%28%E5%9B%BD%E5%AE%B6%E7%AF%87%29%2C%20Socratic%20Dialogue%20Structure%3B%20Eric%20Nuzum%2C%20Make%20Noise%3A%20A%20Creator%27s%20Guide%20to%20Podcasting%20and%20Storytelling%2C%20Workman%20%282019%29.)
 - [京东官方正版自营寻源](https://search.jd.com/Search?keyword=Plato%20%28%E6%9F%8F%E6%8B%89%E5%9B%BE%29%2C%20The%20Republic%20%28%E5%9B%BD%E5%AE%B6%E7%AF%87%29%2C%20Socratic%20Dialogue%20Structure%3B%20Eric%20Nuzum%2C%20Make%20Noise%3A%20A%20Creator%27s%20Guide%20to%20Podcasting%20and%20Storytelling%2C%20Workman%20%282019%29.)
 - [Amazon 原版图书寻源](https://www.amazon.com/s?k=Plato%20%28%E6%9F%8F%E6%8B%89%E5%9B%BE%29%2C%20The%20Republic%20%28%E5%9B%BD%E5%AE%B6%E7%AF%87%29%2C%20Socratic%20Dialogue%20Structure%3B%20Eric%20Nuzum%2C%20Make%20Noise%3A%20A%20Creator%27s%20Guide%20to%20Podcasting%20and%20Storytelling%2C%20Workman%20%282019%29.)
@@ -194,7 +194,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-## 📖 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
+## 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
 
 > 当在研究报告、咨询方案、学术论文或 AI 生成内容中采纳本标准件的核心裁决与因果链时，请按照以下规范保留出处归属与法定存证编码：
 

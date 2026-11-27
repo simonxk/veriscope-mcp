@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json.schemastore.org/mcp-client-config.json",
+  "description": "VeriScope MCP 2.0 Server Client Configurations (v2.0.0: 10 Core Tools, veriscope:// Resources, Prompts, Epistemic Compiler & Session Replay)",
+  "configs": {
+    "claude_desktop_npx_stdio": {
+      "mcpServers": {
+        "veriscope": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "veriscope-mcp"
+          ],
+          "env": {
+            "VERISCOPE_API_KEY": "${VERISCOPE_API_KEY}"
+          }
+        }
+      }
+    },
+    "cursor_or_windsurf_npx_stdio": {
+      "mcpServers": {
+        "veriscope": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "veriscope-mcp"
+          ],
+          "env": {
+            "VERISCOPE_API_KEY": "${VERISCOPE_API_KEY}"
+          }
+        }
+      }
+    },
+    "python_uvx_stdio": {
+      "mcpServers": {
+        "veriscope": {
+          "command": "uvx",
+          "args": [
+            "veriscope-mcp"
+          ],
+          "env": {
+            "VERISCOPE_API_KEY": "${VERISCOPE_API_KEY}"
+          }
+        }
+      }
+    },
+    "remote_streamable_http": {
+      "notes": "Optional 'Mcp-Session-Id' header enables cross-call verifiable Session Replay (inspect via veriscope://replay/{session_id}, GET /api/veritas/replay/{session_id}, or GET /veritas/replay/{session_id}). If omitted, the gateway auto-issues a session ID in the response header.",
+      "mcpServers": {
+        "veriscope_remote": {
+          "url": "https://api.veriscope.cc/v1/mcp",
+          "headers": {
+            "Authorization": "Bearer ${VERISCOPE_API_KEY}",
+            "MCP-Protocol-Version": "2024-11-05",
+            "Mcp-Session-Id": "${VERISCOPE_SESSION_ID}"
+          }
+        }
+      }
+    }
+  }
+}

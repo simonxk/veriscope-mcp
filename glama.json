@@ -2,11 +2,12 @@
   "$schema": "https://glama.ai/mcp/schemas/server.json",
   "name": "veriscope",
   "displayName": "VeriScope Citation Verification",
-  "description": "Cryptographic Bibliographic Index & Fair-Use Citation Verification Engine for AI Agents across 24 disciplines.",
+  "description": "MCP 2.0 Cryptographic Bibliographic Index, Epistemic Compiler & Session Replay Engine across 24 disciplines. Zero-CLI Remote MCP at https://veriscope.cc/mcp (3 frontdoor tools) + full 10-tool local stdio mode.",
+  "homepage": "https://veriscope.cc",
   "maintainers": [
     "simonxk"
   ],
-  "version": "1.1.11",
+  "version": "2.0.0",
   "icon": "https://veriscope.cc/assets/icon.png",
   "repository": {
     "type": "git",
@@ -23,30 +24,51 @@
       "required": false
     }
   },
+  "capabilities": [
+    "tools",
+    "resources",
+    "prompts"
+  ],
   "tools": [
     {
       "name": "veriscope_discover_concepts",
-      "description": "Maps informal business problems, workplace colloquialisms, or policy metaphors into canonical first-principles ontologies across 24 academic disciplines. Use when you need formal theoretical frameworks for colloquial queries (e.g. 'office politics', 'price wars', 'algorithmic filter bubbles', '跨部门推诿'). Do NOT use if you already have a canonical concept ID (use veriscope_inspect_topography) or need full-text citation auditing (use veriscope_audit_citations). Read-only; deterministically resolves via built-in golden sandbox or live sovereign gateway. Returns query, total_matched, matched_count, concepts array with IDs and formal kernels, and sandbox_status."
+      "description": "Maps research questions, historical claims, or policy drafts into canonical first-principles ontologies across 24 academic disciplines using FTS5 BM25 + GLOB fallback. Read-only, 0-Token."
     },
     {
       "name": "veriscope_inspect_topography",
-      "description": "Stress-tests proposals, memos, or papers by retrieving axiomatic formal kernels, historical period, authoritative edition, and 3+ opposing dialectical disputes for a canonical concept. Use before submitting proposals to uncover blind spots and examine opposing schools of thought. Do NOT use with raw colloquial queries (use veriscope_discover_concepts first) or for Ed25519 signature checks (use veriscope_verify_attestation). Read-only, deterministic retrieval. Returns concept_id, name_zh, name_en, discipline, primary_thinker, formal_kernel, authoritative_edition, canon_sha256, and dialectical_disputes array. If invalid concept_id is given, returns error: 'CONCEPT_NOT_FOUND'."
+      "description": "Retrieves axiomatic formal kernels, eastern counterparts, physical canon metadata, and 3+ opposing dialectical disputes for a canonical concept ID or title. Read-only, 0-Token."
     },
     {
       "name": "veriscope_locate_evidence",
-      "description": "Locates fair-use verbatim excerpts (strictly <=300 characters each) with exact chapter coordinates, 256-bit SHA-256 edition hashes (64 hex characters), and Ed25519 cryptographic receipts. Use when an agent requires ironclad, zero-hallucination primary source evidence and compliance receipts. Do NOT use for document-wide citation scanning (use veriscope_audit_citations) or exploratory topic discovery (use veriscope_discover_concepts). Read-only, fair-use bounded retrieval bound to canonical digital archive editions. Returns status ('ATTESTED_FULL'), concept_id, name_zh, discipline, primary_thinker, canon_anchor (title, author, year, chapter_coordinate, canon_sha256, verbatim_text), and cryptographic_receipt (signature, signed_message, public_key, timestamp)."
+      "description": "Locates fair-use verbatim excerpts (<=300 chars) from ANCHOR paragraph stamps with 256-bit SHA-256 (64 hex chars) edition hashes and Ed25519 receipts, or honest ATTESTED_METADATA_ONLY when no anchor exists."
     },
     {
       "name": "veriscope_verify_attestation",
-      "description": "Mathematically verifies the 256-bit SHA-256 edition hash (64 hex characters) and Ed25519 digital signature of cited quotes against verified canonical records. Provide either concept_id + canon_sha256 for Path A local hash verification, or full attestation object for Path B Ed25519 cryptographic signature verification. Do NOT use to search concepts or retrieve evidence. Read-only verification. Returns is_cryptographically_verified boolean, verification_status ('SIGNATURE_VALID', 'TAMPER_DETECTED', etc.), verification_level, method, algorithm, public_key, signed_payload, and hash_matched."
+      "description": "Mathematically verifies 256-bit SHA-256 (64 hex chars) edition hashes and Ed25519 digital signatures against verified canonical records. Read-only, constant-time."
     },
     {
       "name": "veriscope_probe_radar",
-      "description": "Probes cross-disciplinary matrix coverage, discipline distribution, and structural conceptual bridges across academic disciplines. Use to discover non-obvious epistemic blind spots and interdisciplinary connections (e.g. Sociology to Physics). Do NOT use for single concept inspection (use veriscope_inspect_topography) or draft text checking (use veriscope_audit_citations). Read-only statistical and topology analysis. Returns status ('healthy'), mode, active_disciplines count, sandbox_concept_count, disciplines_distribution map, babel_synapses array, and notice."
+      "description": "Probes cross-disciplinary bridges across 24 disciplines via cyclopedia_fts and babel_zenith.db ontological anchors. Read-only, 0-Token."
     },
     {
-      "name": "veriscope_audit_citations",
-      "description": "Fast-scans draft articles, research papers, or AI-generated text to extract book citations, cross-check canonical bibliographies, and detect hallucinations or misattributions. Use before publication to catch phantom references or misattributed authors. Do NOT use for single concept discovery (use veriscope_discover_concepts) or cryptographic signature checks (use veriscope_verify_attestation). Read-only forensic analysis against canonical library edition records. Returns status ('ok'), mode, total_citations_extracted, exact_matches_count, supports_count, qualifies_count, contradicts_count, suspect_count, unindexed_count, citation_health_score (0-100), summary, and detailed citations array. If no citations are found, returns total_citations_extracted: 0, citation_health_score: null, and verdict: 'NO_CITATIONS_FOUND'."
+      "name": "veriscope_epistemic_mri",
+      "description": "Performs 0-Token holographic 3-color MRI diagnosis (profile='full') or fast citation health auditing (profile='citations_only') against read-only cyclopedia DB and local Retraction Watch mirror."
+    },
+    {
+      "name": "veriscope_collide_axioms",
+      "description": "Triggers high-energy orthogonal epistemic collisions grounded in canonical first principles and flywheel memory in <10ms (default 0-Token offline, read-only against master DB)."
+    },
+    {
+      "name": "veriscope_refract_prism",
+      "description": "Performs tri-angle (0/90/180 deg) civilizational refraction across Western modernity, Chinese classical axioms, and Global South critique (default 0-Token offline)."
+    },
+    {
+      "name": "veriscope_origami_symposium",
+      "description": "Convenes cross-civilizational symposia where historical thinkers debate propositions bound by physical 256-bit SHA-256 (64 hex chars) primary-source handcuffs."
+    },
+    {
+      "name": "veriscope_compile_grounded_doc",
+      "description": "Deterministic 0-Token epistemic handle compiler: resolves [[VS:<entry_id>]] handles or entry_ids lists (max 50), verifies quotes via QuoteGatekeeper, formats markdown/MLA/Chicago/BibTeX bibliographies, and issues Cognitive SSL v2 Ed25519 receipts."
     }
   ]
 }

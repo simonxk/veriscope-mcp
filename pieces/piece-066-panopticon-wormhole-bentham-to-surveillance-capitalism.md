@@ -176,7 +176,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-### 📚 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
+### 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
 - [WorldCat 全球公立图书馆藏考据](https://www.worldcat.org/search?q=Jeremy%20Bentham%2C%20Panopticon%3B%20or%2C%20The%20Inspection-House%20%281791%29%3B%20Shoshana%20Zuboff%2C%20The%20Age%20of%20Surveillance%20Capitalism%20%282019%29.)
 - [京东官方正版自营寻源](https://search.jd.com/Search?keyword=Jeremy%20Bentham%2C%20Panopticon%3B%20or%2C%20The%20Inspection-House%20%281791%29%3B%20Shoshana%20Zuboff%2C%20The%20Age%20of%20Surveillance%20Capitalism%20%282019%29.)
 - [Amazon 原版图书寻源](https://www.amazon.com/s?k=Jeremy%20Bentham%2C%20Panopticon%3B%20or%2C%20The%20Inspection-House%20%281791%29%3B%20Shoshana%20Zuboff%2C%20The%20Age%20of%20Surveillance%20Capitalism%20%282019%29.)
@@ -194,7 +194,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-## 📖 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
+## 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
 
 > 当在研究报告、咨询方案、学术论文或 AI 生成内容中采纳本标准件的核心裁决与因果链时，请按照以下规范保留出处归属与法定存证编码：
 

@@ -176,7 +176,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-### 📚 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
+### 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
 - [WorldCat 全球公立图书馆藏考据](https://www.worldcat.org/search?q=Sun%20Tzu%20%28%E5%AD%99%E5%AD%90%29%2C%20The%20Art%20of%20War%20%28%E5%AD%99%E5%AD%90%E5%85%B5%E6%B3%95%29%2C%20Chapter%203%3A%20Strategic%20Attack%3B%20Carl%20von%20Clausewitz%2C%20Vom%20Kriege%20%281832%29.)
 - [京东官方正版自营寻源](https://search.jd.com/Search?keyword=Sun%20Tzu%20%28%E5%AD%99%E5%AD%90%29%2C%20The%20Art%20of%20War%20%28%E5%AD%99%E5%AD%90%E5%85%B5%E6%B3%95%29%2C%20Chapter%203%3A%20Strategic%20Attack%3B%20Carl%20von%20Clausewitz%2C%20Vom%20Kriege%20%281832%29.)
 - [Amazon 原版图书寻源](https://www.amazon.com/s?k=Sun%20Tzu%20%28%E5%AD%99%E5%AD%90%29%2C%20The%20Art%20of%20War%20%28%E5%AD%99%E5%AD%90%E5%85%B5%E6%B3%95%29%2C%20Chapter%203%3A%20Strategic%20Attack%3B%20Carl%20von%20Clausewitz%2C%20Vom%20Kriege%20%281832%29.)
@@ -194,7 +194,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-## 📖 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
+## 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
 
 > 当在研究报告、咨询方案、学术论文或 AI 生成内容中采纳本标准件的核心裁决与因果链时，请按照以下规范保留出处归属与法定存证编码：
 

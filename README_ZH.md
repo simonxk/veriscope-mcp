@@ -1,105 +1,164 @@
-# 真镜 VeriScope MCP Server (`veriscope-mcp` / `@veriscope/mcp-server`)
+# 真镜 VeriScope MCP Server (`veriscope-mcp`) · v2.0.0
 
-> **真镜（VeriScope）** 是面向 AI Agents、高阶幕僚与学术研究者的**密码学文献索引与引文验真引擎（Cryptographic Bibliographic Index & Fair-Use Citation Verification Engine）**。覆盖 24 门学科大典，通过**精确章节坐标**、**合理使用原文切片（≤300 字）**、**64 位 SHA-256 版本哈希**以及 **Ed25519 防篡改数字凭证（`vsk_sig`）**，彻底消除大模型幻觉、黑话空话（AI Slop）与和稀泥式平庸综述。
+> **真镜（VeriScope）** 是面向 AI Agents、学者与高阶写作者的 **MCP 2.0 密码学文献索引、思想句柄编译器与可验真 Session Replay 引擎**。依托 **24 学科 / 93,000+ 权威专论 / 880,000+ 双轨书目 / 212,000+ 实物原本**，通过**精确章节坐标**、**合理使用原文切片（<=300 字）**、**256 位 SHA-256（64 位十六进制）版本散列**与 **Cognitive SSL v2.0 Ed25519 防篡改签名凭证（`vsk_sig`）**，彻底消除大模型幻觉、黑话空话与“无骨骑墙”式平庸综述。
 
-[![MCP Standard](https://img.shields.io/badge/MCP-1.1.0-blue.svg)](https://modelcontextprotocol.io)
+## 零命令行 30 秒直连（Remote MCP ＆ 免登录网页验真）
+
+无需终端、无需安装 Node.js、无需改写 JSON 配置、免 API Key 即刻使用：
+
+- **Remote MCP 托管端点（Streamable HTTP）**：`https://veriscope.cc/mcp`（默认暴露**前门 3 工具**：`veriscope_research`、`veriscope_verify_citation`、`veriscope_compile_doc`；本地 `npx -y veriscope-mcp` 或 `?surface=full` 开放完整 10 工具矩阵）
+- **一键接入指南**：[Claude 网页/桌面端接入](https://veriscope.cc/connect/claude) · [ChatGPT 接入](https://veriscope.cc/connect/chatgpt)
+- **免登录粘贴验真台**：直接打开 [`https://veriscope.cc/verify`](https://veriscope.cc/verify) 粘贴草稿或名言，秒出绿/黄/红原典核验与可点击公开验证短链（[`/v/showcase-001`](https://veriscope.cc/v/showcase-001)）
+- **写作者工具包**：即装即用的 Claude Skill（[`skills/veriscope-grounded-writing-skill-v0.1.zip`](skills/veriscope-grounded-writing-skill-v0.1.zip)）与写作提示词包（[`integrations/writing-prompts-pack.md`](integrations/writing-prompts-pack.md)）
+
+[![MCP Standard](https://img.shields.io/badge/MCP-2.0.0-blue.svg)](https://modelcontextprotocol.io)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Zero-Config Sandbox](https://img.shields.io/badge/Sandbox-50_Canons_Offline-brightgreen.svg)](#零配置黄金离线沙盒)
-[![Dual-Track Pricing](https://img.shields.io/badge/Pricing-Payoneer_%7C_WeChat_%7C_Alipay-orange.svg)](#双轨接入与定价体系)
+[![Cognitive SSL v2](https://img.shields.io/badge/Cognitive_SSL-v2.0_Ed25519-gold.svg)](COGNITIVE_SSL_SPEC_v2.md)
+[![Dual-Track Pricing](https://img.shields.io/badge/Pricing-WeChat_%7C_Alipay_%7C_Payoneer-orange.svg)](#双轨接入与定价体系)
 
 ---
 
-> 🧩 **正在寻找 100 篇开箱即用的第一性原理决策标准件（纯 Markdown 实体）？**  
-> 如果您希望在无需安装任何 Node.js/Python 环境的前提下，直接复制带有 64 位 SHA-256 原本散列的决策模型、反陈词滥调禁区（Anti-Cliches）以及适配 Cursor / Claude Code 的 `.cursorrules`，请直接访问我们的孪生知识库仓库：[**simonxk/veriscope-the-idea-depot**](https://github.com/simonxk/veriscope-the-idea-depot)。
-
----
-## 🌟 为什么需要真镜？四大核心赋能场景（学术研究 + 商业幕僚双栖）
-
-通用大模型在起草报告、提案或论文时，极易产生两类致命缺陷：**① 满篇“赋能/抓手/闭环”的同质化 AI 塑料味（AI Slop）與虚构引文**；**② 缺乏反方压力测试的盲目乐观**。真镜提供确定性的事实与思想底座：
-
-### 场景 1：政企内参 / 商业立项报告 ——「祛 AI 味 + 立意升维 + 魔鬼质询」
-* **任务指令**：“把这段关于‘部门协同内耗、数字化转型推不动’的汇报初稿祛除 AI 味，升维到制度经济学与组织社会学高度，并在上会前做一次魔鬼质询（Pre-Mortem）。”
-* ❌ **普通大模型（空洞套话）**：
-  > “我们需要打破部门墙，强化顶层设计，通过数字化抓手赋能业务闭环，实现降本增效与生态共赢。”
-* ✅ **真镜 MCP（`veriscope_discover_concepts` → `veriscope_inspect_topography` → `veriscope_locate_evidence`）**：
-  > **【立意升维】**：将“部门推诿与流程空转”锚定为马克斯·韦伯**「科层制铁笼（Iron Cage of Bureaucracy）」**与科斯/威廉姆森**「内部交易成本（Transaction Cost）与资产专用性摩擦」**——当跨部门协调的边际组织成本高于外部市场契约时，单纯增加审批节点只会引发帕金森定律式的行政自殖。  
-  > **【魔鬼质询（会前防怼压力测试）】**：  
-  > 1. *制度动力学反诘*：若不重构考核激励相容机制，新增的数字化中台是否会沦为强化形式理性的第二道“数字铁笼”？  
-  > 2. *原典定海神针（≤300字合理使用切片）*：《经济与社会》第 11 章第 6 节 | SHA-256: `f1a9c284e73b61...` | 凭证: `vsk_sig:ed25519_...`
+> **[孪生姐妹仓库 —— 100 篇纯 Markdown 认知标准件]**  
+> 如果您希望在不部署 MCP 服务的前提下，直接复制带有 256 位 SHA-256（64 位十六进制）物理散列的第一性原理决策模型、反陈词滥调禁区（Anti-Clichés）、《铸尺篇》方法论及适配 Cursor / Claude Code 的 `.cursorrules`，请访问孪生知识库仓库：[**simonxk/veriscope-the-idea-depot**](https://github.com/simonxk/veriscope-the-idea-depot)。
 
 ---
 
-### 场景 2：马克斯·韦伯原典核验（《新教伦理与资本主义精神》）
-* **任务指令**：“引用韦伯关于资本主义精神与禁欲主义天职观的精确论述并核验版本真伪。”
-* ❌ **普通大模型（幻觉捏造）**：虚构页码与并不存在的引文段落。
-* ✅ **真镜 MCP（`veriscope_locate_evidence`）**：
+## 产品定位：全院宪章 v1.2「四位一体」原生架构
+
+真镜既不是吃灰的静态文献库，也不是喂食塑料预制菜的聊天壳子。承接《全院宪章 v1.2》（*“浮在水面上，扎根在水里面”*），系统确立**四位一体**产品本体：
+
+| 角色维度 | 核心隐喻与职能 | 物理与协议承载 | 解决的根本痛点 |
+| :--- | :--- | :--- | :--- |
+| **1. 子弹库（Ammunition Depot）** | 弹药实打实，绝不打空包弹 | 24 学科 **93,000+ 权威专论**、**880,000+ 双轨书目**、**212,000+ 实物原本**、**160,000+ 确定性 `ANCHOR:` 段落钢印** | 彻底根治大模型空话连篇、张冠李戴与伪造引文 |
+| **2. “艺术品”宜家（Idea IKEA）** | 博物馆级考据品味与标准化榫卯 | 统一三核解剖语法（**形式核 x 合辩争鸣 x 东方对勘**）+ 100 认知标准件 | 消除学术压迫感与毛坯原料摩擦，实现即拿即用 |
+| **3. 装备车间（Modular Workshop）** | 自由拼装的乐高工作台 | **MCP 2.0 十大精锐工具** + `veriscope://` Resources + 3 套思维心法 Prompts + 对撞机 / 文明棱镜 / 万世圆桌 | 拒绝千人一面的预制长文，按需拼装专论、逆书与红队案卷 |
+| **4. 思想编译器（Epistemic Compiler）** | **“吃的是篾片，拉出来的是花篮”** | `veriscope_compile_grounded_doc`（`[[VS:<entry_id>]]` 句柄展开 + `QuoteGatekeeper` 逐字守门 + Cognitive SSL v2 Ed25519 封签） | 模型只需传入轻量语义句柄（篾片），编译器在本地确定性编织书目、逐字核验引句并加盖防伪封签（花篮） |
+
+---
+
+## 认识论校准：《铸尺篇 v1.0》五重分野
+
+针对通用大模型在重大价值张力前滑向**“无骨骑墙”**（“各有优劣、相辅相成”）与“熵增兑水”的结构性病理，真镜在 MCP Prompts 与评测标尺中内嵌《铸尺篇》五重认识论纪律：
+
+1. **先验划界 vs. 无界兜售**：先声明理论的适用域与失效边界，拒绝不可证伪的万能套话；
+2. **承担代价 vs. 无骨骑墙**：吃透两造死穴后在结构支点上冷峻落子，明言所承担的代价；
+3. **压噪提纯 vs. 熵增兑水**：将厚重典籍劈裂为高信噪比的形式核、反方刺刀与物理真迹切片；
+4. **长时段回撤 vs. 顺风叙事**：把当代命题扔进 90 度华夏古典义理与 180 度全球南方历史异质空间中反复回撤；
+5. **正反形塑 vs. 闭门自洽**：以物理实存 256 位 SHA-256（64 位十六进制）原本切片和硬反例持续修正宏观骨架。
+
+---
+
+## 为什么选择真镜？四大核心赋能场景
+
+### 场景 1：马克斯·韦伯原典核验（《新教伦理与资本主义精神》）
+* **任务指令**：“精确引用韦伯关于资本主义精神与天职观的论述，并核验版本真伪。”
+* **[FAIL] 普通大模型**：虚构第 181 页，拼凑并不存在的译文段落，无任何密码学散列凭据。
+* **[PASS] 真镜 MCP（`veriscope_locate_evidence`）**：
   > **版本著录**：*The Protestant Ethic and the Spirit of Capitalism*  
   > **章节坐标**：Section 2: "The Spirit of Capitalism", Paragraph 12  
-  > **版本 SHA-256**：`d7a8fbb5628549...3984e1`  
-  > **数字凭证**：`vsk_sig:ed25519_8f0a2e...`（支持 Ed25519 密码学签名校验）
+  > **256 位 SHA-256（64 位十六进制）**：`d7a8fbb5628549...3984e1`  
+  > **数字凭证**：`vsk_sig:ed25519_8f0a2e...`（支持 Ed25519 密码学签名验真）
 
----
-
-### 场景 3：凯尔森 vs. 施米特 —— 思想史两造交锋（拒绝和稀泥）
+### 场景 2：凯尔森 vs. 施米特 —— 思想史两造交锋（拒绝和稀泥）
 * **任务指令**：“对比汉斯·凯尔森纯粹法学与卡尔·施米特决断论关于‘例外状态’的主权之争。”
-* ✅ **真镜 MCP（`veriscope_inspect_topography`）**：
-  > 返回**形式核公理（`formal_kernel`）**、学者 Wikidata QID（`Q84322` vs `Q57476`）以及 **3 组结构化两造交锋（`dialectical_disputes`）**，完整还原规范主义基础规范与政治决断论的不可调和张力。
+* **[FAIL] 普通大模型**：和稀泥式概括为“两人从不同角度共同丰富了德国法哲学”。
+* **[PASS] 真镜 MCP（`veriscope_inspect_topography`）**：
+  > 返回**形式核公理（`formal_kernel`）**、学者 Wikidata QID（`Q84322` vs. `Q57476`）以及 **3 组结构化两造交锋（`dialectical_disputes`）**，完整还原规范主义基础规范与政治决断论的不可调和张力。
 
----
-
-### 场景 4：凯恩斯流动性陷阱边界核查（《就业、利息和货币通论》）
+### 场景 3：凯恩斯流动性陷阱边界核查（《就业、利息和货币通论》）
 * **任务指令**：“核查凯恩斯流动性陷阱的制度成立边界与原著对应章节。”
-* ✅ **真镜 MCP（`veriscope_locate_evidence` & `veriscope_verify_attestation`）**：
-  > 锁定《通论》第 15 章第 2 节，返回 `SIGNATURE_VALID` 256 位版本哈希与签名验真状态。
+* **[PASS] 真镜 MCP（`veriscope_locate_evidence` & `veriscope_verify_attestation`）**：
+  > **形式公理**：LM 曲线趋于水平时的绝对流动性偏好极限边界 $\partial M / \partial r \to \infty$。  
+  > **原典定位**：《通论》第 15 章第 2 节，返回 `SIGNATURE_VALID` / `HASH_MATCHED` 256 位版本散列验真状态。
+
+### 场景 4：思想句柄编译与防篡改整稿封签
+* **任务指令**：“撰写带 `[[VS:<entry_id>]]` 句柄的论证短论，自动核查全部直接引语、去重书目并封签。”
+* **[PASS] 真镜 MCP（`veriscope_compile_grounded_doc`）**：
+  > 自动将 `[[VS:LAW-OXF-46#c2]]`、`[[VS:VS-SOC-001]]` 展开为规范序号与双轨书目，拦截捏造句柄（`INVALID_ENTRY_REJECTED`），按 `canon_sha256` 全局合并重复引文，调用 `QuoteGatekeeper` 逐字守门，最终签发 **Cognitive SSL v2.0** 整稿防篡改尾注。
 
 ---
 
-## 🛠️ 4+1+1 主权认知漏斗工具矩阵（新增：AI 引文体检与大模型幻觉查杀）（含商业幕僚语义路由别名）
+## MCP 2.0 协议矩阵（与 `glama.json` v2.0.0 严格对齐）
 
-| 主权标准工具名（商业场景路由别名） | 核心输入参数 | 核心输出载荷 | 典型唤醒场景 |
+真镜 v2.0.0 全面遵循 **MCP 2.0** 规范，提供 **10 大精锐工具**（全员配备标准 `annotations` 与 `structuredContent`）、**5 项 `veriscope://` 资源原语**与 **3 套参数化 Prompts**。
+
+### 1. 十大精锐主权工具矩阵
+
+| 标准工具名 | 只读标注 (`readOnlyHint`) | 核心输入参数 | 核心输出载荷与职责（100% 向下兼容历史别名） |
 | :--- | :--- | :--- | :--- |
-| `veriscope_discover_concepts`<br>*(别名: `veriscope_business_frame`)* | `query: str`, `discipline_hint?: str` | 24 学科标准概念本体、形式核定义、中西范畴互勘 | **立意升维 / 祛 AI 味**：将口语痛点、商业提案或新闻热词升维为第一性原理学术锚点 |
-| `veriscope_inspect_topography`<br>*(别名: `veriscope_redteam_audit`)* | `concept_id: str` | `formal_kernel`、Wikidata QID、3+ 组正反学派 `dialectical_disputes` | **魔鬼质询 / 红蓝军压力测试**：暴露方案隐含假设盲区，获取正反两造交锋弹药 |
-| `veriscope_locate_evidence`<br>*(别名: `veriscope_deslop_and_ground`)* | `concept_id: str`, `query_proposition?: str` | 合理使用原文切片（**≤300 字**）、章节坐标、256 位 SHA-256、Ed25519 签名 | **硬核引文坐实**：用规范的权威著作切片替换空洞套话，生成防篡改数字回执 |
-| `veriscope_verify_attestation` | `concept_id: str`, `canon_sha256: str` | `is_cryptographically_verified: bool`, `SIGNATURE_VALID \| SIGNATURE_INVALID` | **合规与审稿验真**：Ed25519 签名与 256 位版本哈希密码学校验 |
-| `veriscope_probe_radar` | `topic: str` | 跨学科突触连接（`babel_synapses`）、认知盲区诊断 | **跨界策展与盲区探测**：打通哲学、经济、法学、社会学等跨学科高维连接 |
-| `veriscope_citation_audit` | `text: str`, `discipline_hint?: str` | 引用书目提取、著者对勘、版本 SHA-256 吻合度、五态法医对账判决、健康度评分（0-100） | **AI 引文真伪体检**：毫秒级查杀大模型幻觉虚构的书目引文与张冠李戴，杜绝学术伪证 |
+| `veriscope_discover_concepts` | `true` | `query`, `discipline?`, `limit?` | **立意升维与概念发现**：跨 24 学科 FTS5 BM25 + GLOB 映射口语痛点或商业提案为标准本体与四核锚点 |
+| `veriscope_inspect_topography` | `true` | `concept_id`, `include_disputes?` | **魔鬼质询与两造交锋**：提取形式公理核、东方对勘、实物原典元数据及 3+ 组正反学派争鸣 |
+| `veriscope_locate_evidence` | `true` | `concept_id`, `preferred_edition?` | **实证锚定**：定位 `<=300` 字合理使用 `ANCHOR:` 段落切片、256 位 SHA-256（64 位十六进制）与 Ed25519 凭证（无锚时诚实返回 `ATTESTED_METADATA_ONLY`） |
+| `veriscope_verify_attestation` | `true` | `concept_id?`, `canon_sha256?`, `attestation?` | **密码学验真**：Path A 校验 256 位 SHA-256 散列；Path B 执行 Ed25519 签名、N-3 参数强绑定与 Anti-Bypass 前置熔断校验 |
+| `veriscope_probe_radar` | `true` | `discipline_or_concept`, `max_depth?` | **跨学科突触雷达**：扫描 24 学科连接覆盖与本体锚点，定位跨界盲区 |
+| `veriscope_epistemic_mri` | `false`（默认 0-Token） | `text`, `profile?` (`full` \| `citations_only`), `online_verify?` | **思想核磁共振与引文体检**：`full` 执行绿/黄/红三色全景体检；`citations_only` 极速查杀幻觉引文与张冠李戴（向下兼容 `veriscope_audit_citations` / `veriscope_citation_audit`） |
+| `veriscope_collide_axioms` | `false`（默认 0-Token） | `concept_a`, `concept_b?`, `concepts?` | **思想对撞机**：`<10ms` 触发正交反公理高能对撞，输出同构共振、不可通约撕裂与超验命题 |
+| `veriscope_refract_prism` | `false`（默认 0-Token） | `text`, `angle?` (`0`/`90`/`180`/`all`) | **文明棱镜**：沿 0 度西方原生、90 度华夏古典、180 度全球南方三角度进行思想双缝干涉折射 |
+| `veriscope_origami_symposium` | `false`（默认 0-Token） | `topic`, `panelists?`, `rounds?` | **万世圆桌**：召集跨文明历代思想家围绕现代命题展开戴着 256 位 SHA-256 物理真迹手铐的辩论 |
+| `veriscope_compile_grounded_doc` | `true` | `draft_text?`, `entry_ids?`, `citation_style?`, `verify_quotes?`, `session_id?`, `max_canons_per_entry?` | **思想句柄编译器**：确定性 0-Token 编译 `[[VS:<entry_id>]]` 句柄或 `entry_ids`（上限 50），执行 `QuoteGatekeeper` 原句守门与 `markdown`/`mla`/`chicago`/`bibtex` 去重排版并签发 Cognitive SSL v2 钢印（兼容 `veriscope_resolve_citations`） |
 
-### 🔬 五态引文法医对账判决体系（Citation Forensic Taxonomy）
+### 2. MCP 2.0 `veriscope://` 资源原语（3 静态 + 2 动态模板）
 
-`veriscope_citation_audit` 对输入文本中的学术引注进行深度对勘，输出 5 种结构化判决：
+- `veriscope://charter/seven-axes` — 读取《全院宪章 v1.2》七大中观张力轴与四位一体架构定义；
+- `veriscope://stats/live` — 只读实时底座基线（专论数、双轨书目数、实物原本数、50 沙盒数）；
+- `veriscope://disciplines/catalog` — 24 学科目录与分科统计；
+- `veriscope://entry/{entry_id}` — 按词条 ID 直查三核与脱敏双轨书目；
+- `veriscope://replay/{session_id}` — 读取带哈希链完整性校验的公开学术版 Session Replay JSON。
 
-1. 🟢 **`EXACT_MATCH`（原典字句确证）**：引述命题或文字片段在权威原典中获得字句级证实，附带章节坐标与 256 位 SHA-256 版本哈希；
-2. 🟢 **`SUPPORTS`（正典公理支持）**：权威正典核心范式支持该命题，思想源流与论断完全吻合；
-3. ⚖️ **`QUALIFIES`（学派辩证限定）**：该命题在学术思想史中存在核心辩证争议或先决条件，工具自动提供正反两造交锋论据，防止单边断章取义；
-4. 🟡 **`ATTRIBUTION_SUSPECT`（疑似张冠李戴）**：著作真实存在，但著录著者严重错位（例如大模型将亚当·斯密《国富论》挂在凯恩斯名下），精准拦截学术失真；
-5. ⚪ **`UNINDEXED_OR_HALLUCINATED`（未收录/疑似虚构）**：未在正典索引库中检索到出版著录，警示用户谨防大模型伪造文献幻觉。
+### 3. MCP 2.0 思维心法 Prompts（3 套标准化工作流）
+
+- `meso_dialectic_audit` — 沿七大中观张力轴拆题、执行《铸尺篇》五重自检并使用 `[[VS:<entry_id>]]` 句柄落稿编译；
+- `paper_preflight_pipeline` — 论文提交前体检流水线（`veriscope_epistemic_mri` -> 补齐对立盲区 -> `veriscope_compile_grounded_doc` 封签）；
+- `reverse_book_workbench` — 深度写作与逆书四轴拆题、`0/90/180` 度折射、圆桌质询与编译闭环。
 
 ---
 
-## ⚡ 零配置黄金离线沙盒（Zero-Config Golden Sandbox）
+## 公开学术版 Session Replay 样板与 Madhyamaka Eval v2.1 盲测实证
 
-真镜内置 **50 篇跨学科经典概念离线沙盒**（`golden_sandbox_50.json`，仅约 126 KB）：
-* **开箱即用**：无需注册、无需配置 API Key，安装后即可离线跑通“概念发现 → 两造交锋 → 原典定位 → 签名验真”完整闭环。
-* **优雅预览模式（Teaser Mode）**：当未配置 API Key 查询沙盒外的长尾概念时，绝不粗暴报错中断 Agent 思考链，而是返回包含匹配书名、章节坐标与真实 16 位哈希前缀的 **Cryptographic Teaser Preview**。
+### 首条免登录公开学术版 Session Replay 样板（`vsk_sess_showcase_001_algorithmic_cage`）
+真镜将工具推演过程本身铸造成可公开围观的链式密码学回放（`prev_step_hash -> step_hash` + Ed25519 会话封签），让未登录、未付费的旁观者一键审阅“千钧鼎如何锻打一个命题”：
+- **样板命题**：《算法铁笼与无骨共识：当大语言模型接管科层制，人类如何重建“有摩擦的理性”？》
+- **6 步链式推演**：`resources/read` -> `veriscope_discover_concepts` -> `veriscope_refract_prism` -> `veriscope_collide_axioms` -> `veriscope_locate_evidence` -> `veriscope_compile_grounded_doc`
+- **零杂音物理实证**：`7/7` 句柄零拦截，参考文献按 `canon_sha256` 全局去重收敛为 **8 部权威原著**（韦伯、Coleman & Shapiro、阿伦特、帕斯奎尔、欧尼尔、托克维尔、夫马进），`4/4` 直接引语通过 `QuoteGatekeeper` 逐字核验（`VERBATIM_VERIFIED`），整稿与会话均加盖 Ed25519 封签（`vsk_rcpt_28a1eae077b1a72c`）。
+- **离线围观样板**：直接打开 [`showcase/showcase_replay_001_algorithmic_cage.html`](showcase/showcase_replay_001_algorithmic_cage.html) 或读取 `veriscope://replay/vsk_sess_showcase_001_algorithmic_cage`。
+
+### Madhyamaka Eval v2.1 全量 20 题双盲实证（`run_20261126_003753`）
+在 **同一底模**（`MiniMax-M3.1-Flash`，`temperature=0.2`，纯正文字数对齐 `1,200-2,200` 字）下，经异构强裁判（`gemini-2.5-pro` / `gemini-2.5-flash`）双向换位盲审（双向位置一致率 **`85.0%`**）：
+
+| 评测指标 | Track A（裸底模） | Track B（真镜 MCP 2.0） | 净增 / 表现 |
+| :--- | :---: | :---: | :---: |
+| **纯思想均值（满分 85）** | `69.72` | **`75.85`** | **`+6.12`** |
+| **总分均值（满分 100）** | `70.55` | **`85.10`** | **`+14.55`** |
+| **20 题胜负比** | `1` 胜 | **`19` 胜** | **95% 胜率** *（唯一失利题 E-13 因未规范使用句柄触发 `VETO_FABRICATED_CITATION` 零容忍一票归零）* |
+| **Session Replay 哈希链完整率** | N/A | **`20 / 20` (100%)** | 全程链式存证无断链、无篡改 |
 
 ---
 
-## 💳 接入与服务体系
+## 零配置黄金离线沙盒（Zero-Config Golden Sandbox）
+
+真镜发行包内置 **50 篇跨学科经典概念离线沙盒**（`golden_sandbox_50.json`）：
+- **开箱即用**：无需注册、无需 `VERISCOPE_API_KEY`，安装后即可离线跑通十大工具、资源读取、Prompt 模板、`[[VS:...]]` 句柄编译与 Ed25519 签名验真完整闭环。
+- **优雅预览（Teaser Mode）**：当未配置 API Key 查询沙盒之外的长尾概念时，不报错中断推理，而是返回包含匹配书名、章节坐标与 16 位真实散列前缀的 **Cryptographic Teaser Preview**。
+
+---
+
+## 双轨接入与定价体系
 
 | 方案档位 | 适用人群与场景 | 国内标准费率 (CNY) | 国际标准费率 (USD) | 包含权益与额度 |
 | :--- | :--- | :--- | :--- | :--- |
-| **Community Sandbox** | 开发者评测与基础体验 | **免费 (¥0)** | **Free ($0)** | 50 篇黄金经典沙盒全量解锁 + 全库长尾概念 Teaser 预览 |
-| **Scholar Pro** | 个人研究者 / 博士生 / 独立学者 | **¥98 / 月 (年付 ¥880)** | **$19 / month** | 标准检索不限次，每月 5,000 次原典切片锚定 + Ed25519 数字签名 |
-| **Enterprise / 机构版** | 智库实验室 / 律所 / 高等院校研究组 | **¥9,800 / 年起** | **$1,500 / year起** | 独立高并发配额、IP 白名单、机构联署签名密钥与 SLA 保障 |
+| **Community Sandbox** | 开发者评测与基础体验 | **免费 (¥0)** | **Free ($0)** | 50 篇黄金经典沙盒全量解锁 + Replay 样板 + 长尾 Teaser 预览 |
+| **Scholar Pro** | 个人研究者 / 博士生 / 独立学者 | **¥128 / 月** | **$19 / month** | 24 学科 93,000+ 全量网关、每月 5,000 次原典切片锚定 + Ed25519 签名 |
+| **Power Credit Pack** | Agent 开发者 / 批量自动化管线 | **¥68 / 500 点数** | **$10 / 500 credits** | 按量弹性充值，无订阅过期焦虑 |
+| **Enterprise / 机构版** | 智库实验室 / 律所 / 高等院校 | **¥5,000 / 年起** | **$800 / year 起** | 独立高并发配额、IP 白名单、机构联署签名密钥与 SLA 保障 |
 
 *获取与激活 API Key：[https://veriscope.cc/pricing](https://veriscope.cc/pricing)*
 
 ---
 
-## 🚀 快速接入指南
+## 快速接入指南
 
-### 1. Claude Desktop / Claude Code / Cursor (`npx` 零依赖启动)
+### 1. Claude Desktop / Claude Code / Cursor（`npx` 零依赖启动）
 ```json
 {
   "mcpServers": {
@@ -126,17 +185,20 @@
 }
 ```
 
----
-
-## 🔒 学术合理使用（Fair-Use）与安全合规承诺
-
-1. **纯只读架构**：严格工作于只读模式（`mode=ro`），绝不修改宿主环境文件。
-2. **学术合理使用原则（≤300 字硬上限）**：本引擎定位为密码学书目索引与引文核验工具，绝不分发整本电子书文件；所有原文核验切片严格限制在命题锚点周边 **≤300 字符**。
-3. **Ed25519 密码学防伪凭证**：每条引文回执均包含切片 16 位哈希摘要与 Ed25519 数字签名，改动哪怕一个标点符号均会触发 `TAMPER_DETECTED`。
-4. **F8 跨学科高熵防掏空护盾**：针对短时间内高频跨越 $\ge 6$ 个学科的异常批量抓取行为，自动降级为**零文本证明模式（Zero-Text Proof Mode）**，仅输出坐标与哈希前缀。
+### 3. Streamable HTTP 与本地标准客户端模板
+详见 [`client_configs.example.json`](client_configs.example.json)（含 `stdio` 与带 `Mcp-Session-Id` 会话链的 Streamable HTTP 配置示例）。
 
 ---
 
-## 📄 开源协议
+## 学术合理使用（Fair-Use）与安全合规承诺
+
+1. **严格只读隔离**：底层权威索引严格以 `mode=ro` 只读方式访问，公开发行包绝不修改宿主机文件系统。
+2. **学术合理使用原则（<=300 字硬上限）**：本引擎定位为密码学书目索引与引文核验工具，绝不分发整本电子书文件；所有原文核验切片严格限制在命题锚点周边 **<=300 字符**。
+3. **Cognitive SSL v2.0 与 N-3 参数强绑定**：凭证严格遵守 `VERISCOPE_ATTESTATION:v2:ed25519-v1:{concept_id}:{canon_sha256}:{doc_sha256}:{slice_sha16}:{timestamp}` 格式；前置 `MALFORMED_ATTESTATION` Anti-Bypass 护盾，严禁在工具参数中传递密钥（`SECURITY_AUTH_IN_ARGS_FORBIDDEN`）。
+4. **F8 跨学科高熵防掏空护盾**：针对短时间内高频跨学科批量抓取行为，自动降级为**零文本证明模式（Zero-Text Proof Mode）**，仅输出坐标与散列前缀。
+
+---
+
+## 开源协议
 
 MIT License. 详见 [LICENSE](LICENSE)。

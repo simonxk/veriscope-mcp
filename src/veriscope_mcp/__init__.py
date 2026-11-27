@@ -1,6 +1,6 @@
-"""VeriScope MCP — Cryptographic Bibliographic Index & Fair-Use Citation Verification Engine for AI Agents."""
+"""VeriScope MCP — MCP 2.0 Cryptographic Bibliographic Index, Epistemic Compiler & Session Replay Engine for AI Agents."""
 
-__version__ = "1.1.11"
+__version__ = "2.0.0"
 __author__ = "VeriScope Sovereign Harbor"
 __license__ = "MIT"
 

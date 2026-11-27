@@ -176,7 +176,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-### 📚 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
+### 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
 - [WorldCat 全球公立图书馆藏考据](https://www.worldcat.org/search?q=Friedrich%20Nietzsche%2C%20Nachgelassene%20Fragmente%201887-1888%2C%20Nietzsche%20Werke%3A%20Kritische%20Gesamtausgabe%20%28KGW%29%2C%20Band%20VIII%2C%202.)
 - [京东官方正版自营寻源](https://search.jd.com/Search?keyword=Friedrich%20Nietzsche%2C%20Nachgelassene%20Fragmente%201887-1888%2C%20Nietzsche%20Werke%3A%20Kritische%20Gesamtausgabe%20%28KGW%29%2C%20Band%20VIII%2C%202.)
 - [Amazon 原版图书寻源](https://www.amazon.com/s?k=Friedrich%20Nietzsche%2C%20Nachgelassene%20Fragmente%201887-1888%2C%20Nietzsche%20Werke%3A%20Kritische%20Gesamtausgabe%20%28KGW%29%2C%20Band%20VIII%2C%202.)
@@ -194,7 +194,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-## 📖 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
+## 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
 
 > 当在研究报告、咨询方案、学术论文或 AI 生成内容中采纳本标准件的核心裁决与因果链时，请按照以下规范保留出处归属与法定存证编码：
 

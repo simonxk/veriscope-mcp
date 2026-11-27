@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VeriScope Session Replay · vsk_sess_showcase_001_algorithmic_cage</title>
+<style>
+  :root { --bg: #0a0d14; --panel: #111622; --gold: #c5a059; --text: #e7e5df; --muted: #94a3b8; --border: #262c3d; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 32px 18px; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; }
+  .container { max-width: 980px; margin: 0 auto; }
+  .hero { background: var(--panel); border: 1px solid var(--gold); border-radius: 10px; padding: 24px; margin-bottom: 24px; }
+  .eyebrow { color: var(--gold); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; }
+  h1 { margin: 6px 0 10px; font-size: 22px; color: #fff; }
+  .badge { display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; background: #123524; color: #5eead4; border: 1px solid #5eead4; }
+  .meta-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-top: 16px; font-size: 13px; color: var(--muted); }
+  .meta-grid strong { color: var(--text); }
+  .ev-panel { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 16px; margin-bottom: 22px; }
+  .hash-pill { display: inline-block; background: #182032; border: 1px solid var(--gold); color: var(--gold); padding: 2px 8px; border-radius: 4px; font-family: monospace; font-size: 12px; margin: 4px 6px 0 0; }
+  .step-card { background: var(--panel); border: 1px solid var(--border); border-left: 3px solid var(--gold); border-radius: 8px; padding: 16px 18px; margin-bottom: 16px; }
+  .step-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .step-num { background: var(--gold); color: #0a0d14; font-weight: 800; font-size: 12px; padding: 2px 8px; border-radius: 4px; }
+  .tool-name { color: #fff; font-size: 15px; font-family: monospace; }
+  .latency { margin-left: auto; color: var(--muted); font-size: 12px; }
+  .meta-line { margin: 8px 0; font-size: 12px; color: var(--muted); font-family: monospace; }
+  .grid-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; margin-top: 10px; }
+  .box-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); margin-bottom: 4px; }
+  pre { margin: 0; background: #070a0f; border: 1px solid var(--border); border-radius: 6px; padding: 10px; font-size: 12px; overflow-x: auto; color: #cbd5e1; white-space: pre-wrap; word-break: break-word; }
+  .muted { color: var(--muted); font-size: 13px; }
+  code { color: var(--gold); }
+</style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <div class="eyebrow">VeriScope Academic Session Replay · Read-Only Public Audit</div>
+      <h1>算法铁笼与无骨共识：当大语言模型接管科层制，人类如何重建“有摩擦的理性”？</h1>
+      <span class="badge">[GREEN_PASS] CHAIN INTEGRITY VERIFIED</span>
+      <div class="meta-grid">
+        <div><strong>Session ID:</strong> <code>vsk_sess_showcase_001_algorithmic_cage</code></div>
+        <div><strong>Transport:</strong> local</div>
+        <div><strong>Steps:</strong> 6</div>
+        <div><strong>Created:</strong> 2026-11-25T12:49:52.268417+00:00</div>
+        <div><strong>Final Tree Hash:</strong> <code>ad34144aabc55918e415078b...</code></div>
+      </div>
+    </section>
+    <section class="ev-panel">
+      <div class="box-label">Bound Physical Canon &amp; Document 256-bit SHA-256 Evidence</div>
+      <div><span class="hash-pill">SHA-256: 8100f5a38af11195...3e5a10fb</span><span class="hash-pill">SHA-256: eae3968f95c1d472...f4b3db48</span><span class="hash-pill">SHA-256: c620974e0f33a4ef...2e81e05b</span><span class="hash-pill">SHA-256: 972809de709e676e...dd33d395</span><span class="hash-pill">SHA-256: b402487b4b220301...2e78316d</span><span class="hash-pill">SHA-256: 4faae50d8a90da52...994710d6</span><span class="hash-pill">SHA-256: a3bc63649c5d1352...966ac8b6</span><span class="hash-pill">SHA-256: 15c654c999a53562...f9e3baef</span><span class="hash-pill">SHA-256: 090ae3b06b6f2773...37a416ae</span><span class="hash-pill">SHA-256: b64b21cc79d03567...560d9dad</span><span class="hash-pill">SHA-256: d00a5974db349b30...f14386d1</span><span class="hash-pill">SHA-256: e059ec58aa87b272...8f455979</span><span class="hash-pill">SHA-256: db9221657d8e9a3b...044436b2</span><span class="hash-pill">SHA-256: 22f96fec49dbb6a9...80e2ff2c</span><span class="hash-pill">SHA-256: 1172aeeb9aca0a3f...7435431f</span><span class="hash-pill">SHA-256: 88a4430de9d40189...684ace14</span><span class="hash-pill">SHA-256: be3159254dc48e62...0a52bda6</span><span class="hash-pill">SHA-256: be55d985d725ec36...a38f1f93</span><span class="hash-pill">SHA-256: 774ebc73a5604035...e1d88757</span><span class="hash-pill">SHA-256: 6d7bd34e6273f309...569b6b1c</span><span class="hash-pill">SHA-256: 70f52ba008cd7c16...2fe3992f</span><span class="hash-pill">SHA-256: 2637daddfc2059f2...f5ca7561</span><span class="hash-pill">SHA-256: 2bbe0c73a3057e3a...957be29a</span><span class="hash-pill">SHA-256: bf3a16c0cb4da277...94a6f974</span></div>
+    </section>
+    <section>
+            <article class="step-card">
+              <div class="step-head">
+                <span class="step-num">STEP 1</span>
+                <strong class="tool-name">resources/read</strong>
+                <span class="latency">0.489 ms</span>
+              </div>
+              <div class="meta-line">prev: <code>0000000000000000...</code> -&gt; hash: <code>69c3e231e710e461de69e354...</code></div>
+              <div class="ev-row"></div>
+              <div class="grid-two">
+                <div><div class="box-label">Parameters (Sanitized)</div><pre>{
+  &quot;uri&quot;: &quot;veriscope://charter/seven-axes&quot;
+}</pre></div>
+                <div><div class="box-label">Result Summary</div><pre>{
+  &quot;keys&quot;: [
+    &quot;axes&quot;,
+    &quot;charter_version&quot;,
+    &quot;product_identity&quot;,
+    &quot;title&quot;
+  ]
+}</pre></div>
+              </div>
+            </article>
+            
+
+            <article class="step-card">
+              <div class="step-head">
+                <span class="step-num">STEP 2</span>
+                <strong class="tool-name">veriscope_discover_concepts</strong>
+                <span class="latency">38.831 ms</span>
+              </div>
+              <div class="meta-line">prev: <code>69c3e231e710e461...</code> -&gt; hash: <code>fcd476616a5812097b108b3d...</code></div>
+              <div class="ev-row"><span class="hash-pill">8100f5a38af11195...</span><span class="hash-pill">eae3968f95c1d472...</span><span class="hash-pill">c620974e0f33a4ef...</span><span class="hash-pill">972809de709e676e...</span><span class="hash-pill">b402487b4b220301...</span><span class="hash-pill">4faae50d8a90da52...</span><span class="hash-pill">a3bc63649c5d1352...</span><span class="hash-pill">15c654c999a53562...</span><span class="hash-pill">090ae3b06b6f2773...</span></div>
+              <div class="grid-two">
+                <div><div class="box-label">Parameters (Sanitized)</div><pre>{
+  &quot;limit&quot;: 8,
+  &quot;query&quot;: &quot;部门推诿 算法治理 公共领域&quot;
+}</pre></div>
+                <div><div class="box-label">Result Summary</div><pre>{
+  &quot;top_concept&quot;: {
+    &quot;concept_id&quot;: &quot;VS-SOC-001&quot;,
+    &quot;entry_id&quot;: null,
+    &quot;name_zh&quot;: &quot;科层制与形式合理性（Bureaucracy &amp; Formal Rationality）&quot;
+  },
+  &quot;total_matched&quot;: 8
+}</pre></div>
+              </div>
+            </article>
+            
+
+            <article class="step-card">
+              <div class="step-head">
+                <span class="step-num">STEP 3</span>
+                <strong class="tool-name">veriscope_refract_prism</strong>
+                <span class="latency">29.181 ms</span>
+              </div>
+              <div class="meta-line">prev: <code>fcd476616a581209...</code> -&gt; hash: <code>8228667c6a6ab448671bdb2e...</code></div>
+              <div class="ev-row"><span class="hash-pill">b64b21cc79d03567...</span><span class="hash-pill">d00a5974db349b30...</span><span class="hash-pill">e059ec58aa87b272...</span><span class="hash-pill">db9221657d8e9a3b...</span><span class="hash-pill">22f96fec49dbb6a9...</span><span class="hash-pill">1172aeeb9aca0a3f...</span></div>
+              <div class="grid-two">
+                <div><div class="box-label">Parameters (Sanitized)</div><pre>{
+  &quot;angle&quot;: &quot;all&quot;,
+  &quot;mode&quot;: &quot;tensor_local&quot;,
+  &quot;text&quot;: &quot;算法铁笼与无骨共识：当大语言模型接管科层制，人类如何重建“有摩擦的理性”？&quot;
+}</pre></div>
+                <div><div class="box-label">Result Summary</div><pre>{
+  &quot;refraction_tension_index&quot;: 0.88,
+  &quot;status&quot;: &quot;ok&quot;
+}</pre></div>
+              </div>
+            </article>
+            
+
+            <article class="step-card">
+              <div class="step-head">
+                <span class="step-num">STEP 4</span>
+                <strong class="tool-name">veriscope_collide_axioms</strong>
+                <span class="latency">26.855 ms</span>
+              </div>
+              <div class="meta-line">prev: <code>8228667c6a6ab448...</code> -&gt; hash: <code>1088c5f80603727733ac579e...</code></div>
+              <div class="ev-row"><span class="hash-pill">8100f5a38af11195...</span><span class="hash-pill">88a4430de9d40189...</span><span class="hash-pill">a3bc63649c5d1352...</span><span class="hash-pill">15c654c999a53562...</span></div>
+              <div class="grid-two">
+                <div><div class="box-label">Parameters (Sanitized)</div><pre>{
+  &quot;concept_a&quot;: &quot;科层制&quot;,
+  &quot;concept_b&quot;: &quot;公共领域&quot;
+}</pre></div>
+                <div><div class="box-label">Result Summary</div><pre>{
+  &quot;reactor_tier&quot;: &quot;TENSOR_SYNTHESIS&quot;,
+  &quot;status&quot;: &quot;COLLISION_SUCCESS&quot;
+}</pre></div>
+              </div>
+            </article>
+            
+
+            <article class="step-card">
+              <div class="step-head">
+                <span class="step-num">STEP 5</span>
+                <strong class="tool-name">veriscope_locate_evidence</strong>
+                <span class="latency">42.632 ms</span>
+              </div>
+              <div class="meta-line">prev: <code>1088c5f806037277...</code> -&gt; hash: <code>efaebd9f61654c0a10c84f2f...</code></div>
+              <div class="ev-row"><span class="hash-pill">8100f5a38af11195...</span><span class="hash-pill">be3159254dc48e62...</span><span class="hash-pill">be55d985d725ec36...</span><span class="hash-pill">774ebc73a5604035...</span></div>
+              <div class="grid-two">
+                <div><div class="box-label">Parameters (Sanitized)</div><pre>{
+  &quot;concept_id&quot;: &quot;SOC-WILEY-04&quot;
+}</pre></div>
+                <div><div class="box-label">Result Summary</div><pre>{
+  &quot;canon_sha256&quot;: &quot;8100f5a38af11195340a9f5566a49713c597b8d5894794a07b21592d3e5a10fb&quot;,
+  &quot;canon_title&quot;: &quot;《From Max Weber: Essays in Sociology》(Max Weber, 2015)&quot;,
+  &quot;concept_id&quot;: &quot;SOC-WILEY-04&quot;,
+  &quot;discipline&quot;: &quot;SOC-WILEY&quot;,
+  &quot;entry_id&quot;: &quot;SOC-WILEY-04&quot;,
+  &quot;status&quot;: &quot;ATTESTED_FULL&quot;
+}</pre></div>
+              </div>
+            </article>
+            
+
+            <article class="step-card">
+              <div class="step-head">
+                <span class="step-num">STEP 6</span>
+                <strong class="tool-name">veriscope_compile_grounded_doc</strong>
+                <span class="latency">385.507 ms</span>
+              </div>
+              <div class="meta-line">prev: <code>efaebd9f61654c0a...</code> -&gt; hash: <code>ad34144aabc55918e415078b...</code></div>
+              <div class="ev-row"><span class="hash-pill">8100f5a38af11195...</span><span class="hash-pill">6d7bd34e6273f309...</span><span class="hash-pill">70f52ba008cd7c16...</span><span class="hash-pill">2637daddfc2059f2...</span><span class="hash-pill">b402487b4b220301...</span><span class="hash-pill">4faae50d8a90da52...</span><span class="hash-pill">15c654c999a53562...</span><span class="hash-pill">090ae3b06b6f2773...</span><span class="hash-pill">2bbe0c73a3057e3a...</span><span class="hash-pill">be55d985d725ec36...</span><span class="hash-pill">bf3a16c0cb4da277...</span></div>
+              <div class="grid-two">
+                <div><div class="box-label">Parameters (Sanitized)</div><pre>{
+  &quot;citation_style&quot;: &quot;markdown&quot;,
+  &quot;draft_text&quot;: &quot;# 算法铁笼与无骨共识：当大语言模型接管科层制，人类如何重建“有摩擦的理性”？\n\n当大语言模型以毫秒级批复接管现代组织流程，我们面对的已不再只是机械文牍，而是更具迷惑性的新型支配：**算法科层制**将程序可计算性推向极致，而受安全对齐与商业讨好机制驯化的**无骨共识**，则在所有重大价值冲突前各打五十大板，将制度摩擦消融为顺滑的文本泡沫。唯有在中西、硅基与碳基、政治理念三重中观张力轴上重新解剖「科层制」与「公共领域」的底层公理撞击，方能看清破局支点。\n\n## 一、从文牍铁笼到概率铁笼：形式合理性与责任真空\n\n现代科层制取代世袭特权与长官恣意，凭藉的是冷峻的形式合理性[[VS:VS-SOC-001]]。韦伯指出：“Sociologically, the process of leveling constitutes a complete parallel with the political struggles of the bureaucracy against the political privileges of the aristocratic estates.”[[VS:VS-SOC-001]] 《经济与社会》亦确立其契约底座：“Appointment by contract, presuming free selection, is the essence of modern bureaucracy.”[[VS:SOC-WILEY-04#c3]] 形式理性法诚然赋予跨期博弈以高度可预测性[[VS:LAW-OXF-46#c2]]，但其宿命在于工具理性一旦脱离价值节制，便会滑向冷血的平庸之恶与道德盲区[[VS:SOC-W11-055#c4]]。\n\n生成式算法非但没有打破铁笼，反而把有形文牍升级为不可质询的黑箱权重。诚如《黑箱社会》所剖析的算法神话：“这些算法可以将判断过程简化为几个步骤，并使金融决策更加合理化，排除了自私和偏狭因素的干扰，构成了较为完善的决策框架”[[VS:SOC-W39-053#c3]]。然而，正如同《大数据的傲慢与偏见》所警告的规模化盲区：“但它們是那種相當危險的模型，應用規模很容易擴大，而且可能是指數式擴大”[[VS:SOC-W39-053#c4]]。恰恰在这一「排除干扰」的平滑动作里，决策主体连同政治担责能力被一并蒸发：当裁断让渡给模型概率，科层只剩「系统建议如此」的责任真空[[VS:SOC-W39-053#c3]]。\n\n## 二、无骨共识的幻象：公共领域的概率化消解\n\n在另一端，大模型的均值拟合正在摧毁公共商谈所需的异议阻力。无论是阿伦特所强调的政治自由，还是哈贝马斯所寄望的非强制沟通，都以差异与冲突的真实在场为前提；公共领域本是陌生人携带不同利益与处境彼此碰撞的张力空间[[VS:GEOG-DICT-B4B-0177#c2]]。当组织审批普遍采用「一方面……另一方面……」的无痛摘要时，实质上是借概率均值吸收掉本应公开交锋的异议，制造出无人担责的温顺幻觉。\n\n## 三、90° 东方对勘与“有摩擦的理性”之重建\n\n跳出主客二分框架，华夏治理传统早已演化出对抗刚性僵化与无骨妥协的第三条通道：清代刑部律例的严密照例推演与州县断狱兼顾实质情理，构成长期的制度互镜[[VS:LAW-OXF-46#c2]]；晚明清初江南士绅结合儒家仁道与自主规约兴办善会善堂，更证实地方公共性可以在官督绅办的协商摩擦中生发韧性[[VS:SINO-BRILL-DIV-01-0281#c1]]。\n\n因此，重建「有摩擦的理性」绝非砸毁算力，而是在协议与制度中强制嵌入三道硬约束：其一，破除匿名均值，凡算法辅助裁断必显影价值预设与异议保留项[[VS:SOC-W39-053#c3]]；其二，以多学派对抗辩难取代温吞综述，守护异质主体的公共在场[[VS:GEOG-DICT-B4B-0177#c2]][[VS:SOC-W11-055#c4]]；其三，强制绑定可回放溯源链与 256-bit SHA-256 物理善本钢印[[VS:VS-SOC-001]][[VS:SOC-WILEY-04#c3]]，令硅基推理永远戴着碳基实证手铐起舞。唯有让理性重新承受阻力，人类才不至于在丝滑的算法铁笼里典当思考主权。&quot;,
+  &quot;session_id&quot;: &quot;vsk_sess_showcase_001_algorithmic_cage&quot;,
+  &quot;verify_quotes&quot;: true
+}</pre></div>
+                <div><div class="box-label">Result Summary</div><pre>{
+  &quot;doc_sha256&quot;: &quot;2bbe0c73a3057e3afa104d5dec61605fd8e086e880d0b67abdae1f8c957be29a&quot;,
+  &quot;physical_canons_bound&quot;: 8,
+  &quot;receipt_id&quot;: &quot;vsk_rcpt_bdcdfc0b903a8fc0&quot;,
+  &quot;rejected_entries_count&quot;: 0,
+  &quot;status&quot;: &quot;ok&quot;,
+  &quot;total_requested&quot;: 7,
+  &quot;valid_entries_count&quot;: 7
+}</pre></div>
+              </div>
+            </article>
+            </section>
+  </div>
+</body>
+</html>

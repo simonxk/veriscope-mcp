@@ -176,7 +176,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-### 📚 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
+### 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
 - [WorldCat 全球公立图书馆藏考据](https://www.worldcat.org/search?q=Johann%20Gottfried%20von%20Herder%2C%20Ideen%20zur%20Philosophie%20der%20Geschichte%20der%20Menschheit%20%281784%E2%80%931791%29%3B%20Nicolas%20de%20Condorcet%2C%20Esquisse%20d%27un%20tableau%20historique%20%281795%29.)
 - [京东官方正版自营寻源](https://search.jd.com/Search?keyword=Johann%20Gottfried%20von%20Herder%2C%20Ideen%20zur%20Philosophie%20der%20Geschichte%20der%20Menschheit%20%281784%E2%80%931791%29%3B%20Nicolas%20de%20Condorcet%2C%20Esquisse%20d%27un%20tableau%20historique%20%281795%29.)
 - [Amazon 原版图书寻源](https://www.amazon.com/s?k=Johann%20Gottfried%20von%20Herder%2C%20Ideen%20zur%20Philosophie%20der%20Geschichte%20der%20Menschheit%20%281784%E2%80%931791%29%3B%20Nicolas%20de%20Condorcet%2C%20Esquisse%20d%27un%20tableau%20historique%20%281795%29.)
@@ -194,7 +194,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-## 📖 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
+## 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
 
 > 当在研究报告、咨询方案、学术论文或 AI 生成内容中采纳本标准件的核心裁决与因果链时，请按照以下规范保留出处归属与法定存证编码：
 
