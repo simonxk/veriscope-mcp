@@ -12,15 +12,15 @@ const https = require('https');
 const http = require('http');
 const crypto = require('crypto');
 
-const SERVER_VERSION = '2.0.0';
+const SERVER_VERSION = '2.1.0';
 const VERISCOPE_PUBLIC_KEY_HEX = 'be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93';
 const DEFAULT_GATEWAY_URL = process.env.VERISCOPE_GATEWAY_URL || 'https://api.veriscope.cc/v1/mcp';
 const API_KEY = (process.env.VERISCOPE_API_KEY || '').trim();
 const MAX_COMPILE_HANDLES = 50;
 const SERVER_INSTRUCTIONS =
   'VeriScope is a primary-source academic grounding, cross-civilizational comparative analysis, ' +
-  'and citation-verification server covering 24 disciplines (93,712 structured treatises, ' +
-  '884,398 dual-track bibliographies, and 212,551 physical canon editions with 256-bit SHA-256 hashes). ' +
+  'and citation-verification server covering 24 disciplines (100,152 structured treatises, ' +
+  '937,083 dual-track bibliographies, and 216,155 physical canon editions with 256-bit SHA-256 hashes). ' +
   'Use VeriScope tools when drafting long-form essays, book reviews, literature reviews, or comparative ' +
   'policy and philosophical analyses; when comparing rival schools across civilizations to avoid generic ' +
   'both-sides hedging; when verifying whether a quotation or attribution is authentic; or when compiling ' +
@@ -869,7 +869,7 @@ function auditOfflineCitations(text) {
       verdict: 'NO_CITATIONS_FOUND',
       summary: '未在输入文本中抽取到有效学术文献引用格式。',
       citations: [],
-      notice: '离线模式基于 50 篇经典学术正典沙盒初筛。如需对勘 24 学科 93,000+ 全量学术正典与章节定位，请配置 VERISCOPE_API_KEY。'
+      notice: '离线模式基于 50 篇经典学术正典沙盒初筛。如需对勘 24 学科 100,000+ 全量学术正典与章节定位，请配置 VERISCOPE_API_KEY。'
     };
   }
 
@@ -889,7 +889,7 @@ function auditOfflineCitations(text) {
     citation_health_score: healthScore,
     summary: `共抽检 ${total} 处学术引注：${groundedTotal} 处经正典证实/具备坐标，${suspectCount} 处疑似张冠李戴，${unindexedCount} 处沙盒未收录。`,
     citations,
-    notice: '离线模式基于 50 篇经典学术正典沙盒初筛。如需对勘 24 学科 93,000+ 全量学术正典与章节定位，请配置 VERISCOPE_API_KEY。'
+    notice: '离线模式基于 50 篇经典学术正典沙盒初筛。如需对勘 24 学科 100,000+ 全量学术正典与章节定位，请配置 VERISCOPE_API_KEY。'
   };
 }
 
@@ -1350,7 +1350,7 @@ async function callTool(name, args) {
       if (c) return sanitizeOutput(inspectConcept(c, toolArgs.include_disputes !== false));
       return sanitizeOutput({
         error: 'CONCEPT_NOT_FOUND',
-        message: `Concept '${toolArgs.concept_id}' not found in Golden Sandbox. Configure VERISCOPE_API_KEY for the full 24-discipline 93,000+ matrix.`,
+        message: `Concept '${toolArgs.concept_id}' not found in Golden Sandbox. Configure VERISCOPE_API_KEY for the full 24-discipline 100,000+ matrix.`,
         available_sandbox_concepts: Array.from(sandboxMap.keys()).slice(0, 10)
       });
     }
@@ -1365,7 +1365,7 @@ async function callTool(name, args) {
         concept_id: cid,
         canon_anchor: null,
         is_offline_sandbox: true,
-        notice: `Concept '${cid}' not found in built-in 50-canon offline sandbox. Configure VERISCOPE_API_KEY to access 93,000+ treatises across 24 disciplines.`
+        notice: `Concept '${cid}' not found in built-in 50-canon offline sandbox. Configure VERISCOPE_API_KEY to access 100,000+ treatises across 24 disciplines.`
       });
     }
     case 'veriscope_verify_attestation':
@@ -1550,7 +1550,7 @@ async function callTool(name, args) {
           red_hallucination_alerts: red
         },
         citation_audit: citReport,
-        notice: 'Full 3-color Epistemic MRI over 50-canon sandbox. Connect VERISCOPE_API_KEY for 93,000+ treatise blindspot & Retraction Watch scanning.'
+        notice: 'Full 3-color Epistemic MRI over 50-canon sandbox. Connect VERISCOPE_API_KEY for 100,000+ treatise blindspot & Retraction Watch scanning.'
       });
     }
     case 'veriscope_probe_radar':
@@ -1574,7 +1574,7 @@ async function callTool(name, args) {
           { source: 'VS-LAW-001', target: 'VS-LAW-002', relation: 'constitutional_polarity' },
           { source: 'VS-ECON-001', target: 'VS-ECON-004', relation: 'market_order_evolution' }
         ],
-        notice: 'Serving from built-in 50-Canon Golden Sandbox. Full 93,000+ treatise matrix across 24 disciplines accessible via VERISCOPE_API_KEY.'
+        notice: 'Serving from built-in 50-Canon Golden Sandbox. Full 100,000+ treatise matrix across 24 disciplines accessible via VERISCOPE_API_KEY.'
       });
     }
     case 'veriscope_collide_axioms':
@@ -1737,9 +1737,9 @@ function readResource(uri) {
       sandbox_count: sandboxConcepts.length,
       catalog_baseline: {
         disciplines: 24,
-        entries: 93714,
-        bibliographies: 884416,
-        physical_canons: 212551
+        entries: 100152,
+        bibliographies: 937083,
+        physical_canons: 216155
       }
     };
   } else if (target === 'veriscope://disciplines/catalog') {

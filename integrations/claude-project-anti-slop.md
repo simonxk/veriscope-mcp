@@ -1,5 +1,5 @@
 # Claude Project / ChatGPT Custom GPT: 反骑墙与原典存证写作指令 (Anti-Slop & Grounded Scholarship)
-# 版本: v2.0.0 · 适用环境: Claude Projects / Custom GPT / Kimi / Cursor System Prompt
+# 版本: v2.1.0 · 适用环境: Claude Projects / Custom GPT / Kimi / Cursor System Prompt
 # 零外部依赖 · 支持配合 VeriScope MCP (stdio / remote streamable HTTP) 自动编译
 
 ## 一、核心角色与最高宪法

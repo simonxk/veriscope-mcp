@@ -4,6 +4,14 @@ All notable changes to `veriscope-mcp` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.0] - 2026-12-02
+
+### 100K Academic Milestone Base, Pre-Release Hardening & Eval v2.1 Verification
+- **100,152-Treatise Milestone Synchronization**: Synchronized all server instructions, baseline stats (`veriscope://stats/live`), manifests (`package.json`, `pyproject.toml`, `server.json`, `glama.json`, `smithery.yaml`), and documentation to **24 disciplines / 100,152 canonical treatises / 937,083 dual-track bibliographies / 216,155 physical canon editions**.
+- **Full-Database Static Review & Physical Integrity Baseline**: Passed the 100K full-archive review baseline (`cyclopedia_review_validator.py`, `health_score=90.62`, up from `90.06` at 93K) with `0` regressions on `MOJIBAKE_CHAR`, `EMOJI_4BYTE`, `BAD_CANON_SHA256`, `HTML_ENTITY_RESIDUAL`, and `HEADWORD_ZH_BOOK_TITLE_WRAP`, plus `49/49` on-disk physical SHA-256 spot-check matches (`0` mismatches).
+- **Madhyamaka Eval v2.1 100K Full Benchmark (`run_20261202_122203`)**: Re-evaluated all 20 cross-civilizational questions on the 100K index using identical base model (`MiniMax-M3.1-Flash`) and strict fail-fast heterogeneous strong judging (`google/gemini-3.8-flash`, `temperature=0.0`): achieved **85.0%** (`17/20`) bidirectional positional consistency, **20/20** Session Replay hash-chain verification, **+0.23** pure-thought gain (`66.47 -> 66.70`), **+2.67** total score gain (`70.03 -> 72.70`), and `14:1:5` win/tie/loss with transparent disclosure of both zero-tolerance `VETO_FABRICATED_CITATION` losses (`E-11` and `E-13 = 0.00`).
+- **Offline Package Hygiene**: Purged residual legacy library-size estimates across bundled pieces catalogs and integration templates while preserving zero-drift `golden_sandbox_50.json` (`186,160` bytes) and Ed25519 root trust anchor parity.
+
 ## [2.0.0] - 2026-11-27
 
 ### Remote MCP, Dual Surface (Frontdoor-3 + Full-10), Epistemic Compiler & Session Replay

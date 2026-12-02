@@ -1,6 +1,6 @@
-# VeriScope MCP Server (`veriscope-mcp`) · v2.0.0
+# VeriScope MCP Server (`veriscope-mcp`) · v2.1.0
 
-> **VeriScope** is an **MCP 2.0** Cryptographic Bibliographic Index, Epistemic Compiler, and Verifiable Session Replay Engine for AI Agents across **24 disciplines / 93,000+ canonical treatises / 880,000+ dual-track bibliographies / 212,000+ verified physical canons**. It anchors AI reasoning in **exact chapter coordinates**, **fair-use verbatim excerpts (<=300 chars)**, **256-bit SHA-256 (64 hex chars)** edition hashes, and **Cognitive SSL v2.0 Ed25519 digital receipts (`vsk_sig`)**.
+> **VeriScope** is an **MCP 2.0** Cryptographic Bibliographic Index, Epistemic Compiler, and Verifiable Session Replay Engine for AI Agents across **24 disciplines / 100,000+ canonical treatises (exact: 100,152) / 930,000+ dual-track bibliographies (937,083) / 216,000+ verified physical canons (216,155)**. It anchors AI reasoning in **exact chapter coordinates**, **fair-use verbatim excerpts (<=300 chars)**, **256-bit SHA-256 (64 hex chars)** edition hashes, and **Cognitive SSL v2.0 Ed25519 digital receipts (`vsk_sig`)**.
 
 ## Instant Zero-CLI Quick Start (Remote MCP & Web)
 
@@ -30,7 +30,7 @@ VeriScope is neither a passive static library nor a generic "AI wrapper" produci
 
 | Role | Core Metaphor & Function | Protocol & Physical Substrate | Root Pathology Solved |
 | :--- | :--- | :--- | :--- |
-| **1. Ammunition Depot** | Real, unwatered primary ammunition | 24 disciplines, **93,000+ canonical treatises**, **880,000+ dual-track bibliographies**, **212,000+ verified physical canons**, **160,000+ deterministic `ANCHOR:` paragraph stamps** | Eliminates LLM fabricated quotes, wrong authorships, and phantom pages |
+| **1. Ammunition Depot** | Real, unwatered primary ammunition | 24 disciplines, **100,000+ canonical treatises (`100,152`)**, **930,000+ dual-track bibliographies (`937,083`)**, **216,000+ verified physical canons (`216,155`)**, **160,000+ deterministic `ANCHOR:` paragraph stamps** | Eliminates LLM fabricated quotes, wrong authorships, and phantom pages |
 | **2. The Art-Grade Idea IKEA** | Museum-grade philology with modular joinery | Unified Tri-Core anatomy (**Formal Kernel x Dialectical Dispute x Eastern Counterpart**) + 100 Cognitive Primitives | Removes academic friction; gives writers plug-and-play intellectual precision |
 | **3. Modular Lego Workshop** | Composable human-AI workbench | **MCP 2.0 10-Tool Elite Matrix** + `veriscope://` Resources + 3 Thinking Prompts + Axiom Collider / Civilizational Prism / Origami Symposium | Rejects cookie-cutter slop; empowers deep essays, counter-books, and red-team briefs |
 | **4. Epistemic Compiler** | *"Bamboo strips in, woven baskets out"* | `veriscope_compile_grounded_doc` (`[[VS:<entry_id>]]` handle expansion + `QuoteGatekeeper` verbatim gate + Cognitive SSL v2 Ed25519 document seal) | Agents pass lightweight semantic handles; the compiler deterministically weaves citations, audits quotes, and seals the manuscript |
@@ -81,9 +81,9 @@ General-purpose LLMs suffer from **"spineless hedging"** (*"both sides have meri
 
 ---
 
-## MCP 2.0 Protocol Surface (Aligned with `glama.json` v2.0.0)
+## MCP 2.0 Protocol Surface (Aligned with `glama.json` v2.1.0)
 
-VeriScope v2.0.0 exposes **10 Elite Tools** (with full MCP `annotations` and `structuredContent`), **5 `veriscope://` Resources**, and **3 Thinking Prompts**.
+VeriScope v2.1.0 exposes **10 Elite Tools** (with full MCP `annotations` and `structuredContent`), **5 `veriscope://` Resources**, and **3 Thinking Prompts**.
 
 ### 1. The 10-Tool Elite Matrix
 
@@ -125,14 +125,14 @@ VeriScope exposes its full multi-step reasoning trace as a tamper-evident, publi
 - **Verified Output**: `7/7` valid handles (`0` fabricated), **8 zero-noise physical primary canons** (Weber, Coleman & Shapiro, Arendt, Pasquale, O'Neil, Tocqueville, Fuma Susumu), `4/4` `VERBATIM_VERIFIED` quotes, and Ed25519 session receipt `vsk_rcpt_28a1eae077b1a72c`.
 - **Inspect Offline**: Open [`showcase/showcase_replay_001_algorithmic_cage.html`](showcase/showcase_replay_001_algorithmic_cage.html) or query `veriscope://replay/vsk_sess_showcase_001_algorithmic_cage`.
 
-### Madhyamaka Eval v2.1 Blind Evaluation (`run_20261126_003753`, 20/20 Problems)
-Tested head-to-head on an identical base model (`MiniMax-M3.1-Flash`, `temperature=0.2`, length-matched `1,200-2,200` chars) with blinded position-swapped heterogeneous judges (`gemini-2.5-pro` / `gemini-2.5-flash`, `85.0%` bidirectional consistency):
+### Madhyamaka Eval v2.1 Blind Evaluation (`run_20261202_122203`, 100K Base · 20/20 Problems)
+Tested head-to-head on the 100,152-treatise milestone base with an identical base model (`MiniMax-M3.1-Flash`, `temperature=0.2`, length-matched) and blinded position-swapped heterogeneous judging (`google/gemini-3.8-flash`, `temperature=0.0`, `85.0%` bidirectional consistency):
 
 | Metric | Track A (Vanilla Bare LLM) | Track B (VeriScope MCP 2.0) | Net Delta |
 | :--- | :---: | :---: | :---: |
-| **Pure-Thought Score (out of 85)** | `69.72` | **`75.85`** | **`+6.12`** |
-| **Composite Score (out of 100)** | `70.55` | **`85.10`** | **`+14.55`** |
-| **Head-to-Head Matchup (20 Topics)** | `1` win | **`19` wins** | **95% win rate** *(single loss E-13 was strictly vetoed `0.00` by VeriScope's own 0-Token `VETO_FABRICATED_CITATION` gate)* |
+| **Pure-Thought Score (out of 85)** | `66.47` | **`66.70`** | **`+0.23`** |
+| **Composite Score (out of 100)** | `70.03` | **`72.70`** | **`+2.67`** |
+| **Head-to-Head Matchup (20 Topics)** | `5` wins *(incl. 2 VETO 0.00)* | **`14` wins (`1` tie)** | **14:1:5** *(both losses `E-11` & `E-13` were strictly vetoed `0.00` by VeriScope's own `VETO_FABRICATED_CITATION` gate; top grounded wins include `E-02` +33.0, `E-04` +27.5, `E-18` +26.5; prior 93K baseline `run_20261126_003753` scored +6.12 PT / +14.55 Total / 19:1)* |
 | **Session Replay Hash-Chain Integrity** | N/A | **`20 / 20` (100% VERIFIED)** | Deterministic tamper-evident audit |
 
 ---
@@ -151,7 +151,7 @@ VeriScope ships with a **built-in 50-Canon Golden Sandbox** (`golden_sandbox_50.
 | Plan / Tier | Target Audience | Domestic Pricing (CNY) | Global Pricing (USD) | Included Quota / Benefits |
 | :--- | :--- | :--- | :--- | :--- |
 | **Community Sandbox** | Developers & Evaluators | **Free (¥0)** | **Free ($0)** | 50 Golden Canons full access + Session Replay Showcase + Teaser previews |
-| **Scholar Pro** | Researchers & PhD Candidates | **¥128 / month** | **$19 / month** | Full 24-discipline 93,000+ treatise gateway, 5,000 evidence slices/mo, full Ed25519 receipts |
+| **Scholar Pro** | Researchers & PhD Candidates | **¥128 / month** | **$19 / month** | Full 24-discipline 100,000+ treatise gateway, 5,000 evidence slices/mo, full Ed25519 receipts |
 | **Power Credit Pack** | Agent Builders & Pipelines | **¥68 / 500 credits** | **$10 / 500 credits** | Flexible top-up for automated batch verification |
 | **Enterprise / Institution** | Labs & Law Firms | **¥5,000 / year** | **$800 / year** | Dedicated rate limits, IP whitelist, institutional co-signing keys, SLA |
 

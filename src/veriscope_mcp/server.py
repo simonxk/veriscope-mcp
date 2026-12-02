@@ -35,14 +35,14 @@ try:
 except ImportError:
     _HAS_ED25519 = False
 
-SERVER_VERSION = "2.0.0"
+SERVER_VERSION = "2.1.0"
 VERISCOPE_PUBLIC_KEY_HEX = "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93"
 DEFAULT_GATEWAY_URL = os.environ.get("VERISCOPE_GATEWAY_URL", "https://api.veriscope.cc/v1/mcp")
 MAX_COMPILE_HANDLES = 50
 SERVER_INSTRUCTIONS = (
     "VeriScope is a primary-source academic grounding, cross-civilizational comparative analysis, "
-    "and citation-verification server covering 24 disciplines (93,712 structured treatises, "
-    "884,398 dual-track bibliographies, and 212,551 physical canon editions with 256-bit SHA-256 hashes). "
+    "and citation-verification server covering 24 disciplines (100,152 structured treatises, "
+    "937,083 dual-track bibliographies, and 216,155 physical canon editions with 256-bit SHA-256 hashes). "
     "Use VeriScope tools when drafting long-form essays, book reviews, literature reviews, or comparative "
     "policy and philosophical analyses; when comparing rival schools across civilizations to avoid generic "
     "both-sides hedging; when verifying whether a quotation or attribution is authentic; or when compiling "
@@ -547,9 +547,9 @@ class VeriScopeMCPServer:
                 "sandbox_count": len(self.sandbox_concepts),
                 "catalog_baseline": {
                     "disciplines": 24,
-                    "entries": 93714,
-                    "bibliographies": 884416,
-                    "physical_canons": 212551,
+                    "entries": 100152,
+                    "bibliographies": 937083,
+                    "physical_canons": 216155,
                 },
             }
         elif target == "veriscope://disciplines/catalog":
@@ -888,7 +888,7 @@ class VeriScopeMCPServer:
             "matched_count": 0,
             "concepts": [],
             "matches": [],
-            "notice": "Query not found in 50 offline sandbox concepts. Configure VERISCOPE_API_KEY to search 93,000+ canonical treatises across 24 disciplines."
+            "notice": "Query not found in 50 offline sandbox concepts. Configure VERISCOPE_API_KEY to search 100,000+ canonical treatises across 24 disciplines."
         }
 
     def inspect_topography(self, concept_id: str, include_disputes: bool = True) -> Dict[str, Any]:
@@ -916,7 +916,7 @@ class VeriScopeMCPServer:
 
         return {
             "error": "CONCEPT_NOT_FOUND",
-            "message": f"Concept '{concept_id}' not found in Golden Sandbox. Configure VERISCOPE_API_KEY for the full 24-discipline 93,000+ matrix.",
+            "message": f"Concept '{concept_id}' not found in Golden Sandbox. Configure VERISCOPE_API_KEY for the full 24-discipline 100,000+ matrix.",
             "available_sandbox_concepts": list(self.sandbox_map.keys())[:10]
         }
 
@@ -963,7 +963,7 @@ class VeriScopeMCPServer:
             "concept_id": cid,
             "canon_anchor": None,
             "is_offline_sandbox": True,
-            "notice": f"Concept '{cid}' not found in built-in 50-canon offline sandbox. Configure VERISCOPE_API_KEY to query 93,000+ treatises across 24 disciplines."
+            "notice": f"Concept '{cid}' not found in built-in 50-canon offline sandbox. Configure VERISCOPE_API_KEY to query 100,000+ treatises across 24 disciplines."
         }
 
     def verify_attestation(
@@ -1164,7 +1164,7 @@ class VeriScopeMCPServer:
             "sandbox_concept_count": len(self.sandbox_concepts),
             "disciplines_distribution": disc_stats,
             "babel_synapses": synapses,
-            "notice": "Serving from built-in 50-Canon Golden Sandbox. Full 93,000+ treatise matrix across 24 disciplines accessible via VERISCOPE_API_KEY."
+            "notice": "Serving from built-in 50-Canon Golden Sandbox. Full 100,000+ treatise matrix across 24 disciplines accessible via VERISCOPE_API_KEY."
         }
 
     def epistemic_mri(self, text: str, doc_title: str = "Draft Memo", profile: str = "full", discipline_hint: str = "") -> Dict[str, Any]:
@@ -1186,7 +1186,7 @@ class VeriScopeMCPServer:
                 "red_hallucination_alerts": [c for c in cits if c.get("verdict") == "ATTRIBUTION_SUSPECT"],
             },
             "citation_audit": cit_report,
-            "notice": "Full 3-color Epistemic MRI over 50-canon sandbox. Configure VERISCOPE_API_KEY for 93,000+ treatise blindspot scanning."
+            "notice": "Full 3-color Epistemic MRI over 50-canon sandbox. Configure VERISCOPE_API_KEY for 100,000+ treatise blindspot scanning."
         }
 
     def collide_axioms(self, concept_a: str, concept_b: Optional[str] = None) -> Dict[str, Any]:
@@ -1861,7 +1861,7 @@ class VeriScopeMCPServer:
                 "citation_health_score": None,
                 "summary": "未在提交的文本中提取到结构化学术引注（请提供《书名》或标准 Academic Citation 引号格式）。",
                 "citations": [],
-                "notice": "离线模式基于 50 篇经典学术正典沙盒初筛。如需对勘 24 学科 93,000+ 全量学术正典与章节定位，请配置 VERISCOPE_API_KEY。"
+                "notice": "离线模式基于 50 篇经典学术正典沙盒初筛。如需对勘 24 学科 100,000+ 全量学术正典与章节定位，请配置 VERISCOPE_API_KEY。"
             }
 
         grounded_total = exact_cnt + supports_cnt + qualifies_cnt
@@ -1880,5 +1880,5 @@ class VeriScopeMCPServer:
             "citation_health_score": health_score,
             "summary": f"共抽检 {total} 处学术引注：{grounded_total} 处经正典证实/具备坐标，{suspect_cnt} 处疑似张冠李戴，{unindexed_cnt} 处沙盒未收录。",
             "citations": results,
-            "notice": "离线模式基于 50 篇经典学术正典沙盒初筛。如需对勘 24 学科 93,000+ 全量学术正典与章节定位，请配置 VERISCOPE_API_KEY。"
+            "notice": "离线模式基于 50 篇经典学术正典沙盒初筛。如需对勘 24 学科 100,000+ 全量学术正典与章节定位，请配置 VERISCOPE_API_KEY。"
         }
