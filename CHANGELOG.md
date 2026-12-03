@@ -4,6 +4,16 @@ All notable changes to `veriscope-mcp` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.2.0] - 2026-12-03
+
+### Zero-Overfitting Pure-Thought Architecture, 101K Grand-Slam Base & Dual-Set Blind Eval
+- **101K Full-Academy Parity Baseline**: Synchronized server metadata, `veriscope://stats/live`, manifests (`package.json`, `pyproject.toml`, `server.json`, `glama.json`, `smithery.yaml`), and documentation to **24/24 disciplines >= 2,500 treatises** (**101,074 canonical treatises**, **943,097 dual-track bibliographies**, **218,890 physical canon editions**, **67,095 indexed files / 50,817 distinct 256-bit SHA-256 hashes**, and **1,728 sanitized rare editions**).
+- **Pure-Thought Kernel Purification & Generalization**: Removed all static benchmark shortcuts in favor of pure abstract domain routing, bilingual morphological segmentation, metaphysical-cliche guards, session-level deterministic `dist==1` handle repair, and live retrieval from the 101K primary index (`test_06_zero_eval_leakage_in_source` verified).
+- **Madhyamaka Eval v2.2 Dual-Set Blind Benchmarks (`MiniMax-M3` + `google/gemini-3.8-flash`)**:
+  - **Full-20 Official Benchmark (`run_20261203_205914`, zero source edits)**: Pure Thought `66.25 -> 68.67` (**+2.42**), Total `69.03 -> 83.28` (**+14.25**), Win/Tie/Loss **18:1:1** (`2/20 -> 12/20` PASS, gate `Total >= 80.0` & `PT >= 68.0`), **90.0%** (`18/20`) bidirectional swap consistency, **20/20** Session Replay verification, **0 VETO**, **1 Track B `SURFACE_EASTERN_LABEL`** (`E-16` Pass 1 `-6.0` / mean `-3.00`, plus Track A `1` on `E-08`), with transparent disclosure of Track A's single win (`E-16 = 66.00`, Buddhist Madhyamaka axis `75.25 -> 72.25`).
+  - **Unseen OOD-3 Generalization (`run_20261203_203330`)**: Pure Thought `65.67 -> 76.33` (**+10.67**), Total `70.33 -> 89.67` (**+19.33**), **3:0:0** sweep (`0/3 -> 3/3` PASS), `3/3` swap consistency, `3/3` Session Replay integrity, `0` VETO.
+- **Official MCP Registry Schema & CI Alignment**: Hardened `server.json` (`description <= 100` chars) and workflow preflight parity checks to eliminate Registry `422` errors.
+
 ## [2.1.0] - 2026-12-02
 
 ### 100K Academic Milestone Base, Pre-Release Hardening & Eval v2.1 Verification

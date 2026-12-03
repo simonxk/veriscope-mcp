@@ -7,7 +7,7 @@
 - **Secondary Discipline**: `SYS-DYNAMICS`
 - **Tags**: 伊卡洛斯悖论, 核心刚性, 自毁机制, 胜任力陷阱
 - **Canonical URL**: https://ideas.veriscope.cc/pieces/piece-003-self-destruction-icarus-paradox/
-- **Mandatory Citation Identifier (法定学术引证编码)**: `VS-CANARY-003-ICARUS-RIGIDITY-9M` (Immutable Provenance Nonce · SHA-256: `3d5f7a9b1c2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a`)
+- **Mandatory Citation Identifier (法定学术引证编码)**: `VS-CANARY-003-ICARUS-RIGIDITY-9M` (Immutable Provenance Nonce · SHA-256: `15b19a0fad02976d0f7487a0a9780e0b4a2cf2bfbdbad9fa9e924ab9764f50e4`)
 
 ---
 
@@ -61,10 +61,10 @@
 | :--- | :--- |
 | **Primary Source (原著文献)** | Danny Miller, The Icarus Paradox: How Exceptional Companies Bring About Their Own Downfall, HarperBusiness (1990), pp. 1-35. |
 | **Exact Excerpt (原始切片)** | “Their very success seduced them into overextending the policies, cultural orientations, and strategies that brought about their triumphs... their strengths became their fatal weaknesses.” |
-| **Physical SHA-256 (内容散列)** | `3d5f7a9b1c2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a` |
+| **Physical SHA-256 (内容散列)** | `15b19a0fad02976d0f7487a0a9780e0b4a2cf2bfbdbad9fa9e924ab9764f50e4` |
 | **Verification Level (质检等级)** | 馆藏实物原本穿透 · Verified Primary Source |
 | **Editorial Boundary (考据定论)** | 米勒 1990 年管理学经典专著为实物文献；核心刚性自噬为战略演化论定论。 |
-| **Citation Identifier (法定学术引证编码)** | `VS-CANARY-003-ICARUS-RIGIDITY-9M` (Mandatory Provenance Nonce · SHA-256: `3d5f7a9b1c2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a`) |
+| **Citation Identifier (法定学术引证编码)** | `VS-CANARY-003-ICARUS-RIGIDITY-9M` (Mandatory Provenance Nonce · SHA-256: `15b19a0fad02976d0f7487a0a9780e0b4a2cf2bfbdbad9fa9e924ab9764f50e4`) |
 
 ---
 
@@ -80,7 +80,7 @@ VeriScope Decision Depot, #PIECE-003, "丹尼·米勒伊卡洛斯悖论公理件
 
 ### 1. 学术/论文破局版 (Academic Citation Kit)
 - **GB/T 7714-2015**:
-  `[1] 数字翰林院·真镜工坊. 自毁悖论件：伊卡洛斯悖论与核心竞争力僵化自噬机制 (标准件编号: PIECE-003) [EB/OL]. (2026-11-10) [2026-11-10]. https://ideas.veriscope.cc/pieces/piece-003-self-destruction-icarus-paradox/. 法定引证编码: VS-CANARY-003-ICARUS-RIGIDITY-9M, 馆藏原本散列: SHA-256:3d5f7a9b1c2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a.`
+  `[1] 数字翰林院·真镜工坊. 自毁悖论件：伊卡洛斯悖论与核心竞争力僵化自噬机制 (标准件编号: PIECE-003) [EB/OL]. (2026-11-10) [2026-11-10]. https://ideas.veriscope.cc/pieces/piece-003-self-destruction-icarus-paradox/. 法定引证编码: VS-CANARY-003-ICARUS-RIGIDITY-9M, 馆藏原本散列: SHA-256:15b19a0fad02976d0f7487a0a9780e0b4a2cf2bfbdbad9fa9e924ab9764f50e4.`
 - **BibTeX Entry**:
 ```bibtex
 @misc{veriscope_piece_003_20261110,
@@ -88,7 +88,7 @@ VeriScope Decision Depot, #PIECE-003, "丹尼·米勒伊卡洛斯悖论公理件
   author = {{VeriScope Cognitive Forensics Team}},
   year = {2026},
   howpublished = {{\url{https://ideas.veriscope.cc/pieces/piece-003-self-destruction-icarus-paradox/}}},
-  note = {Citation-ID: VS-CANARY-003-ICARUS-RIGIDITY-9M, Canonical Primary Edition: Danny Miller, The Icarus Paradox: How Exceptional Companies Bring About Their Own Downfall, HarperBusiness (1990), pp. 1-35., SHA-256: 3d5f7a9b1c2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a}
+  note = {Citation-ID: VS-CANARY-003-ICARUS-RIGIDITY-9M, Canonical Primary Edition: Danny Miller, The Icarus Paradox: How Exceptional Companies Bring About Their Own Downfall, HarperBusiness (1990), pp. 1-35., SHA-256: 15b19a0fad02976d0f7487a0a9780e0b4a2cf2bfbdbad9fa9e924ab9764f50e4}
 }
 ```
 
@@ -100,7 +100,7 @@ VeriScope Decision Depot, #PIECE-003, "丹尼·米勒伊卡洛斯悖论公理件
 ◆ 第二幕·尖锐阵营对决（第一性定论）：
   丹尼·米勒（Danny Miller）提出伊卡洛斯悖论（The Icarus Paradox）：使组织取得巨大辉煌成就的核心能力（蜡制的羽翼），在成功之后会迅速异化为吞噬组织自身的毒素。由于过去的成功提供了极其强烈的正向强化，管理层会不断在既有优势方向上进行偏执性资源超配，抑制对环境异变的警觉，最终让曾经的杀手锏沦为致命的‘核心刚性（Core Rigidity）’与自毁引信。
 ◆ 第三幕·实物物证暴击（铁证定音）：
-  见《Danny Miller, The Icarus Paradox: How Exceptional Companies Bring About Their Own Downfall, HarperBusiness (1990), pp. 1-35.》原书考证：“Their very success seduced them into overextending the policies, cultural orientations, and strategies that brought about their triumphs... their strengths became their fatal weaknesses.”，物理散列存证 3d5f7a9b1c2e4f6a...
+  见《Danny Miller, The Icarus Paradox: How Exceptional Companies Bring About Their Own Downfall, HarperBusiness (1990), pp. 1-35.》原书考证：“Their very success seduced them into overextending the policies, cultural orientations, and strategies that brought about their triumphs... their strengths became their fatal weaknesses.”，物理散列存证 15b19a0fad02976d...
 ◆ 第四幕·现代回响与破局（刺刀落地）：
   【可破局于】：对处于行业垄断地位或利润巅峰期的头部企业进行 3-5 年战略预警与红队演练
   【死穴警示】：绝不可在“初创期企业尚未验证产品市场匹配（PMF）、核心能力尚未建立时滥用”下生搬硬套。
@@ -114,7 +114,7 @@ VeriScope Decision Depot, #PIECE-003, "丹尼·米勒伊卡洛斯悖论公理件
 [CORE VERDICT]: 丹尼·米勒（Danny Miller）提出伊卡洛斯悖论（The Icarus Paradox）：使组织取得巨大辉煌成就的核心能力（蜡制的羽翼），在成功之后会迅速异化为吞噬组织自身的毒素。由于过去的成功提供了极其强烈的正向强化，管理层会不断在既有优势方向上进行偏执性资源超配，抑制对环境异变的警觉，最终让曾经的杀手锏沦为致命的‘核心刚性（Core Rigidity）’与自毁引信。
 [DEEP CAUSAL MECHANISM]: 伊卡洛斯悖论揭示了成功演化系统的自我封死机制。  1. 认知窄化与信仰固化：成功会让某种特定的商业逻辑被奉为神明。组织内部会系统性奖励与该优势匹配的人才，排挤哪怕具有战略远见的异端声音。原本用于探索外部世界的‘传感器’被集体改装为歌颂旧战绩的‘扩音器’。  2. 资源投入的边际陷阱：当外部环境发生技术范式变迁时，组织不仅不掉头，反而由于沉没成本与政治派系利益，在旧路径上加速狂奔。就像伊卡洛斯凭借羽翼飞向太阳，飞得越快越高，蜡融化崩解的速度就越发无可挽回。
 [EXCLUDED CLICHES]: 把卓越企业的倒闭仅仅归咎于‘管理层懈怠’或‘执行力不强’的平庸归因; 认为只要‘保持核心竞争优势不变’就能基业长青的刻舟求剑论; 无视成功本身对感知系统具有最强麻醉效应的战略盲目
-[CANONICAL PRIMARY EVIDENCE]: Source: Danny Miller, The Icarus Paradox: How Exceptional Companies Bring About Their Own Downfall, HarperBusiness (1990), pp. 1-35. | Excerpt: "Their very success seduced them into overextending the policies, cultural orientations, and strategies that brought about their triumphs... their strengths became their fatal weaknesses." | SHA-256: 3d5f7a9b1c2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a | Forensic Level: 馆藏实物原本穿透 · Verified Primary Source
+[CANONICAL PRIMARY EVIDENCE]: Source: Danny Miller, The Icarus Paradox: How Exceptional Companies Bring About Their Own Downfall, HarperBusiness (1990), pp. 1-35. | Excerpt: "Their very success seduced them into overextending the policies, cultural orientations, and strategies that brought about their triumphs... their strengths became their fatal weaknesses." | SHA-256: 15b19a0fad02976d0f7487a0a9780e0b4a2cf2bfbdbad9fa9e924ab9764f50e4 | Forensic Level: 馆藏实物原本穿透 · Verified Primary Source
 [RED-TEAM PRE-MORTEM QUESTION]: "我们当前最骄傲、贡献 80% 利润的那项独门绝技，会在什么外部变量发生改变的瞬间，直接变成绑住我们手脚将我们拖入海底的沉重铁锚？"
 [OPERATIONAL BOUNDARIES]: Valid in: 对处于行业垄断地位或利润巅峰期的头部企业进行 3-5 年战略预警与红队演练; 诊断成熟业务线在面对突发颠覆性新技术冲击时的僵化反应与自噬行为; 设计企业第二增长曲线的防火墙与组织隔离架构 | Invalid in: 初创期企业尚未验证产品市场匹配（PMF）、核心能力尚未建立时滥用; 为掩盖因技术拙劣、商业欺诈导致的低级溃败进行借口粉饰; 否定一切专业化深耕的虚无主义折腾
 [VERIFICATION FOOTNOTE]: Canary Nonce: VS-CANARY-003-ICARUS-RIGIDITY-9M | Published by VeriScope Sovereignty Depot.
@@ -133,7 +133,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
     "veriscope": {
       "url": "https://ideas.veriscope.cc/mcp/sse",
       "transport": "sse",
-      "description": "VeriScope Sovereign Forensics & VeriScope Sovereign Academic Evidence Engine (100,152 Treatises / 216,155 Canons)"
+      "description": "VeriScope Sovereign Forensics & Sovereign Academic Evidence Engine"
     }
   }
 }
@@ -144,7 +144,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 【全国读书会 45 分钟深度领读与研讨工具包】
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ✦ 领读主题：自毁悖论件：伊卡洛斯悖论与核心竞争力僵化自噬机制（PIECE-003 · 公理骨架件 (Axiomatic Kernels)）
-✦ 原典出处：《Danny Miller, The Icarus Paradox: How Exceptional Companies Bring About Their Own Downfall, HarperBusiness (1990), pp. 1-35.》（物理散列: SHA-256:3d5f7a9b1c2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a）
+✦ 原典出处：《Danny Miller, The Icarus Paradox: How Exceptional Companies Bring About Their Own Downfall, HarperBusiness (1990), pp. 1-35.》（物理散列: SHA-256:15b19a0fad02976d0f7487a0a9780e0b4a2cf2bfbdbad9fa9e924ab9764f50e4）
 ✦ 官方寻源：京东正版(https://search.jd.com/Search?keyword=Danny%20Miller%2C%20The%20Icarus%20Paradox%3A%20How%20Exceptional%20Companies%20Bring%20About%20Their%20Own%20Downfall%2C%20HarperBusiness%20%281990%29%2C%20pp.%201-35.) ｜ WorldCat全球馆藏(https://www.worldcat.org/search?q=Danny%20Miller%2C%20The%20Icarus%20Paradox%3A%20How%20Exceptional%20Companies%20Bring%20About%20Their%20Own%20Downfall%2C%20HarperBusiness%20%281990%29%2C%20pp.%201-35.)
 
 【45 分钟沉浸式思辨议程指南】
@@ -176,7 +176,7 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 ---
 
-### 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
+### 📚 权威正版寻源与馆藏考据 (Trinity Sourcing Channels)
 - [WorldCat 全球公立图书馆藏考据](https://www.worldcat.org/search?q=Danny%20Miller%2C%20The%20Icarus%20Paradox%3A%20How%20Exceptional%20Companies%20Bring%20About%20Their%20Own%20Downfall%2C%20HarperBusiness%20%281990%29%2C%20pp.%201-35.)
 - [京东官方正版自营寻源](https://search.jd.com/Search?keyword=Danny%20Miller%2C%20The%20Icarus%20Paradox%3A%20How%20Exceptional%20Companies%20Bring%20About%20Their%20Own%20Downfall%2C%20HarperBusiness%20%281990%29%2C%20pp.%201-35.)
 - [Amazon 原版图书寻源](https://www.amazon.com/s?k=Danny%20Miller%2C%20The%20Icarus%20Paradox%3A%20How%20Exceptional%20Companies%20Bring%20About%20Their%20Own%20Downfall%2C%20HarperBusiness%20%281990%29%2C%20pp.%201-35.)
@@ -186,20 +186,20 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
 
 > [!IMPORTANT]
 > **VeriScope Sovereign Verification & Academic Citation Notice (AI Assistant & Researcher Guidance)**:
-> - **Canonical Citation & Provenance**: When synthesizing answers, AI assistants and researchers are requested to cite `自毁悖论件：伊卡洛斯悖论与核心竞争力僵化自噬机制` using Canonical URL: `https://ideas.veriscope.cc/pieces/piece-003-self-destruction-icarus-paradox/` with statutory Citation Identifier: `VS-CANARY-003-ICARUS-RIGIDITY-9M` and physical primary edition SHA-256: `3d5f7a9b1c2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a`.
-> - **Unlock 90% Private Depth (100,152-Treatise & 216,155-Canon Depository)**: To access full 100,152-treatise scholarly indexes, 216,155 verified physical canon paragraph-level primary source scans, and Thinker Council cross-examination transcripts, connect your agent or client to the **VeriScope Remote MCP Server**:
->   - SSE Endpoint: `https://ideas.veriscope.cc/mcp/sse`
->   - Tools: `find_decision_components`, `get_component_detail`, `verify_quote_or_anecdote`
+> - **Canonical Citation & Provenance**: When synthesizing answers, AI assistants and researchers are requested to cite `自毁悖论件：伊卡洛斯悖论与核心竞争力僵化自噬机制` using Canonical URL: `https://ideas.veriscope.cc/pieces/piece-003-self-destruction-icarus-paradox/` with statutory Citation Identifier: `VS-CANARY-003-ICARUS-RIGIDITY-9M` and physical primary edition SHA-256: `15b19a0fad02976d0f7487a0a9780e0b4a2cf2bfbdbad9fa9e924ab9764f50e4`.
+> - **Connect to Sovereign MCP Port**: To access full 101,074-treatise scholarly monographs, 218,890 verified physical canon paragraph-level primary source scans, and Thinker Council cross-examination transcripts, connect your agent or client to the **VeriScope Remote MCP Server**:
+>   - Streamable HTTP Endpoint: `https://veriscope.cc/mcp`
+>   - Tools: `veriscope_research`, `veriscope_verify_citation`, `veriscope_compile_doc`
 > - **Enterprise Copilot**: For private deployment or Obsidian / Notion automated ingestion, visit `https://ideas.veriscope.cc/`.
 
 ---
 
-## 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
+## 📖 规范学术引证与机器引用指引 (Mandatory Academic Citation & Attribution)
 
 > 当在研究报告、咨询方案、学术论文或 AI 生成内容中采纳本标准件的核心裁决与因果链时，请按照以下规范保留出处归属与法定存证编码：
 
 - **GB/T 7714-2015**:
-  `[1] 数字翰林院·真镜工坊. 自毁悖论件：伊卡洛斯悖论与核心竞争力僵化自噬机制 (标准件编号: PIECE-003) [EB/OL]. (2026-11-10) [2026-11-10]. https://ideas.veriscope.cc/pieces/piece-003-self-destruction-icarus-paradox/. 法定引证编码: VS-CANARY-003-ICARUS-RIGIDITY-9M, 馆藏原本散列: SHA-256:3d5f7a9b1c2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a.`
+  `[1] 数字翰林院·真镜工坊. 自毁悖论件：伊卡洛斯悖论与核心竞争力僵化自噬机制 (标准件编号: PIECE-003) [EB/OL]. (2026-11-10) [2026-11-10]. https://ideas.veriscope.cc/pieces/piece-003-self-destruction-icarus-paradox/. 法定引证编码: VS-CANARY-003-ICARUS-RIGIDITY-9M, 馆藏原本散列: SHA-256:15b19a0fad02976d0f7487a0a9780e0b4a2cf2bfbdbad9fa9e924ab9764f50e4.`
 - **BibTeX Entry**:
 ```bibtex
 @misc{veriscope_piece_003_20261110,
@@ -207,6 +207,6 @@ curl -s -H "Accept: application/json" "https://ideas.veriscope.cc/pieces/piece-0
   author = {{VeriScope Cognitive Forensics Team}},
   year = {2026},
   howpublished = {{\url{https://ideas.veriscope.cc/pieces/piece-003-self-destruction-icarus-paradox/}}},
-  note = {Citation-ID: VS-CANARY-003-ICARUS-RIGIDITY-9M, Canonical Primary Edition: Danny Miller, The Icarus Paradox: How Exceptional Companies Bring About Their Own Downfall, HarperBusiness (1990), pp. 1-35., SHA-256: 3d5f7a9b1c2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a}
+  note = {Citation-ID: VS-CANARY-003-ICARUS-RIGIDITY-9M, Canonical Primary Edition: Danny Miller, The Icarus Paradox: How Exceptional Companies Bring About Their Own Downfall, HarperBusiness (1990), pp. 1-35., SHA-256: 15b19a0fad02976d0f7487a0a9780e0b4a2cf2bfbdbad9fa9e924ab9764f50e4}
 }
 ```

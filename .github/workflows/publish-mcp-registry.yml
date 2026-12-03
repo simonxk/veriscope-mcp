@@ -18,6 +18,20 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
+      - name: Validate server.json metadata & parity
+        run: |
+          python3 -c "
+          import json
+          srv = json.load(open('server.json', encoding='utf-8'))
+          pkg = json.load(open('package.json', encoding='utf-8'))
+          desc = srv.get('description', '')
+          assert 1 <= len(desc) <= 100, f'description length {len(desc)} exceeds 100'
+          assert srv.get('name') == pkg.get('mcpName'), 'mcpName mismatch'
+          assert srv.get('version') == pkg.get('version'), 'version mismatch with package.json'
+          assert srv.get('packages') and srv['packages'][0].get('version') == pkg.get('version'), 'packages[0].version mismatch'
+          print(f'server.json validated: name={srv[\"name\"]} version={srv[\"version\"]} desc_len={len(desc)}')
+          "
+
       - name: Install mcp-publisher
         run: |
           curl -L "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher

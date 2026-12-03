@@ -35,14 +35,14 @@ try:
 except ImportError:
     _HAS_ED25519 = False
 
-SERVER_VERSION = "2.1.0"
+SERVER_VERSION = "2.2.0"
 VERISCOPE_PUBLIC_KEY_HEX = "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93"
 DEFAULT_GATEWAY_URL = os.environ.get("VERISCOPE_GATEWAY_URL", "https://api.veriscope.cc/v1/mcp")
 MAX_COMPILE_HANDLES = 50
 SERVER_INSTRUCTIONS = (
     "VeriScope is a primary-source academic grounding, cross-civilizational comparative analysis, "
-    "and citation-verification server covering 24 disciplines (100,152 structured treatises, "
-    "937,083 dual-track bibliographies, and 216,155 physical canon editions with 256-bit SHA-256 hashes). "
+    "and citation-verification server covering 24 disciplines (101,074 structured treatises, "
+    "943,097 dual-track bibliographies, and 218,890 physical canon editions with 256-bit SHA-256 hashes). "
     "Use VeriScope tools when drafting long-form essays, book reviews, literature reviews, or comparative "
     "policy and philosophical analyses; when comparing rival schools across civilizations to avoid generic "
     "both-sides hedging; when verifying whether a quotation or attribution is authentic; or when compiling "
@@ -547,9 +547,9 @@ class VeriScopeMCPServer:
                 "sandbox_count": len(self.sandbox_concepts),
                 "catalog_baseline": {
                     "disciplines": 24,
-                    "entries": 100152,
-                    "bibliographies": 937083,
-                    "physical_canons": 216155,
+                    "entries": 101074,
+                    "bibliographies": 943097,
+                    "physical_canons": 218890,
                 },
             }
         elif target == "veriscope://disciplines/catalog":

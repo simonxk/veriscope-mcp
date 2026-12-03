@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/mcp-client-config.json",
-  "description": "VeriScope MCP 2.0 Server Client Configurations (v2.1.0: 10 Core Tools, veriscope:// Resources, Prompts, Epistemic Compiler & Session Replay)",
+  "description": "VeriScope MCP 2.0 Server Client Configurations (v2.2.0: 10 Core Tools, veriscope:// Resources, Prompts, Epistemic Compiler & Session Replay)",
   "configs": {
     "claude_desktop_npx_stdio": {
       "mcpServers": {

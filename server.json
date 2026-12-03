@@ -1,13 +1,13 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.simonxk/veriscope-mcp",
-  "description": "MCP 2.0 cryptographic bibliographic index, epistemic compiler, and verifiable session replay engine for AI agents.",
+  "description": "Primary-source MCP server with epistemic compiler, dialectical grounding & session replay.",
   "repository": {
     "url": "https://github.com/simonxk/veriscope-mcp",
     "source": "github",
     "id": "1449571280"
   },
-  "version": "2.1.0",
+  "version": "2.2.0",
   "remotes": [
     {
       "type": "streamable-http",
@@ -18,7 +18,7 @@
     {
       "registryType": "npm",
       "identifier": "veriscope-mcp",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "transport": {
         "type": "stdio"
       },

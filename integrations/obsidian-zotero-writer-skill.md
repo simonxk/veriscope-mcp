@@ -1,6 +1,6 @@
 # Obsidian + Zotero + Cursor 学术写作者技能包 (Obsidian-Zotero Writer Skill)
-# 版本: v2.1.0 · 适用工具: Obsidian / Zotero / Cursor / VS Code Copilot
-# 目标: 将个人笔记、文献库与数字翰林院 100,152 篇学术专论、216,155 部物理存证原典无缝连接
+# 版本: v2.2.0 · 适用工具: Obsidian / Zotero / Cursor / VS Code Copilot
+# 目标: 将个人笔记、文献库与数字翰林院 101,074 篇学术专论、218,890 部物理存证原典无缝连接
 
 ## 一、技能定位与适用人群
 

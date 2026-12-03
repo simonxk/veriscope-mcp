@@ -1,6 +1,6 @@
-# VeriScope MCP Server (`veriscope-mcp`) · v2.1.0
+# VeriScope MCP Server (`veriscope-mcp`) · v2.2.0
 
-> **VeriScope** is an **MCP 2.0** Cryptographic Bibliographic Index, Epistemic Compiler, and Verifiable Session Replay Engine for AI Agents across **24 disciplines / 100,000+ canonical treatises (exact: 100,152) / 930,000+ dual-track bibliographies (937,083) / 216,000+ verified physical canons (216,155)**. It anchors AI reasoning in **exact chapter coordinates**, **fair-use verbatim excerpts (<=300 chars)**, **256-bit SHA-256 (64 hex chars)** edition hashes, and **Cognitive SSL v2.0 Ed25519 digital receipts (`vsk_sig`)**.
+> **VeriScope** is an **MCP 2.0** Cryptographic Bibliographic Index, Epistemic Compiler, and Verifiable Session Replay Engine for AI Agents across **24 disciplines (all 24/24 >= 2,500) / 101,074 canonical treatises / 943,097 dual-track bibliographies / 218,890 physical canon editions (`67,095` indexed files, `50,817` unique 256-bit SHA-256 hashes)**. It anchors AI reasoning in **exact chapter coordinates**, **fair-use verbatim excerpts (<=300 chars)**, **256-bit SHA-256 (64 hex chars)** edition hashes, and **Cognitive SSL v2.0 Ed25519 digital receipts (`vsk_sig`)**.
 
 ## Instant Zero-CLI Quick Start (Remote MCP & Web)
 
@@ -30,7 +30,7 @@ VeriScope is neither a passive static library nor a generic "AI wrapper" produci
 
 | Role | Core Metaphor & Function | Protocol & Physical Substrate | Root Pathology Solved |
 | :--- | :--- | :--- | :--- |
-| **1. Ammunition Depot** | Real, unwatered primary ammunition | 24 disciplines, **100,000+ canonical treatises (`100,152`)**, **930,000+ dual-track bibliographies (`937,083`)**, **216,000+ verified physical canons (`216,155`)**, **160,000+ deterministic `ANCHOR:` paragraph stamps** | Eliminates LLM fabricated quotes, wrong authorships, and phantom pages |
+| **1. Ammunition Depot** | Real, unwatered primary ammunition | 24 disciplines (`24/24 >= 2,500`), **101,074 canonical treatises**, **943,097 dual-track bibliographies**, **218,890 verified physical canons** (`50,817` unique SHA-256 hashes, `1,728` rare editions), **160,000+ deterministic `ANCHOR:` paragraph stamps** | Eliminates LLM fabricated quotes, wrong authorships, and phantom pages |
 | **2. The Art-Grade Idea IKEA** | Museum-grade philology with modular joinery | Unified Tri-Core anatomy (**Formal Kernel x Dialectical Dispute x Eastern Counterpart**) + 100 Cognitive Primitives | Removes academic friction; gives writers plug-and-play intellectual precision |
 | **3. Modular Lego Workshop** | Composable human-AI workbench | **MCP 2.0 10-Tool Elite Matrix** + `veriscope://` Resources + 3 Thinking Prompts + Axiom Collider / Civilizational Prism / Origami Symposium | Rejects cookie-cutter slop; empowers deep essays, counter-books, and red-team briefs |
 | **4. Epistemic Compiler** | *"Bamboo strips in, woven baskets out"* | `veriscope_compile_grounded_doc` (`[[VS:<entry_id>]]` handle expansion + `QuoteGatekeeper` verbatim gate + Cognitive SSL v2 Ed25519 document seal) | Agents pass lightweight semantic handles; the compiler deterministically weaves citations, audits quotes, and seals the manuscript |
@@ -81,9 +81,9 @@ General-purpose LLMs suffer from **"spineless hedging"** (*"both sides have meri
 
 ---
 
-## MCP 2.0 Protocol Surface (Aligned with `glama.json` v2.1.0)
+## MCP 2.0 Protocol Surface (Aligned with `glama.json` v2.2.0)
 
-VeriScope v2.1.0 exposes **10 Elite Tools** (with full MCP `annotations` and `structuredContent`), **5 `veriscope://` Resources**, and **3 Thinking Prompts**.
+VeriScope v2.2.0 exposes **10 Elite Tools** (with full MCP `annotations` and `structuredContent`), **5 `veriscope://` Resources**, and **3 Thinking Prompts**.
 
 ### 1. The 10-Tool Elite Matrix
 
@@ -116,7 +116,7 @@ VeriScope v2.1.0 exposes **10 Elite Tools** (with full MCP `annotations` and `st
 
 ---
 
-## Verifiable Session Replay & Madhyamaka Eval v2.1 Benchmarks
+## Verifiable Session Replay & Madhyamaka Eval v2.2 Benchmarks
 
 ### Public Academic Session Replay Showcase (`vsk_sess_showcase_001_algorithmic_cage`)
 VeriScope exposes its full multi-step reasoning trace as a tamper-evident, public-readable hash chain (`prev_step_hash -> step_hash` + Ed25519 session seal) so anyone can inspect how a proposition is forged without logging in:
@@ -125,15 +125,18 @@ VeriScope exposes its full multi-step reasoning trace as a tamper-evident, publi
 - **Verified Output**: `7/7` valid handles (`0` fabricated), **8 zero-noise physical primary canons** (Weber, Coleman & Shapiro, Arendt, Pasquale, O'Neil, Tocqueville, Fuma Susumu), `4/4` `VERBATIM_VERIFIED` quotes, and Ed25519 session receipt `vsk_rcpt_28a1eae077b1a72c`.
 - **Inspect Offline**: Open [`showcase/showcase_replay_001_algorithmic_cage.html`](showcase/showcase_replay_001_algorithmic_cage.html) or query `veriscope://replay/vsk_sess_showcase_001_algorithmic_cage`.
 
-### Madhyamaka Eval v2.1 Blind Evaluation (`run_20261202_122203`, 100K Base · 20/20 Problems)
-Tested head-to-head on the 100,152-treatise milestone base with an identical base model (`MiniMax-M3.1-Flash`, `temperature=0.2`, length-matched) and blinded position-swapped heterogeneous judging (`google/gemini-3.8-flash`, `temperature=0.0`, `85.0%` bidirectional consistency):
+### Madhyamaka Eval v2.2 Blind Evaluation (`run_20261203_205914`, Zero-Leak 101K Base · 20/20 + 3 OOD)
+Tested head-to-head on the 101,074-treatise base after purging all static benchmark shortcuts (`test_06_zero_eval_leakage_in_source`), using an identical base model (`MiniMax-M3`, `temperature=0.2`, length-matched) and blinded position-swapped heterogeneous judging (`google/gemini-3.8-flash`, `temperature=0.0`, `90.0%` bidirectional consistency):
 
-| Metric | Track A (Vanilla Bare LLM) | Track B (VeriScope MCP 2.0) | Net Delta |
+| Metric | Track A (Vanilla Bare LLM) | Track B (VeriScope MCP 2.2) | Net Delta |
 | :--- | :---: | :---: | :---: |
-| **Pure-Thought Score (out of 85)** | `66.47` | **`66.70`** | **`+0.23`** |
-| **Composite Score (out of 100)** | `70.03` | **`72.70`** | **`+2.67`** |
-| **Head-to-Head Matchup (20 Topics)** | `5` wins *(incl. 2 VETO 0.00)* | **`14` wins (`1` tie)** | **14:1:5** *(both losses `E-11` & `E-13` were strictly vetoed `0.00` by VeriScope's own `VETO_FABRICATED_CITATION` gate; top grounded wins include `E-02` +33.0, `E-04` +27.5, `E-18` +26.5; prior 93K baseline `run_20261126_003753` scored +6.12 PT / +14.55 Total / 19:1)* |
-| **Session Replay Hash-Chain Integrity** | N/A | **`20 / 20` (100% VERIFIED)** | Deterministic tamper-evident audit |
+| **Pure-Thought Score (out of 85)** | `66.25` | **`68.67`** | **`+2.42`** |
+| **Composite Score (out of 100)** | `69.03` | **`83.28`** | **`+14.25`** |
+| **Head-to-Head Matchup (20 Topics)** | `1` win (`E-16`: `75.50` vs `66.00`) | **`18` wins (`1` tie: `E-14`)** | **18:1:1** *(PASS `2/20 -> 12/20`; `0` `VETO`; `1` `SURFACE_EASTERN_LABEL` [`E-16` mean `-3.00`, Track A `1` on `E-08`]; transparent worst drawdown `E-16 = 66.00`, Buddhist Madhyamaka axis `75.25 -> 72.25`)* |
+| **Unseen OOD-3 Generalization (`run_20261203_203330`)** | `65.67` PT / `70.33` Tot (`0/3` PASS) | **`76.33` PT / `89.67` Tot (`3/3` PASS)** | **`+10.67` PT / `+19.33` Tot (`3:0:0` win, `3/3` consistent, `0` VETO)** |
+| **Session Replay Hash-Chain Integrity** | N/A | **`20 / 20` (100% VERIFIED)** | Deterministic tamper-evident audit (`4.9` mean tools/item) |
+
+*(Historical note: prior v2.1 100K run `run_20261202_122203` scored `+0.23` PT / `+2.67` Total / `14:1:5` with `E-11` and `E-13` vetoed `0.00`; session-level `dist==1` deterministic typo repair and pure-thought decoupling in v2.2 resolved both failures.)*
 
 ---
 

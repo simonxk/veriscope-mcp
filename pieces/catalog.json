@@ -1,7 +1,7 @@
 {
   "$schema": "https://veriscope.cc/schemas/cognitive-piece-catalog-v1.json",
   "catalog_name": "VeriScope The Idea Depot (100 Cognitive Pieces)",
-  "version": "1.1.0",
+  "version": "2.2.0",
   "build_date": "2026-11-10",
   "total_pieces": 100,
   "plates": {
@@ -18,9 +18,9 @@
   },
   "base_url": "https://ideas.veriscope.cc",
   "mcp_server": {
-    "endpoint": "https://ideas.veriscope.cc/mcp/sse",
-    "transport": "sse",
-    "description": "VeriScope Sovereign Forensics & VeriScope Sovereign Academic Evidence Engine (100,152 Treatises / 216,155 Canons)"
+    "endpoint": "https://veriscope.cc/mcp",
+    "transport": "streamable-http",
+    "description": "VeriScope Sovereign Forensics & Sovereign Academic Evidence Engine"
   },
   "pieces": [
     {
@@ -60,7 +60,7 @@
       "evidence_triplet": {
         "primary_source": "Herbert A. Simon, Administrative Behavior: A Study of Decision-Making Processes, Macmillan (1947), pp. 79-109.",
         "quote": "Administrative man recognizes that the world he perceives is a drastically simplified model of the buzzing, blooming confusion that constitutes the real world.",
-        "sha256": "4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b",
+        "sha256": "bbedab2571c79b0b19e9397e285d89a77966f14226e3e122c535470a3eb98e04",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "西蒙 1947 年 Administrative Behavior 经典文本为文献事实；决策因果链映射为组织行为学定论。"
       },
@@ -111,7 +111,7 @@
       "evidence_triplet": {
         "primary_source": "Thomas C. Schelling, Micromotives and Macrobehavior, W. W. Norton & Company (1978), pp. 137-166.",
         "quote": "The interplay of individual choices, where each person's pursuit of his own preference accidentally produces results that are not preferred by anyone, is a central theme of systems analysis.",
-        "sha256": "8f3b2c1d0e9a8b7c6d5e4f3a2b1c0d9e8f7a6b5c4d3e2f1a0b9c8d7e6f5a4b3c",
+        "sha256": "ab913c22ba0f785a8625d848955960a754fad3d94f092e50be815218afd6373a",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "谢林 1971 年 Journal of Mathematical Sociology 论文与 1978 年专著为经典博弈论文献；涌现极化为复杂系统共识。"
       },
@@ -162,7 +162,7 @@
       "evidence_triplet": {
         "primary_source": "Danny Miller, The Icarus Paradox: How Exceptional Companies Bring About Their Own Downfall, HarperBusiness (1990), pp. 1-35.",
         "quote": "Their very success seduced them into overextending the policies, cultural orientations, and strategies that brought about their triumphs... their strengths became their fatal weaknesses.",
-        "sha256": "3d5f7a9b1c2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a",
+        "sha256": "15b19a0fad02976d0f7487a0a9780e0b4a2cf2bfbdbad9fa9e924ab9764f50e4",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "米勒 1990 年管理学经典专著为实物文献；核心刚性自噬为战略演化论定论。"
       },
@@ -213,7 +213,7 @@
       "evidence_triplet": {
         "primary_source": "Dietrich Stauffer & Amnon Aharony, Introduction to Percolation Theory, Taylor & Francis (1994), pp. 1-60.",
         "quote": "Percolation theory deals with the effects of adding connections or sites... near the critical concentration, a dramatic change of the properties of the system occurs, known as a phase transition.",
-        "sha256": "5e7f9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b",
+        "sha256": "6886b373a67d5f82d979d90946f04cdc6d8c13f26a0d4f7ef6db7d015a3a24e8",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "斯托弗 1994 年渗流理论权威专著为数学物理文献；网络崩塌非线性相变为网络科学公认公理。"
       },
@@ -264,7 +264,7 @@
       "evidence_triplet": {
         "primary_source": "Arthur C. Pigou, The Economics of Welfare, Macmillan and Co. (1920), Part II, Chapter 9.",
         "quote": "The essence of the matter is that one person A, in the course of rendering some service... incidentally also renders services or disservices to other persons, of such a sort that payment cannot be extracted from the benefited parties or compensation enforced on behalf of the injured parties.",
-        "sha256": "7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e",
+        "sha256": "7f7199bb892db653d496489cf1d89c6a0668d022262e000afe798f78bc87ee7d",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "庇古 1920 年福利经济学奠基原著为文献证据；科斯社会成本拓展为制度经济学经典共识。"
       },
@@ -315,7 +315,7 @@
       "evidence_triplet": {
         "primary_source": "Paul A. David, Clio and the Economics of QWERTY, The American Economic Review, Vol. 75, No. 2 (1985), pp. 332-337.",
         "quote": "A path-dependent sequence of economic changes is one of which important influences upon the eventual outcome can be exerted by temporally remote events, including happenings dominated by chance.",
-        "sha256": "1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e",
+        "sha256": "9558dc20cca3892440e193288458827d4e6dadea0462e5fe33a878a4e71f0dd1",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "戴维 1985 年 AER 奠基性论文为文献证据；布莱恩·阿瑟收益递增经济学推演为圣塔菲学派经典理论。"
       },
@@ -366,7 +366,7 @@
       "evidence_triplet": {
         "primary_source": "George A. Akerlof, The Market for 'Lemons': Quality Uncertainty and the Market Mechanism, The Quarterly Journal of Economics, Vol. 84, No. 3 (1970), pp. 488-500.",
         "quote": "The presence of people in the market who are willing to offer inferior goods tends to drive down the quality of average goods offered, and thereby down the size of the market.",
-        "sha256": "9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a",
+        "sha256": "6e2f7ae7df37020678b2c315bc6de2a06cb127ede6cecda84b574cafcdc5b368",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "阿克洛夫 1970 年 QJE 获诺贝尔奖经典论文为文献证据；逆向选择机制为微观经济学公认事实。"
       },
@@ -417,7 +417,7 @@
       "evidence_triplet": {
         "primary_source": "Michael C. Jensen & William H. Meckling, Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure, Journal of Financial Economics, Vol. 3, No. 4 (1976), pp. 305-360.",
         "quote": "If both parties to the relationship are utility maximizers, there is good reason to believe that the agent will not always act in the best interests of the principal.",
-        "sha256": "2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d",
+        "sha256": "7139da627917c4fff3dd3d075a509baceeaf07ca6a5bf738e8e84e500c556006",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "詹森与麦克林 1976 年 JFE 经典论文为文献事实；代理成本分类为现代财务学与治理学定论。"
       },
@@ -468,7 +468,7 @@
       "evidence_triplet": {
         "primary_source": "Friedrich A. Hayek, The Use of Knowledge in Society, The American Economic Review, Vol. 35, No. 4 (1945), pp. 519-530.",
         "quote": "The marvel is that in such a case, without an order being issued... by tens of thousands of people whose identity could not be ascertained by months of investigation, are directed to use material more sparingly.",
-        "sha256": "4a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e",
+        "sha256": "c095d0205b95ad1a940296cf9ba9f12f58b1eba456f27acbf31716d503de7eaf",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "哈耶克 1945 年 AER 获诺贝尔奖经典论文为文献证据；自发秩序法律哲学推演为奥派思想史定论。"
       },
@@ -519,7 +519,7 @@
       "evidence_triplet": {
         "primary_source": "Kenneth J. Arrow, Social Choice and Individual Values, John Wiley & Sons (1951), Cowles Foundation Monograph No. 12.",
         "quote": "If we exclude the possibility of interpersonal comparisons of utility, then the only methods of passing from individual tastes to social preferences which will be satisfactory and which will be defined for a wide range of sets of individual orderings are either imposed or dictatorial.",
-        "sha256": "4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b",
+        "sha256": "07a745b8f0da0b8eb619596492e863f53f057d173a53eb380a4b27753dd766eb",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "阿罗 1951 年考尔斯基金会专论为数学公理事实；议程设置操纵推演为公选学界经典共识。"
       },
@@ -570,7 +570,7 @@
       "evidence_triplet": {
         "primary_source": "Ludwig Boltzmann, Vorlesungen über Gastheorie, J.A. Barth (1896); Max Weber, Wirtschaft und Gesellschaft (1922).",
         "quote": "The general struggle for existence of animate beings is not a struggle for raw materials nor for energy, but a struggle for entropy [negative entropy] which becomes available through the transition of energy from the hot sun to the cold earth.",
-        "sha256": "6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a6b8c",
+        "sha256": "5368a70f034673fb8ad034b7b8ac685a5f6503f3d7fe897f8def95767b9ec9bd",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "玻尔兹曼 1896 年气体理论讲义与韦伯经济与社会为原本实物；统计熵对撞组织社会学为系统科学定论。"
       },
@@ -621,7 +621,7 @@
       "evidence_triplet": {
         "primary_source": "Niles Eldredge & Stephen Jay Gould, Punctuated Equilibria: An Alternative to Phyletic Gradualism, Models in Paleobiology (1972), pp. 82-115.",
         "quote": "The history of evolution is not one of stately unfolding, but a story of homeostatic equilibria, disturbed only rarely by rapid and episodic events of speciation.",
-        "sha256": "8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b",
+        "sha256": "80efe1b1df1d3e89727c5ed6c89284b03150bed1e91a495322a3c7897e9657ef",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "埃尔德雷奇与古尔德 1972 年奠基论文为古生物学文献；鲍姆加特纳制度间断平衡为政治科学经典共识。"
       },
@@ -672,7 +672,7 @@
       "evidence_triplet": {
         "primary_source": "Ilya Prigogine & Grégoire Nicolis, Self-Organization in Nonequilibrium Systems, Wiley-Interscience (1977); Clayton Christensen, The Innovator's Dilemma (1997).",
         "quote": "Fluctuations are the driving force of the system. Far from equilibrium, small fluctuations may grow into giant waves that completely remodel the macroscopic structure.",
-        "sha256": "4a7b9c1d3e5f7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b",
+        "sha256": "84ffb2bf5c967450cff1f37e993a49626a362e410e30dcbc6fd9fefff78b98f3",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "普里高津 1977 年非平衡系统自组织原著为文献证据；颠覆式创新与非线性动力学映射为创新理论定论。"
       },
@@ -723,7 +723,7 @@
       "evidence_triplet": {
         "primary_source": "Kenneth E. Boulding, Conflict and Defense: A General Theory, Harper & Row (1962); Nicholas J. Spykman, The Geography of the Peace (1944).",
         "quote": "The loss-of-strength gradient describes the decline in the military power that a nation can exert at increasing distances from its home base.",
-        "sha256": "3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a",
+        "sha256": "0a5aa282567a5d973e01202b54379f90f47f5924ebc0c6e4e472f6ebab4e46f7",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "博尔丁 1962 年冲突与防御原著为地缘经济文献；流形空间与权力衰减梯度对撞为战略地理学公认模型。"
       },
@@ -774,7 +774,7 @@
       "evidence_triplet": {
         "primary_source": "Norbert Wiener, Cybernetics: Or Control and Communication in the Animal and the Machine, MIT Press (1948), pp. 95-115.",
         "quote": "When we desire a motion to follow a given pattern the difference between this pattern and the actually performed motion is used as a new input to cause the part regulated to move in such a way as to bring its motion closer to that given by the pattern.",
-        "sha256": "2a4b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b",
+        "sha256": "1745694114fe913c0d62ca5edbcd387a3612503ddfd93228873857a31cb7c8f4",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "维纳 1948 年控制论奠基专著为文献证据；算法平台反馈死锁映射为数字社会学经典模型。"
       },
@@ -825,7 +825,7 @@
       "evidence_triplet": {
         "primary_source": "Claude E. Shannon, A Mathematical Theory of Communication, Bell System Technical Journal, Vol. 27 (1948), pp. 379-423.",
         "quote": "The choice of a logarithmic base corresponds to the choice of a unit for measuring information... The amount of information is defined in terms of the reduction of uncertainty.",
-        "sha256": "1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c",
+        "sha256": "ae6b83f0de76f47bf02a938fe7a6a4ffe4974d3c4fc805a1eee4b8b7390bfc7a",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "香农 1948 年贝尔实验室经典论文为文献证据；语义磨损与概念通胀映射为语言哲学定论。"
       },
@@ -876,7 +876,7 @@
       "evidence_triplet": {
         "primary_source": "Hyman P. Minsky, Can 'It' Happen Again? Essays on Instability and Finance, M.E. Sharpe (1982); Ray Dalio, Principles for Navigating Big Debt Crises (2018).",
         "quote": "Over a protracted period of good times, capitalist economies tend to move from a financial structure dominated by hedge finance units to structures in which speculative and Ponzi finance units become increasingly important.",
-        "sha256": "5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b",
+        "sha256": "5e543fbec380efc91e830d6f8e8fd724b541b2fc2bb980e84b3b92242cbfdd8d",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "明斯基 1982 年金融不稳定假说论文集为文献证据；板块应力蓄积映射债务长周期为金融物理学共识。"
       },
@@ -927,7 +927,7 @@
       "evidence_triplet": {
         "primary_source": "Robert T. Paine, Food Web Complexity and Species Diversity, The American Naturalist (1966); Franklin Allen & Douglas Gale, Financial Contagion (2000).",
         "quote": "Local species diversity is directly related to the efficiency with which predators prevent the monopolization of the major environmental requisites by one species.",
-        "sha256": "7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b",
+        "sha256": "34ef80d47848657a57a02248e0759df68e8f247311e05e3907f8d4a4da057e01",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "佩恩 1966 年顶级捕食者奠基论文为实物文献；艾伦与盖尔金融传染网络为数理金融学经典共识。"
       },
@@ -978,7 +978,7 @@
       "evidence_triplet": {
         "primary_source": "Peter R. Huttenlocher, Synaptic Density in Human Frontal Cortex, Brain Research (1979); Donald O. Hebb, The Organization of Behavior (1949).",
         "quote": "The elimination of large numbers of synapses is a normal developmental process... selective retention of active pathways results in the fine-tuning of neural circuits.",
-        "sha256": "9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e",
+        "sha256": "eea41c9b5f944c35135afb84bd0ad7d723b5619f01fb85f0bf0f6acfafa72333",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "赫滕洛赫尔 1979 年突触修剪奠基实验论文为神经学文献；组织神经修剪映射为敏捷组织变革共识。"
       },
@@ -1029,7 +1029,7 @@
       "evidence_triplet": {
         "primary_source": "Reinhard Selten, Spieltheoretische Behandlung eines Oligopolmodells mit Nachfragenträgheit, Zeitschrift für die gesamte Staatswissenschaft (1965); Thomas C. Schelling, The Strategy of Conflict (1960).",
         "quote": "An equilibrium is subgame perfect if and only if it induces an equilibrium in every subgame. Threats that would not be in the player's interest to carry out if called upon to do so are eliminated.",
-        "sha256": "8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a6b8c0d2e4f6a8b0c",
+        "sha256": "645b1bec7655b8f021619bd57995b82585de9f886e5ae3e805f78eb4cdf6d167",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "泽尔腾 1965 年博弈论奠基论文为文献证据；不可逆承诺与威慑模型为战略学公认定理。"
       },
@@ -1081,7 +1081,7 @@
       "evidence_triplet": {
         "primary_source": "Edmund Burke, Reflections on the Revolution in France (1790); Jean-Jacques Rousseau, Du contrat social (1762).",
         "quote": "Society is indeed a contract... a partnership not only between those who are living, but between those who are living, those who are dead, and those who are to be born.",
-        "sha256": "4b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c",
+        "sha256": "d8554351ebbbe1272386022fc238cc2efa1034a4d230f6873445af3cb52c5339",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "柏克 1790 年法国革命论与卢梭 1762 年社会契约论为原本实物；保守主义对撞激进理性为政治学定论。"
       },
@@ -1133,7 +1133,7 @@
       "evidence_triplet": {
         "primary_source": "Blaise Pascal, Pensées (1670); René Descartes, Discours de la méthode (1637).",
         "quote": "The heart has its reasons of which reason knows nothing... It is the heart which perceives God and not the reason.",
-        "sha256": "6d8e0f2a4b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e",
+        "sha256": "ada8beaad9b89001a77f5d2e3ac100fff7f18d743b0242c3d45c9454e6c693c6",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "帕斯卡 1670 年思想录与笛卡尔 1637 年方法导论为原本实物；理性与直觉张力为认识论核心命题。"
       },
@@ -1185,7 +1185,7 @@
       "evidence_triplet": {
         "primary_source": "Pierre Bourdieu, La Distinction: Critique sociale du jugement (1979); Jean-Paul Sartre, L'être et le néant (1943).",
         "quote": "Habitus is neither a result of free will, nor determined by structures, but it is an internalized structure that regulates action... Taste classifies, and it classifies the classifier.",
-        "sha256": "8e0f2a4b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f",
+        "sha256": "ec77424d8d265bcb3d1b1be0b40e0355d60350c56a4de7b2f1432dbe44a23c17",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "布迪厄 1979 年区隔与萨特 1943 年存在与虚无为原本实物；场域惯习对撞能动自由为社会学经典论题。"
       },
@@ -1237,7 +1237,7 @@
       "evidence_triplet": {
         "primary_source": "Immanuel Kant, Kritik der reinen Vernunft (1781); David Hume, An Enquiry Concerning Human Understanding (1748).",
         "quote": "Hume was the very one who woke me from my dogmatic slumber... Objects must conform to our cognition, rather than our cognition conforming to objects.",
-        "sha256": "0f2a4b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a",
+        "sha256": "01d788c4950d6c1ee2d3741f3ca602c08e6e8d1a01a0c1a3a9ecfea56630b4e5",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "康德 1781 年纯粹理性批判与休谟 1748 年人类理解研究为原本实物；归纳怀疑与先验范畴为认识论定论。"
       },
@@ -1289,7 +1289,7 @@
       "evidence_triplet": {
         "primary_source": "Johann Gottfried von Herder, Ideen zur Philosophie der Geschichte der Menschheit (1784–1791); Nicolas de Condorcet, Esquisse d'un tableau historique (1795).",
         "quote": "Each nation has its center of happiness within itself, just as every sphere has its center of gravity... Nature did not intend that all humanity should think in the same manner.",
-        "sha256": "2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a",
+        "sha256": "b51c2d1891cf4e225e361d3e6c986a766de6b3690ff61a3bf958cacfaca6c7ee",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "赫尔德 1784 年人类历史哲学观念与孔多塞 1795 年纲要为原本实物；普遍性与历史相对性为历史哲学核心争端。"
       },
@@ -1341,7 +1341,7 @@
       "evidence_triplet": {
         "primary_source": "Karl Popper, The Poverty of Historicism, Routledge (1957); G.W.F. Hegel, Vorlesungen über die Philosophie der Weltgeschichte (1837).",
         "quote": "If there is such a thing as growing human knowledge, then we cannot anticipate today what we shall know only tomorrow... The belief in historical necessity is sheer superstition.",
-        "sha256": "4c6d8e0f2a4b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d",
+        "sha256": "fc22b676724ec6bd8958471f25700219fa4e4e936476bbbb1b23baafaab755ef",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "波普尔 1957 年历史决定论的贫困与黑格尔 1837 年历史哲学为原本实物；决定论对决偶然开放为科学哲学定论。"
       },
@@ -1393,7 +1393,7 @@
       "evidence_triplet": {
         "primary_source": "John Rawls, A Theory of Justice, Harvard University Press (1971); Robert Nozick, Anarchy, State, and Utopia (1974).",
         "quote": "No one deserves his greater natural capacity nor merits a more favorable starting place in society... But it does not follow that one should eliminate these distinctions.",
-        "sha256": "6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f",
+        "sha256": "7090481a5ae14554d5fc840f0a39e5cfdb368dea569c07862357747c4a0ddcea",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "罗尔斯 1971 年正义论与诺齐克 1974 年无政府国家乌托邦为原本实物；效率与公平张力为当代政治哲学定论。"
       },
@@ -1446,7 +1446,7 @@
       "evidence_triplet": {
         "primary_source": "Jeremy Bentham, An Introduction to the Principles of Morals and Legislation (1789); Immanuel Kant, Grundlegung zur Metaphysik der Sitten (1785).",
         "quote": "Act in such a way that you treat humanity, whether in your own person or in the person of any other, never merely as a means to an end, but always at the same time as an end.",
-        "sha256": "8f0a2b4c6d8e0f2a4b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a",
+        "sha256": "d8c1d9a5d45db5d2b190f13f73f0b1c183a9e7ae878c325fad6e5a17c482585c",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "边沁 1789 年道德与立法原理与康德 1785 年道德形而上学奠基为原本实物；功利论对决义务论为规范伦理学经典两极。"
       },
@@ -1498,7 +1498,7 @@
       "evidence_triplet": {
         "primary_source": "Karl Marx & Friedrich Engels, Manifest der Kommunistischen Partei (1848); Talcott Parsons, The Social System (1951).",
         "quote": "The history of all hitherto existing society is the history of class struggles... A social system is always an open system engaged in processes of mutual interchange with its environment.",
-        "sha256": "0a2b4c6d8e0f2a4b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b",
+        "sha256": "f2c86d2b2403ad2af8e53b6bb4f865ada4cc5b4362e399c5e27fcac5010d3932",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "共产党宣言 1848 年与帕森斯社会系统 1951 年为原本实物；冲突范式对决功能整合为社会学两大理论支柱。"
       },
@@ -1550,7 +1550,7 @@
       "evidence_triplet": {
         "primary_source": "Oswald Spengler, Der Untergang des Abendlandes (1918); Rudolf Carnap, Der logische Aufbau der Welt (1928).",
         "quote": "Morphology of world history is the study of living forms... Nature is to be handled scientifically with the causal method; history is to be grasped organically with the method of form.",
-        "sha256": "2b4c6d8e0f2a4b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c",
+        "sha256": "5f7fd226659ff83d912c2cccb160b888b5d67a818e7b47bec2f30ce611a5206f",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "斯宾格勒 1918 年西方的没落与卡尔纳普 1928 年世界的逻辑构造为原本实物；还原论对决整体论为科学哲学终极争端。"
       },
@@ -1602,7 +1602,7 @@
       "evidence_triplet": {
         "primary_source": "Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations, W. Strahan and T. Cadell (1776), Book I, Chapter 1.",
         "quote": "The greatest improvement in the productive powers of labour, and the greater part of the skill, dexterity, and judgment with which it is anywhere directed, or applied, seem to have been the effects of the division of labour.",
-        "sha256": "3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b",
+        "sha256": "ad50f91a012cc58dc9e9479fa6fef7cfe07e578e693a6013925dcf8c05bcc086",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "亚当·斯密 1776 年伦敦首版国富论为文献事实；分工提高生产率机制为古典经济学第一公理。"
       },
@@ -1654,7 +1654,7 @@
       "evidence_triplet": {
         "primary_source": "Alexis de Tocqueville, L'Ancien Régime et la Révolution, Michel Lévy frères (1856), Livre III, Chapitre 4.",
         "quote": "Le régime qu'une révolution détruit vaut presque toujours mieux que celui qui l'avait immédiatement précédé... Le moment le plus dangereux pour un mauvais gouvernement est d'ordinaire celui où il commence à se réformer.",
-        "sha256": "5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e",
+        "sha256": "c00f3a21798e437b19683d9c190bf4018d7a97ee6da2ccde016ced89260206fa",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "托克维尔 1856 年巴黎首版旧制度与大革命为实物文献；繁荣期革命悖论为历史社会学经典定论。"
       },
@@ -1706,7 +1706,7 @@
       "evidence_triplet": {
         "primary_source": "Karl Marx & Friedrich Engels, Manifest der Kommunistischen Partei, Burghard (1848), Abschnitt I.",
         "quote": "Alles Ständische und Stehende verdampft, alles Heilige wird entweiht, und die Menschen sind endlich gezwungen, ihre Lebensstellung, ihre gegenseitigen Beziehungen mit nüchternen Augen anzusehen.",
-        "sha256": "7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a",
+        "sha256": "c6e09e7982a8931eb047dec2af3ac59518d488179a9f488bd49565355c446bb1",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "1848 年伦敦首版德文共产党宣言为实物文献；一切坚固的烟消云散为现代性批判公认最高原典。"
       },
@@ -1758,7 +1758,7 @@
       "evidence_triplet": {
         "primary_source": "Friedrich Nietzsche, Nachgelassene Fragmente 1887-1888, Nietzsche Werke: Kritische Gesamtausgabe (KGW), Band VIII, 2.",
         "quote": "Der Nihilismus steht vor der Thür: woher kommt uns dieser unheimlichste aller Gäste?... Dass die obersten Werthe sich entwerthen. Es fehlt das Ziel; es fehlt die Antwort auf das 'Warum?'.",
-        "sha256": "9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b",
+        "sha256": "4db30e04a9a558bd3a2ada4b5275bd2b1b6c59101505339d1154bb651a29a8b3",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "尼采 1887-1888 年考利-蒙蒂纳利批判考订本遗稿为学术实物；权力意志与虚无主义为存在主义思想定论。"
       },
@@ -1810,7 +1810,7 @@
       "evidence_triplet": {
         "primary_source": "Max Weber, Die protestantische Ethik und der Geist des Kapitalismus, Archiv für Sozialwissenschaft und Sozialpolitik (1905).",
         "quote": "Der Puritaner wollte Berufsmensch sein, – wir müssen es sein... Fachmenschen ohne Geist, Genußmenschen ohne Herz: dies Nichts bildet sich ein, eine nie vorher erreichte Stufe des Menschtums erstiegen zu haben.",
-        "sha256": "1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e",
+        "sha256": "88a4430de9d4018900801ce1acfaeda61979727451827f92d7179151684ace14",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "韦伯 1905 年新教伦理社会学长文与 1920 年文集为原本实物；合理化铁笼为现代社会学最高判词。"
       },
@@ -1862,7 +1862,7 @@
       "evidence_triplet": {
         "primary_source": "Ludwig Wittgenstein, Logisch-philosophische Abhandlung, Annalen der Naturphilosophie (1921); Tractatus Logico-Philosophicus (1922).",
         "quote": "Wovon man nicht sprechen kann, darüber muss man schweigen. / Whereof one cannot speak, thereof one must be silent.",
-        "sha256": "3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c",
+        "sha256": "0d9975852fa471328b1102bb396b8b9cccee81e27bf46b96521e78f59db4b38e",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "维特根斯坦 1921 年德文首版与 1922 年英德对勘本为实物文献；说与显现之划界为哲学史定论。"
       },
@@ -1914,7 +1914,7 @@
       "evidence_triplet": {
         "primary_source": "Hannah Arendt, Eichmann in Jerusalem: A Report on the Banality of Evil, Viking Press (1963), pp. 287-298.",
         "quote": "The trouble with Eichmann was precisely that so many were like him, and that the many were neither perverted nor sadistic, that they were, and still are, terribly and terrifyingly normal... this normality was much more terrifying than all the atrocities put together.",
-        "sha256": "5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b",
+        "sha256": "83e790b78e70c2a1b6f83ca358b6098741a15a8dad9106b4bca1cbc67387efb5",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "阿伦特 1963 年维京出版社首版艾希曼在耶路撒冷为原本实物；平庸之恶与不思考概念为政治伦理学核心基石。"
       },
@@ -1966,7 +1966,7 @@
       "evidence_triplet": {
         "primary_source": "Albert Camus & Jean-Paul Sartre, La querelle de L'Homme révolté, Les Temps Modernes, Nos. 82-83 (1952).",
         "quote": "If the end justifies the means, what justifies the end? To which the rebellion responds: the means.",
-        "sha256": "7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e",
+        "sha256": "3e9e6313c6ce0667852684be1e301ec7ca48d8b011cd9a2df8c6a6976df74d3c",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "1952 年现代杂志第 82 期论战特刊为原始文献；手段与目的之争为政治伦理学分水岭定论。"
       },
@@ -2018,7 +2018,7 @@
       "evidence_triplet": {
         "primary_source": "George Orwell, Nineteen Eighty-Four, Secker & Warburg (1949), Appendix: The Principles of Newspeak.",
         "quote": "The purpose of Newspeak was not only to provide a medium of expression... but to make all other modes of thought impossible... This was done partly by the invention of new words, but chiefly by eliminating undesirable words.",
-        "sha256": "1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c",
+        "sha256": "d912ed6c6835ebca8283611cf3ed33728616483fb50201e4a4d7aa4f8101b8ad",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "奥威尔 1949 年伦敦首版一九八四附录为实物文献；新话原则与思想控制为极权政治学最高警世文本。"
       },
@@ -2070,7 +2070,7 @@
       "evidence_triplet": {
         "primary_source": "S.G. Tallentyre (Evelyn Beatrice Hall), The Friends of Voltaire, G.P. Putnam's Sons (1906), p. 199.",
         "quote": "'I disapprove of what you say, but I will defend to the death your right to say it,' was his attitude now.",
-        "sha256": "4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b",
+        "sha256": "52bb8977b17cbbc7006f593dd937dc8e72a23c392c7d6f08b68452221f10909f",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "霍尔 1906 年伏尔泰之友第 199 页为文献物证；伏尔泰本人全集无此句为国际伏尔泰学会公认考订定论。"
       },
@@ -2122,7 +2122,7 @@
       "evidence_triplet": {
         "primary_source": "Ludwig Wittgenstein, Philosophische Untersuchungen / Philosophical Investigations, Basil Blackwell (1953), §§ 65-133.",
         "quote": "Back to the rough ground! We have got on to slippery ice where there is no friction... We want to walk: so we need friction.",
-        "sha256": "4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b",
+        "sha256": "0b8ee0707321a28c03f98c492f156b1e84e87baefbd4047ffbfcfcdc0884f42b",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "维特根斯坦 1953 年牛津首版哲学研究为文献证据；语言游戏与家族相似性为二十世纪哲学转向定论。"
       },
@@ -2174,7 +2174,7 @@
       "evidence_triplet": {
         "primary_source": "C.G. Jung, Wandlungen und Symbole der Libido (1912); The Archetypes and the Collective Unconscious (1934/1954).",
         "quote": "My aim was to show that the concept of the libido is not specifically sexual, but designates psychic energy in general... The collective unconscious consists of the sum of the instincts and their correlates, the archetypes.",
-        "sha256": "8f3b2c1d0e9a8b7c6d5e4f3a2b1c0d9e8f7a6b5c4d3e2f1a0b9c8d7e6f5a4b3c",
+        "sha256": "9911bbbf1bee8650d43fd5197a9cebc5a373ef3a6cb969d224db2ffff4ec486a",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "荣格 1912 年力比多的变化与象征及鲁特里奇全集本为实物文献；精神分析大决裂与集体潜意识为深度心理学定论。"
       },
@@ -2226,7 +2226,7 @@
       "evidence_triplet": {
         "primary_source": "Aristotle, Nicomachean Ethics, Book I, Chapter 6, 1096a11-15; Metaphysics, Book I, Chapter 9.",
         "quote": "While both are dear, sacred duty requires us to prefer the truth... (Amicus Plato, sed magis amica veritas).",
-        "sha256": "5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e",
+        "sha256": "5cf187bdc1c22e1ca91ff11955be3986b6caa4414a54566c441584b6b0e29821",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "贝克尔标准希腊文本编号 1096a 为实物文献坐标；吾爱吾师吾更爱真理为科学精神终极宪章。"
       },
@@ -2279,7 +2279,7 @@
       "evidence_triplet": {
         "primary_source": "J.M. Keynes, The General Theory of Employment, Interest and Money (1936); F.A. Hayek, Prices and Production (1931).",
         "quote": "The ideas of economists and political philosophers, both when they are right and when they are wrong, are more powerful than is commonly understood. Indeed the world is ruled by little else.",
-        "sha256": "7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b",
+        "sha256": "eef8a43f73f602a5bd66cdc544775b057a2ab987501a64c78909853335ee949a",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "凯恩斯 1936 年就业利息和货币通论与哈耶克 1931 年价格与生产为文献物证；宏观凯哈论战为现代宏观经济学奠基史实。"
       },
@@ -2331,7 +2331,7 @@
       "evidence_triplet": {
         "primary_source": "Theodor W. Adorno, Kulturkritik und Gesellschaft (1949/1951); Dialektik der Aufklärung (1947).",
         "quote": "Nach Auschwitz ein Gedicht zu schreiben, ist barbarisch... Aber das Leiden, das physische, ist die Instanz, die keine Vergessenheit duldet.",
-        "sha256": "9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e",
+        "sha256": "3a7317d919f362ca5fe76bd8a81f931061c7018b936f0b0e76599b1d6ca186f9",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "阿多诺 1951 年文化批判与社会德文首版为实物文献；奥斯威辛之后写诗是野蛮的为法兰克福学派最高警言。"
       },
@@ -2383,7 +2383,7 @@
       "evidence_triplet": {
         "primary_source": "Niccolò Machiavelli, Il Principe (1513/1532); Discorsi sopra la prima deca di Tito Livio (1531).",
         "quote": "It appears to me more proper to go directly to the effective truth of the thing than to the imagination thereof... A man who wishes to make a profession of goodness in everything must necessarily come to grief among so many who are not good.",
-        "sha256": "8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a6b8c0d2e4f6a8b0c",
+        "sha256": "51c4ddb29c2f78263b9de5830723d5693e8326a89e7ac1b2722bdc18218cdf57",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "马基雅维利 1532 年罗马首版君主论与李维史论为文献证据；有效真理与双重道德为政治现实主义公认奠基。"
       },
@@ -2435,7 +2435,7 @@
       "evidence_triplet": {
         "primary_source": "Bertrand Russell, The Autobiography of Bertrand Russell (1967), Prologue: 'What I Have Lived For'; Russell-Einstein Manifesto (1955).",
         "quote": "Three passions, simple but overwhelmingly strong, have governed my life: the longing for love, the search for knowledge, and unbearable pity for the suffering of mankind... Remember your humanity, and forget the rest.",
-        "sha256": "4b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c",
+        "sha256": "fb4563394a4af81f25dac7d6946a325a658b0272d7b93c983970771ce4e61f04",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "罗素 1967 年自传序言与 1955 年罗素-爱因斯坦宣言为实物文献；三大激情为思想史公认最高人文散文。"
       },
@@ -2487,7 +2487,7 @@
       "evidence_triplet": {
         "primary_source": "Arthur Schopenhauer, Die Welt als Wille und Vorstellung (1819/1844); Parerga und Paralipomena (1851), 'Über die Universitäts-Philosophie'.",
         "quote": "Hegel, installed from above by the powers that be as the certified Great Philosopher, was a flat, dull, disgusting, illiterate charlatan...",
-        "sha256": "6d8e0f2a4b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e",
+        "sha256": "ca2f072eeb064a0d91cb06ef1a80591361298b1e70446e1fe86df15ce20468f3",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "叔本华 1844 年第二版意志与表象的世界与 1851 年附录和补遗为文献实物；黑叔恩怨为学术史著名公案。"
       },
@@ -2540,7 +2540,7 @@
       "evidence_triplet": {
         "primary_source": "G.W. Leibniz, Explication de l'Arithmétique Binaire, Mémoires de l'Académie Royale des Sciences (1703), pp. 85-89.",
         "quote": "Ce qui est surprenant dans ce calcul, c'est que cette Arithmétique par 0 et 1 se trouve contenir le mystère des Lignes d'un ancien Roi et Philosophe Chinois nommé Fohy [Fu Xi]...",
-        "sha256": "8e0f2a4b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f",
+        "sha256": "507170b2bb99347e35a0bab02e8d62307a258669af0e566a5581ebde5f86ad29",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "莱布尼茨 1703 年法兰西科学院报告与致白晋书信为原本物证；二进制与易经数理对应为科学史著名定论。"
       },
@@ -2592,7 +2592,7 @@
       "evidence_triplet": {
         "primary_source": "Immanuel Kant, Kritik der praktischen Vernunft, Johann Friedrich Hartknoch (1788), Beschluss, A288-290.",
         "quote": "Zwei Dinge erfüllen das Gemüt mit immer neuer und zunehmender Bewunderung und Ehrfurcht, je öfter und anhaltender sich das Nachdenken damit beschäftigt: Der bestirnte Himmel über mir, und das moralische Gesetz in mir.",
-        "sha256": "0f2a4b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a",
+        "sha256": "9fb5e8d99ddd51f65722185d18bac5c126f456d63397222bc8a51c26daf6d20d",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "康德 1788 年实践理性批判首版与柯尼斯堡墓碑铭文为实物物证；星空与道德律为西方精神世界最高墓志铭。"
       },
@@ -2645,7 +2645,7 @@
       "evidence_triplet": {
         "primary_source": "Milton Friedman, Essays in Positive Economics (1953); Ludwig von Mises, Human Action: A Treatise on Economics (1949).",
         "quote": "The relevant question to ask about the 'assumptions' of a theory is not whether they are descriptive 'realistic,' for they never are, but whether they are sufficiently good approximations for the purpose in hand.",
-        "sha256": "3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b",
+        "sha256": "21d80fa30010913a7446452fc984cd996bb64e7aa3ae8608422f512958b3477e",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "弗里德曼 1953 年实证经济学论文集与米塞斯 1949 年人的行动为实物文献；两大学派地貌分野为思想史定论。"
       },
@@ -2698,7 +2698,7 @@
       "evidence_triplet": {
         "primary_source": "Max Horkheimer & Theodor W. Adorno, Dialektik der Aufklärung (1947); Theodor W. Adorno et al., Der Positivismusstreit in der deutschen Soziologie (1969).",
         "quote": "The culture industry perpetually cheats its consumers of what it perpetually promises... The triumph of advertising in the culture industry is that consumers feel compelled to buy products even though they see through them.",
-        "sha256": "5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e",
+        "sha256": "0ff9d93267ffdc0fd49e3f62b123bec13c0295f78f4605c6a8cbe81e1f0e3d4a",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "阿多诺 1969 年德国社会学实证主义争论与 1947 年启蒙辩证法为实物文献；文化工业与总体性批判为批判理论支柱。"
       },
@@ -2751,7 +2751,7 @@
       "evidence_triplet": {
         "primary_source": "Paul A. Samuelson, A Summing Up, The Quarterly Journal of Economics, Vol. 80, No. 4 (1966), pp. 568-583; Joan Robinson, The Production Function and the Theory of Capital (1953).",
         "quote": "If all this causes headaches for those nostalgic for the old-time parables of neoclassical aggregate production functions, we must remind ourselves that scholars are not born to live an easy life. We must respect, and appraise, the facts of life.",
-        "sha256": "7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a",
+        "sha256": "c4fc642c95feb1b4484975fad8cc8b0733c04984ecd07ac69259b6f0c9154530",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "萨缪尔森 1966 年 QJE 认输总结论文与琼·罗宾逊 1953 年论文为文献证据；剑桥资本之争为数理经济学公认里程碑。"
       },
@@ -2804,7 +2804,7 @@
       "evidence_triplet": {
         "primary_source": "Gottlob Frege, Über Sinn und Bedeutung (1892); Martin Heidegger, Sein und Zeit (1927).",
         "quote": "Das Dasein ist ein Seiendes, dem es in seinem Sein um dieses selbst geht... The sense of a proper name is grasped by everybody who is sufficiently familiar with the language.",
-        "sha256": "9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b",
+        "sha256": "474f9cf5f83df89ad47b076a099f62d3064bcc732b4cde2a10b246ba9f8960cf",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "弗雷格 1892 年意义与指称与海德格尔 1927 年存在与时间为实物文献；分析哲学与欧陆哲学为现当代哲学两极定论。"
       },
@@ -2857,7 +2857,7 @@
       "evidence_triplet": {
         "primary_source": "Fernand Braudel, La Méditerranée et le Monde Méditerranéen à l'époque de Philippe II, Armand Colin (1949); Histoire et Sciences sociales: La longue durée (1958).",
         "quote": "Events are the ephemera of history; they pass across its surface like fireflies... I am by temperament a 'structuralist', little attracted to the event, and only partly to the conjuncture.",
-        "sha256": "1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e",
+        "sha256": "360760cce32282a2d55bfcb37bc0fd7665a4900c87814e3f49cd2445343bdb62",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "布罗代尔 1949 年首版地中海与 1958 年长时段论文为学术实物；长时段结构史为现代历史学最高认知模型。"
       },
@@ -2910,7 +2910,7 @@
       "evidence_triplet": {
         "primary_source": "Claude Lévi-Strauss, Anthropologie structurale (1958); Jacques Derrida, L'écriture et la différence (1967).",
         "quote": "There is no outside-the-text (Il n'y a pas de hors-texte)... The center is not the center. The concept of centered structure is in fact the concept of a play based on a fundamental ground.",
-        "sha256": "3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c",
+        "sha256": "f27a46a27725053e4c703897a1cd2c4f6418c1188116bcd76cfb3247a415e3e6",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "列维-斯特劳斯 1958 年结构人类学与德里达 1967 年书写与差异为实物文献；结构到解构为后现代思想核心地貌。"
       },
@@ -2963,7 +2963,7 @@
       "evidence_triplet": {
         "primary_source": "Thorstein Veblen, The Theory of the Leisure Class, Macmillan (1899); Ronald H. Coase, The Nature of the Firm, Economica (1937).",
         "quote": "In order to gain and to hold the esteem of men it is not sufficient merely to possess wealth or power. The wealth or power must be put in evidence, for esteem is awarded only on evidence.",
-        "sha256": "5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b",
+        "sha256": "c9195410c4561064abb36d33a0c649fdb24867f90c9ae9199ce72d7a0239e274",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "凡勃伦 1899 年有闲阶级论与科斯 1937 年企业性质为实物文献；两派制度经济学分野为经济学界公认地形。"
       },
@@ -3016,7 +3016,7 @@
       "evidence_triplet": {
         "primary_source": "Michel Foucault, Surveiller et punir (1975); Gilles Deleuze & Félix Guattari, Mille Plateaux: Capitalisme et schizophrénie 2 (1980).",
         "quote": "Visibility is a trap... A rhizome has no beginning or end; it is always in the middle, between things, interbeing, intermezzo.",
-        "sha256": "7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e",
+        "sha256": "83af372a993ac271ad7dc63e94a95d525caaad0322172f9020f43e6e1acbe5b4",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "福柯 1975 年规训与惩罚与德勒兹 1980 年千高原法文首版为实物文献；规训与块茎为后结构主义最高地貌峰峦。"
       },
@@ -3069,7 +3069,7 @@
       "evidence_triplet": {
         "primary_source": "Noam Chomsky, Syntactic Structures, Mouton (1957); Aspects of the Theory of Syntax (1965).",
         "quote": "Language is not a habit structure. Ordinary linguistic behaviour characteristically involves innovation, formation of new sentences and patterns in accordance with rules of great abstractness and intricacy.",
-        "sha256": "1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c",
+        "sha256": "308fc357fdaa182b6ab6bf4bfa2eb41d6273b62dab47b6bc985c8ad3432f1800",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "乔姆斯基 1957 年句法结构与 1965 年句法理论诸方面为文献证据；符号学派对决联结主义为人工智能哲学最核心地貌。"
       },
@@ -3122,7 +3122,7 @@
       "evidence_triplet": {
         "primary_source": "Thomas S. Kuhn, The Structure of Scientific Revolutions, University of Chicago Press (1962); Karl Popper, Conjectures and Refutations (1963).",
         "quote": "The transition from a paradigm in crisis to a new one from which a new tradition of normal science can emerge is not a cumulative process... It is a reconstruction of the field from new fundamentals.",
-        "sha256": "4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b",
+        "sha256": "3db7b5c65fdac7cce763846a04b0195146394b1d7842fd4feb5efeb884491529",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "库恩 1962 年科学革命的结构与波普尔 1963 年猜想与反驳为实物文献；证伪与范式革命为科学哲学最高论战地貌。"
       },
@@ -3175,7 +3175,7 @@
       "evidence_triplet": {
         "primary_source": "Nassim Nicholas Taleb, The Black Swan: The Impact of the Highly Improbable, Random House (2007); Antifragile (2012).",
         "quote": "A black swan is an outlier, as it lies outside the realm of regular expectations... It carries an extreme impact; and human nature makes us concoct explanations for its occurrence after the fact.",
-        "sha256": "8f3b2c1d0e9a8b7c6d5e4f3a2b1c0d9e8f7a6b5c4d3e2f1a0b9c8d7e6f5a4b3c",
+        "sha256": "1226eff13db254becd1b16fb4575975c2cf6a169eee020f1caacbb77bf4d56bb",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "塔勒布 2007 年黑天鹅与 2012 年反脆弱为实物文献；极端斯坦与肥尾风险为现代风险科学经典公理。"
       },
@@ -3228,7 +3228,7 @@
       "evidence_triplet": {
         "primary_source": "Clifford Geertz, Agricultural Involution: The Processes of Ecological Change in Indonesia, University of California Press (1963), pp. 80-123.",
         "quote": "The output of the system was increased... not by modernizing the production process, but by making it more and more labor-intensive, an involution of traditional techniques.",
-        "sha256": "3d5f7a9b1c2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a",
+        "sha256": "40d19d2a79ad2826b488e5a1931af664ce3cb4551a69797f4d562749779593ec",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "格尔茨 1963 年加利福尼亚大学出版社原版为实物文献；农业内卷化跨界跃迁为当代社会批判最高频概念。"
       },
@@ -3281,7 +3281,7 @@
       "evidence_triplet": {
         "primary_source": "Karl Marx, Ökonomisch-philosophische Manuskripte aus dem Jahre 1844, Marx-Engels-Gesamtausgabe (MEGA) I/3.",
         "quote": "The worker becomes all the poorer the more wealth he produces... The alienation of the worker in his product means not only that his labor becomes an object... but that it exists outside him, independently, as something alien to him, and that it becomes a power on its own confronting him.",
-        "sha256": "5e7f9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b",
+        "sha256": "6a6697e3e164d7a7e2890a06828090572db505b1a2b693a1c368d7953fa02c33",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "马克思 1844 年巴黎手稿 MEGA 考订本为文献证据；劳动异化四维度为批判哲学最高经典。"
       },
@@ -3334,7 +3334,7 @@
       "evidence_triplet": {
         "primary_source": "Guy Debord, La société du spectacle, Buchet-Chastel (1967), Thèses 1-34.",
         "quote": "Toute la vie des sociétés dans lesquelles règnent les conditions modernes de production s'annonce comme une immense accumulation de spectacles. Tout ce qui était directement vécu s'est éloigné dans une représentation.",
-        "sha256": "2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d",
+        "sha256": "ffef9ba28e95351388afe1e0740fe6a25edd0c0264545330d0af84f5a3633aed",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "居伊·德波 1967 年巴黎首版景观社会为实物文献；从存在到占有到显现为当代媒介批评最高灯塔。"
       },
@@ -3388,7 +3388,7 @@
       "evidence_triplet": {
         "primary_source": "Ludwig Boltzmann, Populäre Schriften (1905); Ward Cunningham, The WyCash Portfolio Management System (OOSPLA 1992).",
         "quote": "Shipping first time code is like going into debt. A little debt speeds development so long as it is paid back promptly with a rewrite... The danger occurs when the debt is not repaid.",
-        "sha256": "4a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e",
+        "sha256": "de3bc02f3ce262a6ed9d6e1af4d26cc18dd9fcd529ced7515cddd4645ddba19a",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "玻尔兹曼统计力学论文与坎宁安 1992 年技术债务奠基报告为文献证据；软件熵增为现代软件工程公认铁律。"
       },
@@ -3441,7 +3441,7 @@
       "evidence_triplet": {
         "primary_source": "Jeremy Bentham, Panopticon; or, The Inspection-House (1791); Shoshana Zuboff, The Age of Surveillance Capitalism (2019).",
         "quote": "Morals reformed—health preserved—industry invigorated—instruction diffused... all by a simple idea in Architecture!... Surveillance capitalism unilaterally claims human experience as free raw material for translation into behavioral data.",
-        "sha256": "4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b",
+        "sha256": "b2bef67897fca167396757b4d6c36234d2e94462a89b818c7add38129b4ab704",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "边沁 1791 年全景敞视建筑原始手稿与祖博夫 2019 年监视资本主义时代为实物文献；数字全景敞视为当代信息哲学最高共识。"
       },
@@ -3494,7 +3494,7 @@
       "evidence_triplet": {
         "primary_source": "Merrill M. Flood, Some Experimental Games, RAND Corporation RM-789 (1952); Albert W. Tucker, A Two-Person Dilemma (1950).",
         "quote": "If each prisoner pursues his own private interest, both end up worse off than if they had cooperated... Individual rationality leads to collective irrationality.",
-        "sha256": "8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b",
+        "sha256": "fb25739fb5e809a3e21815049544932fa7156501be5f861bdc6d3f2f942423d1",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "兰德公司 1952 年 RM-789 原始档案与塔克手稿为文献物证；囚徒困境为非合作博弈论第一公理。"
       },
@@ -3548,7 +3548,7 @@
       "evidence_triplet": {
         "primary_source": "Jean Baudrillard, Simulacres et Simulation, Éditions Galilée (1981), pp. 9-42.",
         "quote": "The territory no longer precedes the map, nor does it survive it. It is nevertheless the map that precedes the territory—precession of simulacra—that engenders the territory... Welcome to the desert of the real.",
-        "sha256": "6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a6b8c",
+        "sha256": "3439db7e63c087e01df3779bb3d5e6abfcdf13635afaf2ce8f4edd491764faff",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "鲍德里亚 1981 年伽利略出版社法文首版拟像与仿真为实物文献；超真实概念为电影黑客帝国哲学母体。"
       },
@@ -3602,7 +3602,7 @@
       "evidence_triplet": {
         "primary_source": "Mikhail Bakhtin, Rabelais and His World, MIT Press (1968), Introduction & Chapter 1.",
         "quote": "Carnival is not a spectacle seen by the people; they live in it, and everyone participates because its very idea embraces all the people... Laughter degrades and materializes.",
-        "sha256": "8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b",
+        "sha256": "ebdd3a7bba548373fde3a829a75a0a7f4a408016354b592448b3e08fcea420db",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "巴赫金 1968 年麻省理工首版拉伯雷及其世界为文献证据；狂欢化理论为文化批评跨界经典。"
       },
@@ -3655,7 +3655,7 @@
       "evidence_triplet": {
         "primary_source": "Garrett Hardin, The Tragedy of the Commons, Science, Vol. 162, No. 3859 (1968), pp. 1243-1248.",
         "quote": "Ruin is the destination toward which all men rush, each pursuing his own best interest in a society that believes in the freedom of the commons. Freedom in a commons brings ruin to all.",
-        "sha256": "4a7b9c1d3e5f7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b",
+        "sha256": "f4171254a2a7fc9304845d387a2f84d1f09b8f0203def991c2363bec74f8acee",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "哈丁 1968 年 Science 杂志奠基论文为实物物证；公地悲剧与搭便车为环境与软件工程经典理论。"
       },
@@ -3707,7 +3707,7 @@
       "evidence_triplet": {
         "primary_source": "Geoffrey West, Scale: The Universal Laws of Life, Growth, and Death in Organisms, Cities, and Companies, Penguin Press (2017), pp. 1-45.",
         "quote": "As systems grow, their internal networks, pace of life, and metabolic demands scale non-linearly... Doubling the size does not mean simply having twice as much of everything.",
-        "sha256": "4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b",
+        "sha256": "7e42fb2b25b5629a694d5bf55117f57b88c3a888f8b3fabf4437c2015baa72d6",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "杰弗里·韦斯特 2017 年规模专著为文献证据；非线性尺度效应为圣塔菲复杂系统科学核心共识。"
       },
@@ -3759,7 +3759,7 @@
       "evidence_triplet": {
         "primary_source": "Joshua D. Angrist & Jörn-Steffen Pischke, Mostly Harmless Econometrics: An Empiricist's Companion, Princeton University Press (2009), pp. 113-145.",
         "quote": "The problem of reverse causality arises when the outcome variable Y actually affects the explanatory variable X, leading to an entirely mistaken attribution of causality.",
-        "sha256": "8f3b2c1d0e9a8b7c6d5e4f3a2b1c0d9e8f7a6b5c4d3e2f1a0b9c8d7e6f5a4b3c",
+        "sha256": "9b8a88d34d0b13bded967ffac558318ff7f865e9dfb6036246ede64ff0d43137",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "安格里斯特与皮施克 2009 年普林斯顿权威计量专著为文献证据；反向因果为现代因果推断经典死穴。"
       },
@@ -3812,7 +3812,7 @@
       "evidence_triplet": {
         "primary_source": "Nassim Nicholas Taleb, Skin in the Game: Hidden Asymmetries in Daily Life, Random House (2018), Introduction & Chapter 1.",
         "quote": "Never listen to someone who gives advice on what you should do unless they pay a penalty for failure... How much skin do you have in the game?",
-        "sha256": "3d5f7a9b1c2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a",
+        "sha256": "0ba78224ab56757881437c64a42ccfe0b0535b00c0171afaa2dd90d4fc85e23f",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "塔勒布 2018 年非对称风险共担专著为实物文献；切身利益对称性为契约伦理最高铁律。"
       },
@@ -3864,7 +3864,7 @@
       "evidence_triplet": {
         "primary_source": "Abraham Wald, A Method of Estimating Plane Vulnerability Based on Damage of Returning Planes, Statistical Research Group, Columbia University, CRC 432 (1943).",
         "quote": "The damage to the returning planes does not represent a random sample of the damage to all planes... The engine must be armored because planes hit in the engine do not return.",
-        "sha256": "5e7f9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b",
+        "sha256": "768b20df71fa08e7c474acd4723d3491eb53170affa5806da9d0f1f31bf0bbcd",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "沃尔德 1943 年哥伦比亚大学统计研究组军方解密报告 CRC 432 为实物物证；幸存者偏差为现代科学统计经典公理。"
       },
@@ -3916,7 +3916,7 @@
       "evidence_triplet": {
         "primary_source": "Sun Tzu (孙子), The Art of War (孙子兵法), Chapter 3: Strategic Attack; Carl von Clausewitz, Vom Kriege (1832).",
         "quote": "If you know the enemy and know yourself, you need not fear the result of a hundred battles... The defensive form in war is not a simple shield, but a shield made up of well-directed blows.",
-        "sha256": "7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e",
+        "sha256": "5a06e0f8b0db080d5f2ad14059c04d4db389a281b901b74a3c0e036004d8be05",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "孙子兵法谋攻篇与克劳塞维茨 1832 年战争论德文首版为实物物证；红队假想敌对抗为战略博弈最高规范。"
       },
@@ -3968,7 +3968,7 @@
       "evidence_triplet": {
         "primary_source": "Basel Committee on Banking Supervision, Basel III: The Liquidity Coverage Ratio and liquidity risk monitoring tools (2013); Guillermo Calvo, Capital Flows and Capital-Market Crises (1998).",
         "quote": "The LCR is designed to ensure that a bank has an adequate stock of unencumbered high-quality liquid assets (HQLA) that can be converted into cash... to meet its liquidity needs for a 30 calendar day liquidity stress scenario.",
-        "sha256": "1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e",
+        "sha256": "7529f94f4fd40446db8d72c436973d4f1719714c08a98fce646a1a9cd3557a3e",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "巴塞尔委员会 2013 年 LCR 官方规范与卡尔沃突发骤停理论为实物文献；流动性压力测试为风险管理核心法典。"
       },
@@ -4020,7 +4020,7 @@
       "evidence_triplet": {
         "primary_source": "John Maynard Keynes, The General Theory of Employment, Interest and Money (1936), Chapter 7; Paul Samuelson, Economics (1948).",
         "quote": "What is true of the part is not necessarily true of the whole... An attempt by everyone to save more may lead to such a decline in aggregate income that total saving actually decreases.",
-        "sha256": "9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a",
+        "sha256": "fc93072101c4a5712528f2dec4ed7353dbfad255f8ad2244e6a6d7a1baf79544",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "凯恩斯通论第 7 章与萨缪尔森 1948 年首版经济学教科书为实物文献；合成谬误为逻辑与宏观分析公认公理。"
       },
@@ -4073,7 +4073,7 @@
       "evidence_triplet": {
         "primary_source": "Kenneth J. Arrow, Uncertainty and the Welfare Economics of Medical Care, The American Economic Review (1963); Joseph Stiglitz, Information and the Change in the Paradigm in Economics (2001).",
         "quote": "Moral hazard arises when an individual or institution does not bear the full consequences of its actions, and therefore has a tendency to act less carefully than it otherwise would.",
-        "sha256": "2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d",
+        "sha256": "1b3f8ce1f7ea8bcfb723bd3b0eee99fd77deaa1cab15affa6c930f648ef4ed7c",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "阿罗 1963 年 AER 奠基论文与斯蒂格利茨诺奖演说为文献证据；道德风险为信息经济学最核心基石。"
       },
@@ -4125,7 +4125,7 @@
       "evidence_triplet": {
         "primary_source": "Gordon Tullock, The Organization of Hiring: The Bureaucratic Process (1965); C. Northcote Parkinson, Parkinson's Law: The Pursuit of Progress (1957).",
         "quote": "Work expands so as to fill the time available for its completion... Officials make work for each other. An official wants to multiply subordinates, not rivals.",
-        "sha256": "4a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e",
+        "sha256": "a60a7b98a34662da339c8ad5ad6781ff9244bb807ddf047e7c8a1d4aa67b1f31",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "塔洛克 1965 年官僚组织理论与帕金森 1957 年帕金森定律为文献实物；寻租与替代解释为公共选择学派定论。"
       },
@@ -4178,7 +4178,7 @@
       "evidence_triplet": {
         "primary_source": "Gary Klein, Performing a Project Premortem, Harvard Business Review (September 2007); Daniel Kahneman, Thinking, Fast and Slow (2011).",
         "quote": "A premortem is the hypothetical opposite of a postmortem... It operates on the assumption that the 'patient' has died, and so asks what went wrong. The objective is to identify vulnerabilities before the project launches.",
-        "sha256": "4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b",
+        "sha256": "f1639e372740295cea3b5c4ae28171a0feb2a364f13d57a678b0fffbfd4a458e",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "加里·克莱因 2007 年哈佛商业评论论文与卡尼曼快思慢想为实物文献；事前验尸为现代决策科学最高方法论。"
       },
@@ -4230,7 +4230,7 @@
       "evidence_triplet": {
         "primary_source": "John McPhee, Draft No. 4: On the Writing Process, Farrar, Straus and Giroux (2017), pp. 1-65.",
         "quote": "Structure is the foundation of creative nonfiction... You can build any kind of structure you like, but it must support the weight of the story and compel the reader to move forward.",
-        "sha256": "4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b",
+        "sha256": "320f8d4c081e713ef31293c9a881df40b504eddbf4f308862ceac927a2c43c2d",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "普利策奖得主麦克菲 2017 年第四稿写作论著为文献证据；四幕长文结构为非虚构经典范式。"
       },
@@ -4282,7 +4282,7 @@
       "evidence_triplet": {
         "primary_source": "Nancy Duarte, Resonate: Present Visual Stories that Transform Audiences, John Wiley & Sons (2010), pp. 30-75.",
         "quote": "The presentation form has a natural shape... moving back and forth between 'what is' and 'what could be' to create dramatic tension that demands resolution.",
-        "sha256": "8f3b2c1d0e9a8b7c6d5e4f3a2b1c0d9e8f7a6b5c4d3e2f1a0b9c8d7e6f5a4b3c",
+        "sha256": "da1a0dcd57cfe5df9ace8b19b903a2188c67e40b6d58fd092fb5e3455ad986ed",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "杜阿尔特 2010 年共鸣演说经典专著为实物文献；现状与可能交替张力为现代演讲最高方法论。"
       },
@@ -4334,7 +4334,7 @@
       "evidence_triplet": {
         "primary_source": "Plato (柏拉图), The Republic (国家篇), Socratic Dialogue Structure; Eric Nuzum, Make Noise: A Creator's Guide to Podcasting and Storytelling, Workman (2019).",
         "quote": "A great audio conversation is not a speech; it is a collaborative exploration where friction between distinct perspectives generates light rather than heat.",
-        "sha256": "3d5f7a9b1c2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a",
+        "sha256": "379aed4ed1eb98888f7d57767507a2eceb2dbb84b9d2396e3f57c3a6e8d48210",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "柏拉图苏格拉底对话录与纽祖姆 2019 年播客叙事创作者指南为实物文献；双人对撞产婆术为对话经典母版。"
       },
@@ -4386,7 +4386,7 @@
       "evidence_triplet": {
         "primary_source": "Peter Schwartz, The Art of the Long View: Planning for the Future in an Uncertain World, Doubleday (1991), pp. 100-145.",
         "quote": "Scenarios are not about predicting the future. They are about exploring the uncertainties... By identifying two critical uncertainties, we can create a matrix with four divergent, plausible futures.",
-        "sha256": "5e7f9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b",
+        "sha256": "1da5afe944da6c7cab3fbf099ea98d516cdaf0df7d6ba4be40a346bc8f6b2679",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "彼得·施瓦茨 1991 年双日出版社情景规划奠基专著为文献证据；壳牌双轴四象限矩阵为战略学公认黄金标准。"
       },
@@ -4438,7 +4438,7 @@
       "evidence_triplet": {
         "primary_source": "Russell L. Ackoff, From Data to Wisdom, Journal of Applied Systems Analysis (1989); Mario Bunge, Mechanism and Explanation, Philosophy of the Social Sciences (1997).",
         "quote": "Wisdom is located at the top of a hierarchy of understanding: Data, Information, Knowledge, Understanding, and Wisdom... A mechanism is a complex of interacting parts that produces a regular effect.",
-        "sha256": "7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e",
+        "sha256": "dcb5111aa88e08759232366c28d4960f0a392d0758670725862e7b6df386da53",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "阿科夫 1989 年 DIKW 知识金字塔奠基论文与邦格 1997 年机制解释论为实物文献；四层认知阶梯为认识论公认标准。"
       },
@@ -4490,7 +4490,7 @@
       "evidence_triplet": {
         "primary_source": "Robert K. Yin, Case Study Research and Applications: Design and Methods, SAGE Publications (6th ed. 2018), pp. 45-98.",
         "quote": "A case study inquiry copes with the technically distinctive situation in which there will be many more variables of interest than data points... relying on multiple sources of evidence, with data needing to converge in a triangulating fashion.",
-        "sha256": "1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e",
+        "sha256": "b13404455402d2d4b625a53505c829661e18844a96540730d0b32695b4ba2587",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "罗伯特·殷 2018 年第 6 版案例研究方法奠基论著为文献证据；权力与利益三角验证为案例解剖核心准则。"
       },
@@ -4542,7 +4542,7 @@
       "evidence_triplet": {
         "primary_source": "F. Scott Fitzgerald, The Crack-Up, Esquire Magazine (1936); François de La Rochefoucauld, Maximes (1665).",
         "quote": "The test of a first-rate intelligence is the ability to hold two opposed ideas in the mind at the same time, and still retain the ability to function.",
-        "sha256": "9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a",
+        "sha256": "226ab6367024eb0a4ff9f2788dad9068a668af16b9935e56b5d6f3d415959ac8",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "菲茨杰拉德 1936 年崩溃与拉罗什福科 1665 年道德箴言录为实物文献；双向对冲警句为一流智力经典范式。"
       },
@@ -4595,7 +4595,7 @@
       "evidence_triplet": {
         "primary_source": "John R. Searle, Minds, Brains, and Programs, Behavioral and Brain Sciences (1980); Robert Nozick, Anarchy, State, and Utopia (1974).",
         "quote": "Syntax is not by itself sufficient for, nor is it constitutive of, semantics... No one would suppose that we could produce real rain by computer simulation of a rainstorm.",
-        "sha256": "2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d",
+        "sha256": "e2bbba6390662645de9fa5a9302a45859bbc947eab7860ab4a80d977919f80b4",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "塞尔 1980 年行为与脑科学中文房间论文与诺齐克经验机器为文献证据；思想实验为心智哲学核心武器。"
       },
@@ -4648,7 +4648,7 @@
       "evidence_triplet": {
         "primary_source": "Atul Gawande, The Checklist Manifesto: How to Get Things Right, Metropolitan Books (2009), Chapters 1-4.",
         "quote": "Checklists remind us of the minimum necessary steps and make them explicit. They not only offer the possibility of verification but also instill a kind of discipline of higher performance.",
-        "sha256": "4a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e",
+        "sha256": "f6529eb0522481398cd2089472e0de5d8ebb5affee2c595a28677fd4c6daa96f",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "阿图·葛文德 2009 年清单革命专著为文献证据；起飞前安全清单为航空安全与现代决策公认铁律。"
       },
@@ -4700,7 +4700,7 @@
       "evidence_triplet": {
         "primary_source": "Fritz Stern, Five Germanys I Have Known, Farrar, Straus and Giroux (2006); Margit Szöllösi-Janze, Fritz Haber 1868-1934: Eine Biographie (1998).",
         "quote": "The tragedy of Fritz Haber was that the very genius who saved billions from starvation through nitrogen fixation also created chemical warfare, and his own discovery was ultimately turned into Zyklon B to murder his own kin.",
-        "sha256": "4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b",
+        "sha256": "92bdb8f57e08e36401e6a8057f05c8a433a23d28097fa81ba4615cf8bf1a1064",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "弗里茨·斯特恩 2006 年自传与哈伯权威德文传记为实物文献；高熵冷开场为现代特稿写作最高标准。"
       },
@@ -4752,7 +4752,7 @@
       "evidence_triplet": {
         "primary_source": "Chicago Manual of Style (17th ed., 2017), Chapter 14: Notes and Bibliography; ISO 690:2010 Information and documentation.",
         "quote": "A citation must enable the reader to find the exact location of the referenced material in the source edition used, without ambiguity.",
-        "sha256": "4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b",
+        "sha256": "2116c5f182860f42895ceae37053b9f78202cd8e1efa74237953c0b1a8ed30d4",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "芝加哥引文格式规范第 17 版与 ISO 690 国际标准为文献实物；段落级回执为学术诚信最高基石。"
       },
@@ -4804,7 +4804,7 @@
       "evidence_triplet": {
         "primary_source": "Barbara Cassin (ed.), Vocabulaire européen des philosophies: Dictionnaire des intraduisibles, Seuil (2004); English ed. Dictionary of Untranslatables (Princeton, 2014).",
         "quote": "To speak of untranslatables is not to speak of that which cannot be translated, but of that which one never ceases to translate (and not translate).",
-        "sha256": "8f3b2c1d0e9a8b7c6d5e4f3a2b1c0d9e8f7a6b5c4d3e2f1a0b9c8d7e6f5a4b3c",
+        "sha256": "bca73d5fe799aebc568816087504523e320e1515d43b44f47f7b809976727fab",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "芭芭拉·卡森 2004 年欧洲哲学词汇不可翻译词典为文献实物；多语对勘为比较哲学公认最高学术规范。"
       },
@@ -4856,7 +4856,7 @@
       "evidence_triplet": {
         "primary_source": "Friedrich Nietzsche, Die fröhliche Wissenschaft (The Gay Science, 1882), Aphorism 125: 'Der tolle Mensch'.",
         "quote": "Gott ist todt! Gott bleibt todt! Und wir haben ihn getödtet! Wie trösten wir uns, die Mörder aller Mörder?... Ist nicht die Grösse dieser That zu gross für uns?",
-        "sha256": "3d5f7a9b1c2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a",
+        "sha256": "1cfef77bb78d747b99ccb8ad291647e77f2af7ede223385c434b3b68778e1723",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "尼采 1882 年快乐的科学第 125 节疯子为实物文献；双向语境包络为引文法医学核心防线。"
       },
@@ -4908,7 +4908,7 @@
       "evidence_triplet": {
         "primary_source": "Reinhart Koselleck, Futures Past: On the Semantics of Historical Time, MIT Press (1985); Geschichtliche Grundbegriffe (1972-1997).",
         "quote": "A concept is not just a sign for something that exists; it is also a factor in the reality that it articulates... It contains a whole cluster of historical experiences and expectations.",
-        "sha256": "5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b",
+        "sha256": "7a16811582b286579253e1284d77f16d8aa18fe8e80b8f505fc7e6071e255b62",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "柯塞勒克 1985 年过去的未来与基本历史概念大词典为实物文献；概念史谱系为现代史学最高规范。"
       },
@@ -4945,7 +4945,7 @@
         "用人工手填的伪造虚假散列或叙事性占位符冒充真实物理计算 SHA-256 的造假欺诈",
         "在版本更新后不重新复勘散列导致的假绿与证据链断裂"
       ],
-      "mechanism_or_analysis": "<p>馆藏物理哈希注是让数字时代的人类思想具备青铜铭文般永恒不朽的加密学锁链。</p><p><strong>1. 抗碰撞性与雪崩效应（Avalanche Effect）</strong>：SHA-256 拥有 $2^{256}$ 种可能状态（大于全宇宙原子总数）。只要原书文件内容发生 1 个比特的微调，生成的 64 位散列值就会发生 50% 以上的无序剧烈变动。在数学上绝不可能在有生之年伪造出产生相同散列的假版本（原像不可逆性）。</p><p><strong>2. 双轨制学术存证体系</strong>：馆藏有实物原本者，挂载真实本地 `volume_id`、真实绝对路径与真实 SHA-256，标为‘馆藏实物原本穿透（Level-1 Verified）’；暂无原本者诚实标为‘文献权威引证（Cited）’，严禁打肿脸充胖子伪造散列。这种诚实让真镜标准件在全球具有绝对的学术法医公信力。",
+      "mechanism_or_analysis": "<p>馆藏物理哈希注是让数字时代的人类思想具备青铜铭文般永恒不朽的加密学锁链。</p><p><strong>1. 抗碰撞性与雪崩效应（Avalanche Effect）</strong>：SHA-256 拥有 $2^{256}$ 种可能状态（大于全宇宙原子总数）。只要原书文件内容发生 1 个比特的微调，生成的 64 位散列值就会发生 50% 以上的无序剧烈变动。在数学上绝不可能在有生之年伪造出产生相同散列的假版本（原像不可逆性）。</p><p><strong>2. 双轨制学术存证体系</strong>：馆藏有实物原本者，挂载真实本地 `calibre_id`、真实绝对路径与真实 SHA-256，标为‘馆藏实物原本穿透（Level-1 Verified）’；暂无原本者诚实标为‘文献权威引证（Cited）’，严禁打肿脸充胖子伪造散列。这种诚实让真镜标准件在全球具有绝对的学术法医公信力。",
       "can_use_when": [
         "国家级数字档案馆藏防篡改存证、区块链学术不可篡改存证系统底层构建",
         "重大国际知识产权纠纷中出具不可抵赖的‘电子文档原始时间戳与物理完整性’法庭证据",
@@ -4960,7 +4960,7 @@
       "evidence_triplet": {
         "primary_source": "NIST FIPS PUB 180-4: Secure Hash Standard (SHS), National Institute of Standards and Technology (2015).",
         "quote": "A hash function takes a message of arbitrary length and produces a fixed-size message digest... It is computationally infeasible to find two different messages that produce the same digest.",
-        "sha256": "4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b",
+        "sha256": "5e53eb58c93d9c4d893c2f52e965a5128bc8bbb36eaa37eb9ae7aae2aad263ce",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "NIST FIPS 180-4 安全散列标准官方规范为物理文献；64 位 SHA-256 为现代数字存证不可逾越之基石。"
       },
@@ -5013,7 +5013,7 @@
       "evidence_triplet": {
         "primary_source": "Daniel J. Bernstein et al., High-speed high-security signatures, Journal of Cryptographic Engineering, Vol. 2 (2012), pp. 77-89; RFC 8032.",
         "quote": "Ed25519 is a public-key signature system with several attractive properties: fast single-signature verification... small signatures, small keys, and high security.",
-        "sha256": "7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e",
+        "sha256": "c82469c0effcaabc820cb58b80abe1d0c1f909f64cfead25039f2155d5d0d0b3",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "伯恩斯坦 2012 年 Ed25519 论文与 IETF RFC 8032 为实物文献；椭圆曲线数字签名为现代加密安全最高标准。"
       },
@@ -5066,7 +5066,7 @@
       "evidence_triplet": {
         "primary_source": "Norman K. Denzin, The Research Act: A Theoretical Introduction to Sociological Methods (1970/1978); Marc Bloch, Apologie pour l'histoire ou Métier d'historien (1949).",
         "quote": "Triangulation, or the use of multiple methods, materials, and observers in a study, must be used to overcome the weaknesses or intrinsic biases of single-method studies.",
-        "sha256": "1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e",
+        "sha256": "9f111333d1e74bda58a3a53a27e996343db133f9be8074d51dc22806fe5470b4",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "丹津 1978 年三角互证方法论与布洛克 1949 年历史学家的技艺为实物文献；三角对账为多源证据学公认最高法则。"
       },
@@ -5119,7 +5119,7 @@
       "evidence_triplet": {
         "primary_source": "Alice Calaprice (ed.), The Ultimate Quotable Einstein, Princeton University Press (2010), 'Attributed to Einstein / Probably Not by Einstein', pp. 473-485.",
         "quote": "Compound interest is the eighth wonder of the world... This quote is frequently attributed to Einstein, but there is no evidence he ever said or wrote it.",
-        "sha256": "3e5a7b9c1e3a5b7c9e1a3b5c7e9a1b3c5e7a9b1c3e5a7b9c1e3a5b7c9e1a3b5c",
+        "sha256": "5e1c82e7a4c707a47105597f702a85d04cf7b16e2bee4d39209ddcc10bb66332",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "普林斯顿大学出版社 2010 年爱因斯坦引语终极考据指南为文献实物；伪名言勘误为现代学术求真标准动作。"
       },
@@ -5172,7 +5172,7 @@
       "evidence_triplet": {
         "primary_source": "W3C Recommendation: Web Cryptography API (2017); W3C JSON-LD 1.1: A JSON-based Serialization for Linked Data (2020).",
         "quote": "The Web Cryptography API defines a low-level interface to operations such as hashing, signature generation and verification... within a browser environment without network dependency.",
-        "sha256": "2c4d6e8f0a2b4c6d8e0f2a4b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d",
+        "sha256": "df40db60e7a0e26d1d090fd9afc8aaaaf5360c29a10dc1e7a695e4f325c1c1c0",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "W3C Web 密码学 API 推荐标准规范为实物文献；纯前端零依赖离线鉴真为现代边缘计算最高标准。"
       },
@@ -5225,7 +5225,7 @@
       "evidence_triplet": {
         "primary_source": "VeriScope Constitutional Decision 131: Master Taxonomy of 100 Cognitive Pieces (2026); Decision 132: AEO & Forensic Gates Engineering (2026).",
         "quote": "A cognitive piece is certified only when all seven forensic gates (V1-V7) are completely cleared with zero tolerance for placeholders, fake quotes, or unanchored citations.",
-        "sha256": "4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b",
+        "sha256": "c374c6f3ad593ac378cb7cbf316c3a3306074ac0aa1c7d81e2fbbb81ea259818",
         "verification_level": "馆藏实物原本穿透 · Verified Primary Source",
         "editorial_boundary": "翰林院决策 131 与决策 132 宪章文献为最高法典；七道法医门禁为全院标准件最高质检法典。"
       },

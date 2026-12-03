@@ -1,6 +1,6 @@
 {
   "name": "veriscope-mcp",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "mcpName": "io.github.simonxk/veriscope-mcp",
   "description": "MCP 2.0 Cryptographic Bibliographic Index, Epistemic Compiler & Session Replay Engine for AI Agents",
   "main": "bin/index.js",

@@ -12,15 +12,15 @@ const https = require('https');
 const http = require('http');
 const crypto = require('crypto');
 
-const SERVER_VERSION = '2.1.0';
+const SERVER_VERSION = '2.2.0';
 const VERISCOPE_PUBLIC_KEY_HEX = 'be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93';
 const DEFAULT_GATEWAY_URL = process.env.VERISCOPE_GATEWAY_URL || 'https://api.veriscope.cc/v1/mcp';
 const API_KEY = (process.env.VERISCOPE_API_KEY || '').trim();
 const MAX_COMPILE_HANDLES = 50;
 const SERVER_INSTRUCTIONS =
   'VeriScope is a primary-source academic grounding, cross-civilizational comparative analysis, ' +
-  'and citation-verification server covering 24 disciplines (100,152 structured treatises, ' +
-  '937,083 dual-track bibliographies, and 216,155 physical canon editions with 256-bit SHA-256 hashes). ' +
+  'and citation-verification server covering 24 disciplines (101,074 structured treatises, ' +
+  '943,097 dual-track bibliographies, and 218,890 physical canon editions with 256-bit SHA-256 hashes). ' +
   'Use VeriScope tools when drafting long-form essays, book reviews, literature reviews, or comparative ' +
   'policy and philosophical analyses; when comparing rival schools across civilizations to avoid generic ' +
   'both-sides hedging; when verifying whether a quotation or attribution is authentic; or when compiling ' +
@@ -1737,9 +1737,9 @@ function readResource(uri) {
       sandbox_count: sandboxConcepts.length,
       catalog_baseline: {
         disciplines: 24,
-        entries: 100152,
-        bibliographies: 937083,
-        physical_canons: 216155
+        entries: 101074,
+        bibliographies: 943097,
+        physical_canons: 218890
       }
     };
   } else if (target === 'veriscope://disciplines/catalog') {

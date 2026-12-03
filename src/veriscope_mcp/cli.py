@@ -3,7 +3,7 @@
 import os
 import sys
 import json
-from .server import VeriScopeMCPServer, SERVER_INSTRUCTIONS
+from .server import VeriScopeMCPServer, SERVER_INSTRUCTIONS, SERVER_VERSION
 
 
 def _error_resp(req_id, code: int, message: str):
@@ -72,7 +72,7 @@ def main():
                     },
                     "serverInfo": {
                         "name": "veriscope",
-                        "version": "2.1.0",
+                        "version": SERVER_VERSION,
                     },
                 },
             }
