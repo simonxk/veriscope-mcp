@@ -12,7 +12,7 @@ const https = require('https');
 const http = require('http');
 const crypto = require('crypto');
 
-const SERVER_VERSION = '2.3.0';
+const SERVER_VERSION = '3.0.0';
 const VERISCOPE_PUBLIC_KEY_HEX = 'be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93';
 const DEFAULT_GATEWAY_URL = process.env.VERISCOPE_GATEWAY_URL || 'https://api.veriscope.cc/v1/mcp';
 const API_KEY = (process.env.VERISCOPE_API_KEY || '').trim();

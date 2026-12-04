@@ -1,14 +1,20 @@
-# VeriScope MCP Server (`veriscope-mcp`) · v2.3.0
+# VeriScope MCP Server (`veriscope-mcp`) · v3.0.0
 
-> **VeriScope** is an **MCP 2.0** Cryptographic Bibliographic Index, Epistemic Compiler, **0-Token Concept Fidelity Comparator**, and **Humanities `Audit.lean` (3-Tier OWRV)** Engine for AI Agents across **24 disciplines (all 24/24 >= 2,500) / 101,074 canonical treatises / 943,097 dual-track bibliographies / 218,890 physical canon editions (`67,095` indexed files, `50,817` unique 256-bit SHA-256 hashes)**. It anchors AI reasoning in **exact chapter coordinates**, **fair-use verbatim excerpts (<=300 chars)**, **256-bit SHA-256 (64 hex chars)** edition hashes, and **Cognitive SSL v2.0 Ed25519 digital receipts (`vsk_sig`)**.
+> **VeriScope v3.0.0** completes the **Lean-Inspired Humanities Epistemic Compiler** architecture: a Cryptographic Bibliographic Index, Epistemic Compiler, **0-Token Concept Fidelity Comparator**, **Humanities `Audit.lean` (3-Tier OWRV)**, and **Self-Contained Offline Proof Bundle (`.veriproof.json`) + Zero-Dependency `veriscope-verify` CLI** across **24 disciplines (all 24/24 >= 2,500) / 101,074 canonical treatises / 943,097 dual-track bibliographies / 218,890 physical canon editions (`67,095` indexed files, `50,817` unique 256-bit SHA-256 hashes, `1,728` sanitized `TW_RARE` rare editions)**. It anchors AI reasoning in **exact chapter coordinates**, **fair-use verbatim excerpts (<=300 chars)**, **256-bit SHA-256 (64 hex chars)** edition hashes, and **RFC 8785 JCS + Ed25519 digital proofs (`vsk_sig`)**.
 
-## Instant Zero-CLI Quick Start (Remote MCP & Web)
+## Instant Zero-CLI Quick Start (Remote MCP, Offline Verifier & Web)
 
 Connect Claude or ChatGPT in 30 seconds — **no terminal, no Node.js, no JSON editing, no API key required**:
 
 - **Remote MCP Endpoint (Streamable HTTP)**: `https://veriscope.cc/mcp` (default **Frontdoor 3-tool surface**: `veriscope_research`, `veriscope_verify_citation`, `veriscope_compile_doc`; pass `?surface=full` or run locally via `npx -y veriscope-mcp` for the full **12-tool** matrix)
+- **Zero-Dependency Offline Proof Verifier (`veriscope-verify`)**: Verify any `.veriproof.json` (`veriproof/3.0`) completely offline with pinned official VeriScope root key protection:
+  ```bash
+  npx -y -p veriscope-mcp@3.0.0 veriscope-verify examples/sample_e01.veriproof.json --json
+  ```
+  Unified exit codes: **`0`** `VERIFIED_PASS` · **`1`** `CRYPTO_OR_INTEGRITY_FAIL` (tampered doc/canon/manifest/replay or Sec11 leak) · **`2`** `POLICY_THRESHOLD_FAIL` (`--min-coverage` / `--fail-on-drift`) · **`3`** `UNTRUSTED_KEY_FAIL` (`UNPINNED_SELF_SIGNED_KEY` anti-spoofing block).
 - **One-Click Setup Guides**: [Connect Claude](https://veriscope.cc/connect/claude) · [Connect ChatGPT](https://veriscope.cc/connect/chatgpt)
 - **No-Login Web Citation Checker**: Paste any draft or quote at [`https://veriscope.cc/verify`](https://veriscope.cc/verify) for instant Green / Yellow / Red primary-source verification with shareable [`/v/*`](https://veriscope.cc/v/showcase-001) receipts
+- **Zero-Leakage Benchmarks & Offline Proof Telemetry**: `v3.0.0` layers the pure 0-Token offline cryptographic trust container directly atop the unchanged `v2.3.0` cognitive kernel (**Full-20 `20:0:0`**, `dPT +11.67`, `0 VETO`, `0 SEL` with single-item `E-06 -4.50` disclosed; **OOD-3 `3:0:0`**, `92.00` total; [interactive report](https://veriscope.cc/benchmark/madhyamaka-eval-v2-3.html)). Across **23/23** real wild Full-20 + OOD-3 essays: **100% dual-runtime Exit Code `0`**, mean bundle generation **`17.54 ms`**, Python offline verification **`12.49 ms`**, Node.js offline verification **`3.17 ms`**.
 - **Writer Add-Ons**: Ready-to-upload Claude Skill ([`skills/veriscope-grounded-writing-skill-v0.1.zip`](skills/veriscope-grounded-writing-skill-v0.1.zip)) & Custom Instruction Prompts Pack ([`integrations/writing-prompts-pack.md`](integrations/writing-prompts-pack.md))
 
 [![MCP Standard](https://img.shields.io/badge/MCP-2.0.0-blue.svg)](https://modelcontextprotocol.io)
@@ -81,9 +87,9 @@ General-purpose LLMs suffer from **"spineless hedging"** (*"both sides have meri
 
 ---
 
-## MCP 2.0 Protocol Surface (Aligned with `glama.json` v2.3.0)
+## MCP 2.0 Protocol Surface (Aligned with `glama.json` v3.0.0)
 
-VeriScope v2.3.0 exposes **12 Full-Surface Tools** (keeping the Remote MCP default frontdoor strictly at **3 tools**), **5 `veriscope://` Resources**, and **3 Thinking Prompts**.
+VeriScope v3.0.0 exposes **12 Full-Surface Tools** (keeping the Remote MCP default frontdoor strictly at **3 tools**), **5 `veriscope://` Resources**, **3 Thinking Prompts**, and the zero-dependency offline verifier CLI **`veriscope-verify`**.
 
 ### 1. The 12-Tool Full-Surface Matrix
 

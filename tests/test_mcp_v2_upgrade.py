@@ -23,7 +23,7 @@ class TestMCPV2Upgrade(unittest.TestCase):
         cls.server = VeriScopeMCPServer()
 
     def test_01_ten_tools_and_annotations(self):
-        self.assertEqual(SERVER_VERSION, "2.3.0")
+        self.assertEqual(SERVER_VERSION, "3.0.0")
         tools = self.server.list_tools()
         self.assertEqual(len(tools), 12)
         for t in tools:
@@ -98,7 +98,7 @@ class TestMCPV2Upgrade(unittest.TestCase):
             proc.stdin.flush()
 
             r1 = json.loads(proc.stdout.readline())
-            self.assertEqual(r1["result"]["serverInfo"]["version"], "2.3.0")
+            self.assertEqual(r1["result"]["serverInfo"]["version"], "3.0.0")
             self.assertIn("resources", r1["result"]["capabilities"])
             r2 = json.loads(proc.stdout.readline())
             self.assertEqual(r2["error"]["code"], -32002)

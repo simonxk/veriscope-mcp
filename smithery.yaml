@@ -1,7 +1,7 @@
 # Smithery.ai configuration for VeriScope MCP Server
 name: "veriscope-mcp"
-description: "MCP 2.0 Cryptographic Bibliographic Index, Epistemic Compiler & Session Replay Engine for AI Agents"
-version: "2.3.0"
+description: "Lean-inspired Humanities Epistemic Compiler, Cryptographic Bibliographic Index & Offline Proof Verifier for AI Agents"
+version: "3.0.0"
 runtime: "node"
 command: "npx"
 args:

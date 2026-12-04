@@ -1,18 +1,20 @@
 {
   "name": "veriscope-mcp",
-  "version": "2.3.0",
+  "version": "3.0.0",
   "mcpName": "io.github.simonxk/veriscope-mcp",
-  "description": "MCP 2.0 Cryptographic Bibliographic Index, Epistemic Compiler & Session Replay Engine for AI Agents",
+  "description": "Lean-inspired Humanities Epistemic Compiler, Cryptographic Bibliographic Index & Zero-Dependency Offline Verifier (.veriproof.json) for AI Agents",
   "main": "bin/index.js",
   "bin": {
-    "veriscope-mcp": "bin/index.js",
-    "veriscope-mcp-server": "bin/index.js"
+    "veriscope-mcp": "./bin/index.js",
+    "veriscope-mcp-server": "./bin/index.js",
+    "veriscope-verify": "./bin/veriscope-verify.js"
   },
   "scripts": {
-    "test": "node test/test_security_audit.js && node test/test_citation_audit.js && node test/test_mcp_v2_upgrade.js"
+    "test": "node test/test_security_audit.js && node test/test_citation_audit.js && node test/test_mcp_v2_upgrade.js && node test/test_veriscope_verify_cli.js"
   },
   "files": [
     "bin",
+    "examples",
     "golden_sandbox_50.json",
     "showcase",
     "skills",

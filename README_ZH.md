@@ -1,12 +1,18 @@
-# 真镜 VeriScope MCP Server (`veriscope-mcp`) · v2.3.0
+# 真镜 VeriScope MCP Server (`veriscope-mcp`) · v3.0.0
 
-> **真镜（VeriScope）** 是面向 AI Agents、学者与高阶写作者的 **MCP 2.0 密码学文献索引、思想句柄编译器、0-Token 概念保真比对器与人文版 `Audit.lean`（三态 OWRV）引擎**。依托 **24 学科（24/24 全科 `>= 2,500`） / 101,074 篇权威专论 / 943,097 条双轨书目 / 218,890 部实物原本（`67,095` 物理入库文件、`50,817` 唯一 256-bit SHA-256 散列）**，通过**精确章节坐标**、**合理使用原文切片（<=300 字）**、**256 位 SHA-256（64 位十六进制）版本散列**与 **Cognitive SSL v2.0 Ed25519 防篡改签名凭证（`vsk_sig`）**，彻底消除大模型幻觉、黑话空话与“无骨骑墙”式平庸综述。
+> **真镜（VeriScope v3.0.0）** 正式合龙**类 Lean 人文认知编译器完整闭环**：集成 **MCP 2.0 密码学文献索引、思想句柄编译器、0-Token 概念保真比对器、人文版 `Audit.lean`（三态 OWRV）** 与 **自包含离网加密证明包（`.veriproof.json`）+ 钉死官方根公钥的零依赖离线验真器 `veriscope-verify` CLI**。依托 **24 学科（24/24 全科 `>= 2,500`） / 101,074 篇权威专论 / 943,097 条双轨书目 / 218,890 部实物原本（`67,095` 物理入库文件、`50,817` 唯一 256-bit SHA-256 散列、`1,728` 册 `TW_RARE` 脱敏善本）**，以 **RFC 8785 JCS + Ed25519 整包封签** 彻底消除大模型幻觉、黑话空话与“无骨骑墙”式平庸综述。
 
-## 零命令行 30 秒直连（Remote MCP ＆ 免登录网页验真）
+## 零命令行直连 ＆ 断网一键验真（Remote MCP / `veriscope-verify` / 网页验真）
 
-无需终端、无需安装 Node.js、无需改写 JSON 配置、免 API Key 即刻使用：
+无需改写复杂配置、免 API Key 即刻使用：
 
 - **Remote MCP 托管端点（Streamable HTTP）**：`https://veriscope.cc/mcp`（默认暴露**前门 3 工具**：`veriscope_research`、`veriscope_verify_citation`、`veriscope_compile_doc`；本地 `npx -y veriscope-mcp` 或 `?surface=full` 开放完整 **12 工具**矩阵）
+- **一键断网离线验真（`veriscope-verify` CLI，0 第三方依赖）**：对任意 `.veriproof.json`（`veriproof/3.0`）执行零数据库、零网络独立验签（内置钉死官方根公钥，严防自签假包欺骗）：
+  ```bash
+  npx -y -p veriscope-mcp@3.0.0 veriscope-verify examples/sample_e01.veriproof.json --json
+  ```
+  统一退出码契约：**`0`** 验真通过（`VERIFIED_PASS`） · **`1`** 完整性/签名/哈希链/原文篡改或 §11 泄露（`CRYPTO_OR_INTEGRITY_FAIL`） · **`2`** 策略门槛未达标（`--min-coverage` / `--fail-on-drift`） · **`3`** 未钉死自签假公钥拦截（`UNPINNED_SELF_SIGNED_KEY`）。
+- **零考题泄露实证与 23 篇野生往返耗时**：`v3.0.0` 在**不改动任何检索/棱镜/推理逻辑**的前提下叠加纯 0-Token 离线信任容器，100% 同源承接 Full-20（`20:0:0` / `dPT +11.67` / `0 VETO` / `0 SEL`，诚实披露 `E-06 -4.50`）与 OOD-3（`3:0:0` / `92.00`）双盲战绩（[评测报告](https://veriscope.cc/benchmark/madhyamaka-eval-v2-3.html)）。在 23 篇野生真实论文往返压测中达成 **23/23 双端 Exit Code `0`**，单包生成均值 **`17.54 ms`**、Python 离线验真均值 **`12.49 ms`**、Node.js 离线验真均值 **`3.17 ms`**。
 - **一键接入指南**：[Claude 网页/桌面端接入](https://veriscope.cc/connect/claude) · [ChatGPT 接入](https://veriscope.cc/connect/chatgpt)
 - **免登录粘贴验真台**：直接打开 [`https://veriscope.cc/verify`](https://veriscope.cc/verify) 粘贴草稿或名言，秒出绿/黄/红原典核验与可点击公开验证短链（[`/v/showcase-001`](https://veriscope.cc/v/showcase-001)）
 - **写作者工具包**：即装即用的 Claude Skill（[`skills/veriscope-grounded-writing-skill-v0.1.zip`](skills/veriscope-grounded-writing-skill-v0.1.zip)）与写作提示词包（[`integrations/writing-prompts-pack.md`](integrations/writing-prompts-pack.md)）
@@ -79,9 +85,9 @@
 
 ---
 
-## MCP 2.0 协议矩阵（与 `glama.json` v2.3.0 严格对齐）
+## MCP 2.0 协议矩阵（与 `glama.json` v3.0.0 严格对齐）
 
-真镜 v2.3.0 全面遵循 **MCP 2.0** 规范，在 `surface="full"` 提供 **12 大精锐工具**（远端默认 `surface="frontdoor"` 严格保持 **3 工具**不膨胀）、**5 项 `veriscope://` 资源原语**与 **3 套参数化 Prompts**。
+真镜 v3.0.0 全面遵循 **MCP 2.0** 规范，在 `surface="full"` 提供 **12 大精锐工具**（远端默认 `surface="frontdoor"` 严格保持 **3 工具**不膨胀）、**5 项 `veriscope://` 资源原语**、**3 套参数化 Prompts** 以及零依赖离线验真命令行 **`veriscope-verify`**。
 
 ### 1. 十二大精锐主权工具矩阵
 

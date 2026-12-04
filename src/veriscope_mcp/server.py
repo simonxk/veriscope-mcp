@@ -35,7 +35,7 @@ try:
 except ImportError:
     _HAS_ED25519 = False
 
-SERVER_VERSION = "2.3.0"
+SERVER_VERSION = "3.0.0"
 VERISCOPE_PUBLIC_KEY_HEX = "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93"
 DEFAULT_GATEWAY_URL = os.environ.get("VERISCOPE_GATEWAY_URL", "https://api.veriscope.cc/v1/mcp")
 MAX_COMPILE_HANDLES = 50

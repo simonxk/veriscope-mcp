@@ -1,0 +1,417 @@
+{
+  "schema_version": "veriproof/3.0",
+  "generated_at_utc": "2026-12-04T10:20:36Z",
+  "doc_sha256": "4031c608dd741f689cad0d2086c4adac560553f77d0244f4cdc670596f8cd713",
+  "session_id": "vsk_sess_eval_v2_E-01_run_20261204_124526",
+  "signing_key_id": "veriscope-ed25519-v2-2026",
+  "public_key_hex": "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
+  "owrv_verdict": {
+    "state": "VERIFIED_ALL_CANON",
+    "grounding_coverage_ratio": 1.0,
+    "verified_in_canon_count": 4,
+    "external_unattested_count": 0,
+    "distorted_drift_count": 0,
+    "hard_veto_count": 0,
+    "epistemic_boundary_note": "本文全部 4 项显式学术前提均已命中 VeriScope 规范库并通过 0-Token 保真核验（grounding_coverage_ratio = 1.0000，无未核验外部公理）。"
+  },
+  "verified_canons": [
+    {
+      "entry_id": "LIT-POET-01",
+      "headword_zh": "亚里士多德诗学摹仿行动与情节突转公理",
+      "discipline": "LIT-POET",
+      "bib_title": "Poetics",
+      "sha256_verified": true,
+      "canon_sha256": "88c2e1fdbc0ee73d4f60f5caa22a094e4e925dcf75f7319946cd2fb8e42304e2",
+      "virtual_canon_path": "/api/cyclopedia/canons/WORLD_CANON_400481",
+      "n3_attestation": {
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:LIT-POET-01:88c2e1fdbc0ee73d4f60f5caa22a094e4e925dcf75f7319946cd2fb8e42304e2:4031c608dd741f689cad0d2086c4adac560553f77d0244f4cdc670596f8cd713:de9ce05ebe22b2e3:2026-12-04T10:20:36Z",
+        "signature": "vsk_sig:8025b08d9b5fa1823ab17a6e0de13d7aebcf22e95dce012ce917a860d244b58df5bd3645716473a654a9ca5a3f73c767c78a1f7736a44458d90ddac621442f08",
+        "log_index": 1
+      }
+    },
+    {
+      "entry_id": "LIT-POET-01",
+      "headword_zh": "亚里士多德诗学摹仿行动与情节突转公理",
+      "discipline": "LIT-POET",
+      "bib_title": "Aristotle: Poetics",
+      "sha256_verified": true,
+      "canon_sha256": "1995a8f8a461ded9c4ccba6efec9a016d0a7f42e21456c6e6e683041a5c5232b",
+      "virtual_canon_path": "/api/cyclopedia/canons/WORLD_CANON_35788",
+      "n3_attestation": {
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:LIT-POET-01:1995a8f8a461ded9c4ccba6efec9a016d0a7f42e21456c6e6e683041a5c5232b:4031c608dd741f689cad0d2086c4adac560553f77d0244f4cdc670596f8cd713:861146971676e590:2026-12-04T10:20:36Z",
+        "signature": "vsk_sig:ca9d2944086db81fef4d14a58a0f83841726c924ca2154b93ecde589ed03a7f58d0f67d395fa366db85906845bd44a99461d1ba2cc0362cbe1daa62b6cd9420e",
+        "log_index": 0
+      }
+    },
+    {
+      "entry_id": "JHG-ARISTOTLE-POETICS",
+      "headword_zh": "亚里士多德《诗学》与悲剧行动整一性",
+      "discipline": "LIT-THEORY",
+      "bib_title": "诗学 (Poetics: Oxford World's Classics)",
+      "sha256_verified": true,
+      "canon_sha256": "ba69409da86df5fbcb4ccf4cc27411e36ae3c68631196d72e25d9184e88cc731",
+      "virtual_canon_path": "/api/cyclopedia/canons/WORLD_CANON_34170",
+      "n3_attestation": {
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:JHG-ARISTOTLE-POETICS:ba69409da86df5fbcb4ccf4cc27411e36ae3c68631196d72e25d9184e88cc731:4031c608dd741f689cad0d2086c4adac560553f77d0244f4cdc670596f8cd713:46ad60e82250561a:2026-12-04T10:20:36Z",
+        "signature": "vsk_sig:c95ae2833cc019899e5d899eac231e834a39b03a97c4a28d92f0b878476841e4b8ede2207ec389f3046a5e5088313b32f27488f8f9bf74183cbd70467b4d7f05",
+        "log_index": 0
+      }
+    },
+    {
+      "entry_id": "JHG-ARISTOTLE-POETICS",
+      "headword_zh": "亚里士多德《诗学》与悲剧行动整一性",
+      "discipline": "LIT-THEORY",
+      "bib_title": "Poetics",
+      "sha256_verified": true,
+      "canon_sha256": "88c2e1fdbc0ee73d4f60f5caa22a094e4e925dcf75f7319946cd2fb8e42304e2",
+      "virtual_canon_path": "/api/cyclopedia/canons/WORLD_CANON_400481",
+      "n3_attestation": {
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:JHG-ARISTOTLE-POETICS:88c2e1fdbc0ee73d4f60f5caa22a094e4e925dcf75f7319946cd2fb8e42304e2:4031c608dd741f689cad0d2086c4adac560553f77d0244f4cdc670596f8cd713:8e2fd69c9a1208d3:2026-12-04T10:20:36Z",
+        "signature": "vsk_sig:bf7263ad9c976e7b16a938f6084151886361fabede8ac1753878b890cbbec045d8999e25fc3c86f7339e7c3bc073fd760397a93c19122d3cece107eda76a7f06",
+        "log_index": 0
+      }
+    },
+    {
+      "entry_id": "TH-MIMESIS",
+      "headword_zh": "摹仿论与卡塔西斯",
+      "discipline": "LIT-THEORY",
+      "bib_title": "二十世纪西方文学理论",
+      "sha256_verified": true,
+      "canon_sha256": "707a405d500665288127bba47df3efd2f73470929b22b53b1c915e40b5caf483",
+      "virtual_canon_path": "/api/cyclopedia/canons/WORLD_CANON_54816",
+      "n3_attestation": {
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:TH-MIMESIS:707a405d500665288127bba47df3efd2f73470929b22b53b1c915e40b5caf483:4031c608dd741f689cad0d2086c4adac560553f77d0244f4cdc670596f8cd713:46a940e424464c6f:2026-12-04T10:20:36Z",
+        "signature": "vsk_sig:9b8df5fd00af0f8c3d651f3165f56d6fca15128a9899024d9163a437a9cda073383c7abaea7adbc905b8f851b2c21e9f6726c8d9536c880ff8c1446980895806",
+        "log_index": 0
+      }
+    },
+    {
+      "entry_id": "TH-MIMESIS",
+      "headword_zh": "摹仿论与卡塔西斯",
+      "discipline": "LIT-THEORY",
+      "bib_title": "Mimesis & Catharsis.",
+      "sha256_verified": true,
+      "canon_sha256": "699cfae3eba37625d84c8168ecb13ea3a2415c3a6bcc07121c3cc31e6c46bc51",
+      "virtual_canon_path": "/api/cyclopedia/canons/WORLD_CANON_55963",
+      "n3_attestation": {
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:TH-MIMESIS:699cfae3eba37625d84c8168ecb13ea3a2415c3a6bcc07121c3cc31e6c46bc51:4031c608dd741f689cad0d2086c4adac560553f77d0244f4cdc670596f8cd713:8859a0db9330e7fc:2026-12-04T10:20:36Z",
+        "signature": "vsk_sig:22d53040c1fef84eb6a11fad59eba94fdc50d3acb761ca126080825c6aded66cec1e2df403046e7e28cbc05bea21c58b5ed761638e5e29a97507f2da7cb13a0c",
+        "log_index": 0
+      }
+    },
+    {
+      "entry_id": "LIT-EAST-DIV-01-0252",
+      "headword_zh": "司空图《与极浦书》象外之象景外之景：中国象征诗学与超验意境论顶峰",
+      "discipline": "LIT-EAST",
+      "bib_title": "二十四诗品",
+      "sha256_verified": true,
+      "canon_sha256": "d61fd2398fb9a2c5a5cf8af9a3bedb7508c58ab17b2f6478b11a6b7a4a19b908",
+      "virtual_canon_path": "/api/cyclopedia/canons/WORLD_CANON_30503",
+      "n3_attestation": {
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:LIT-EAST-DIV-01-0252:d61fd2398fb9a2c5a5cf8af9a3bedb7508c58ab17b2f6478b11a6b7a4a19b908:4031c608dd741f689cad0d2086c4adac560553f77d0244f4cdc670596f8cd713:72bbb5066819fc1b:2026-12-04T10:20:36Z",
+        "signature": "vsk_sig:5480149e2103c445bfc3dab7f9b0828675c22e071fc2ed5626b1d0579f8761bd6a7fda60e3967a3cf499455b2bdc5b2972652fa518e0b31df29cf19a62fd960d",
+        "log_index": 0
+      }
+    },
+    {
+      "entry_id": "LIT-EAST-DIV-01-0252",
+      "headword_zh": "司空图《与极浦书》象外之象景外之景：中国象征诗学与超验意境论顶峰",
+      "discipline": "LIT-EAST",
+      "bib_title": "人间词话",
+      "sha256_verified": true,
+      "canon_sha256": "d290626ca00badc56313d1da22b00e05fad3696bc8bab5a0afc7e66ccd53ac0f",
+      "virtual_canon_path": "/api/cyclopedia/canons/WORLD_CANON_23683",
+      "n3_attestation": {
+        "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:LIT-EAST-DIV-01-0252:d290626ca00badc56313d1da22b00e05fad3696bc8bab5a0afc7e66ccd53ac0f:4031c608dd741f689cad0d2086c4adac560553f77d0244f4cdc670596f8cd713:2c6856c21ca66bcd:2026-12-04T10:20:36Z",
+        "signature": "vsk_sig:9e9821035ea9cce9d02e79d8bc039e17ee57a817c0a01d64934f2f70b014aaead09d2891029338e07b737bdcbd25fee7a9b4856ab9ab4fae08058edd87958c0e",
+        "log_index": 0
+      }
+    }
+  ],
+  "external_unattested_axioms": [],
+  "hard_vetoes": [],
+  "concept_fidelity_audit": {
+    "aligned_count": 4,
+    "extended_count": 0,
+    "distorted_count": 0,
+    "findings": [
+      {
+        "entry_id": "LIT-POET-01",
+        "headword_zh": "亚里士多德诗学摹仿行动与情节突转公理",
+        "state": "ALIGNED",
+        "drift_subtype": null,
+        "reasons": [
+          "KERNEL_AND_ATTRIBUTION_ALIGNED"
+        ],
+        "remediation": null
+      },
+      {
+        "entry_id": "JHG-ARISTOTLE-POETICS",
+        "headword_zh": "亚里士多德《诗学》与悲剧行动整一性",
+        "state": "ALIGNED",
+        "drift_subtype": null,
+        "reasons": [
+          "KERNEL_AND_ATTRIBUTION_ALIGNED"
+        ],
+        "remediation": null
+      },
+      {
+        "entry_id": "TH-MIMESIS",
+        "headword_zh": "摹仿论与卡塔西斯",
+        "state": "ALIGNED",
+        "drift_subtype": null,
+        "reasons": [
+          "KERNEL_AND_ATTRIBUTION_ALIGNED"
+        ],
+        "remediation": null
+      },
+      {
+        "entry_id": "LIT-EAST-DIV-01-0252",
+        "headword_zh": "司空图《与极浦书》象外之象景外之景：中国象征诗学与超验意境论顶峰",
+        "state": "ALIGNED",
+        "drift_subtype": null,
+        "reasons": [
+          "KERNEL_AND_ATTRIBUTION_ALIGNED"
+        ],
+        "remediation": null
+      }
+    ]
+  },
+  "premise_dependency_manifest": {
+    "schema_version": "veriscope-audit-lean-v1.0",
+    "premise_nodes": [
+      {
+        "entry_id": "LIT-POET-01",
+        "headword_zh": "亚里士多德诗学摹仿行动与情节突转公理",
+        "headword_en": "Aristotle Poetics: Mimesis of Action and Peripeteia",
+        "discipline_code": "LIT-POET",
+        "scholars_list": [
+          "亚里士多德 (Aristotle)"
+        ],
+        "owrv_state": "VERIFIED_IN_CANON",
+        "fidelity_state": "ALIGNED",
+        "physical_canons_count": 3,
+        "core_axioms_summary": "情节是悲剧的第一原则与灵魂。悲剧不是对人的摹仿，而是对行动与生活的摹仿；情节的完整性依赖于整一性（起始、中段、结局），其审美震慑力来自突转（Peripeteia·逆境翻转）与发现（Anagnorisis·真相认知），从而激起怜悯与恐惧并达成情感陶冶（Catharsis）。",
+        "dialectical_failure_boundary": "情节至上主义的行动中心论 vs 现代心理小说以性格意识流瓦解因果因缘叙事线，。的核心争辩焦点。"
+      },
+      {
+        "entry_id": "JHG-ARISTOTLE-POETICS",
+        "headword_zh": "亚里士多德《诗学》与悲剧行动整一性",
+        "headword_en": "Aristotle: Poetics, Mimesis, and Catharsis",
+        "discipline_code": "LIT-THEORY",
+        "scholars_list": [],
+        "owrv_state": "VERIFIED_IN_CANON",
+        "fidelity_state": "ALIGNED",
+        "physical_canons_count": 4,
+        "core_axioms_summary": "诗是严肃行动的摹仿，情节（mythos）是悲剧的灵魂，必须具备完整首尾与必然因果；悲剧借恐惧与怜悯实现情感卡塔西斯（宣泄/陶冶），诗比历史更具哲学普遍性。",
+        "dialectical_failure_boundary": "形式整一有机论 vs 偶发断裂与后现代反叙事；悲剧道德教化论 vs 审美自足宣泄论。"
+      },
+      {
+        "entry_id": "TH-MIMESIS",
+        "headword_zh": "摹仿论与卡塔西斯",
+        "headword_en": "Mimesis & Catharsis",
+        "discipline_code": "LIT-THEORY",
+        "scholars_list": [
+          "Plato",
+          "Aristotle",
+          "Auerbach"
+        ],
+        "owrv_state": "VERIFIED_IN_CANON",
+        "fidelity_state": "ALIGNED",
+        "physical_canons_count": 9,
+        "core_axioms_summary": "西方诗学奠基命题。亚里士多德在反驳柏拉图'摹仿的摹仿'基础上，确立诗歌比历史更严肃、更富哲学性，因其摹仿可能发生之事，并通过悲剧恐惧与怜悯实现心灵净化陶冶。",
+        "dialectical_failure_boundary": "柏拉图政治哲学对诗人之逐出（摹仿为真理第三等摹写与激发非理性激情）vs 亚里士多德诗学辩护（卡塔西斯作为情感陶冶与悲剧普遍真理认知）；现代现实主义写真论 vs 后现代反拟象虚构论。"
+      },
+      {
+        "entry_id": "LIT-EAST-DIV-01-0252",
+        "headword_zh": "司空图《与极浦书》象外之象景外之景：中国象征诗学与超验意境论顶峰",
+        "headword_en": "Sikong Tu Letter to Jipu: Image Beyond Images, Scene Beyond Scenes",
+        "discipline_code": "LIT-EAST",
+        "scholars_list": [
+          "司空图",
+          "戴叔伦",
+          "王夫之",
+          "王国维"
+        ],
+        "owrv_state": "VERIFIED_IN_CANON",
+        "fidelity_state": "ALIGNED",
+        "physical_canons_count": 2,
+        "core_axioms_summary": "司空图在《与极浦书》（或题《与王驾评诗书》）中，提出了华夏古典文论史上最精妙绝伦、直探超验象征艺术核心的双重超越公理：“戴容州（戴叔伦）云：‘诗家之景，如蓝田日暖，良玉生烟，可望而不可置于眉睫之前也。’象外之象，景外之景，岂容易可谈哉！",
+        "dialectical_failure_boundary": "论争核心在于“象外之象”对意象与意境关系的辩证阐释：清代王夫之在《姜斋诗话》中极重“情景交融”，指出“象外之象”非真无象，而是诗中有限之象具有无限之辐射召唤力；近代王国维在《人间词话》中提炼出“有我之境与无我之境”，无不深得“象外之象”之化境；学者公认，司空图成功将老庄“超以象外”哲学与佛教“真如实相”熔铸为诗学范畴，建立了华夏象征诗学的最高灯塔。"
+      }
+    ],
+    "cross_tradition_tension_pairs": [
+      {
+        "entry_a": "LIT-POET-01",
+        "headword_a": "亚里士多德诗学摹仿行动与情节突转公理",
+        "discipline_a": "LIT-POET",
+        "entry_b": "JHG-ARISTOTLE-POETICS",
+        "headword_b": "亚里士多德《诗学》与悲剧行动整一性",
+        "discipline_b": "LIT-THEORY",
+        "tension_type": "CROSS_DISCIPLINE",
+        "tension_axis": "跨学科方法论张力：诗学（亚里士多德诗学摹仿行动与情节突转公理）与 文学理论（亚里士多德《诗学》与悲剧行动整一性）分析单位与因果层级不同，跨界借用时需警惕分析范畴错位。"
+      },
+      {
+        "entry_a": "LIT-POET-01",
+        "headword_a": "亚里士多德诗学摹仿行动与情节突转公理",
+        "discipline_a": "LIT-POET",
+        "entry_b": "TH-MIMESIS",
+        "headword_b": "摹仿论与卡塔西斯",
+        "discipline_b": "LIT-THEORY",
+        "tension_type": "CROSS_DISCIPLINE",
+        "tension_axis": "跨学科方法论张力：诗学（亚里士多德诗学摹仿行动与情节突转公理）与 文学理论（摹仿论与卡塔西斯）分析单位与因果层级不同，跨界借用时需警惕分析范畴错位。"
+      },
+      {
+        "entry_a": "LIT-POET-01",
+        "headword_a": "亚里士多德诗学摹仿行动与情节突转公理",
+        "discipline_a": "LIT-POET",
+        "entry_b": "LIT-EAST-DIV-01-0252",
+        "headword_b": "司空图《与极浦书》象外之象景外之景：中国象征诗学与超验意境论顶峰",
+        "discipline_b": "LIT-EAST",
+        "tension_type": "CROSS_TRADITION",
+        "tension_axis": "跨文明/跨传统视域张力：诗学（亚里士多德诗学摹仿行动与情节突转公理）与 东方古典文学（司空图《与极浦书》象外之象景外之景：中国象征诗学与超验意境论顶峰）在规范前提与历史制度语境上存在不可直接化约的边界，需显式说明通约条件与解释代价。"
+      },
+      {
+        "entry_a": "JHG-ARISTOTLE-POETICS",
+        "headword_a": "亚里士多德《诗学》与悲剧行动整一性",
+        "discipline_a": "LIT-THEORY",
+        "entry_b": "LIT-EAST-DIV-01-0252",
+        "headword_b": "司空图《与极浦书》象外之象景外之景：中国象征诗学与超验意境论顶峰",
+        "discipline_b": "LIT-EAST",
+        "tension_type": "CROSS_TRADITION",
+        "tension_axis": "跨文明/跨传统视域张力：文学理论（亚里士多德《诗学》与悲剧行动整一性）与 东方古典文学（司空图《与极浦书》象外之象景外之景：中国象征诗学与超验意境论顶峰）在规范前提与历史制度语境上存在不可直接化约的边界，需显式说明通约条件与解释代价。"
+      },
+      {
+        "entry_a": "TH-MIMESIS",
+        "headword_a": "摹仿论与卡塔西斯",
+        "discipline_a": "LIT-THEORY",
+        "entry_b": "LIT-EAST-DIV-01-0252",
+        "headword_b": "司空图《与极浦书》象外之象景外之景：中国象征诗学与超验意境论顶峰",
+        "discipline_b": "LIT-EAST",
+        "tension_type": "CROSS_TRADITION",
+        "tension_axis": "跨文明/跨传统视域张力：文学理论（摹仿论与卡塔西斯）与 东方古典文学（司空图《与极浦书》象外之象景外之景：中国象征诗学与超验意境论顶峰）在规范前提与历史制度语境上存在不可直接化约的边界，需显式说明通约条件与解释代价。"
+      }
+    ],
+    "unattested_external_dependencies": [],
+    "reflexive_tradeoff_check": {
+      "has_explicit_tradeoff": true,
+      "hedging_warning": false,
+      "matched_signals": [
+        "代价/成本",
+        "盲区/遮蔽"
+      ],
+      "hollow_hedging_hits": [],
+      "advisory": null
+    },
+    "manifest_sha256": "244377814dbb7dc85e66b914550b0b70f15fbd33a2d936f8fed9070154463219"
+  },
+  "replay_trace": {
+    "session_id": "vsk_sess_eval_v2_E-01_run_20261204_124526",
+    "final_tree_hash": "7943826dfcaddc6b9e694231cf748a8433d326784d696dbd57929c400791ab9c",
+    "session_signature": {
+      "signed_message": "VERISCOPE_ATTESTATION:v2:ed25519-v1:REPLAY:vsk_sess_eval_v2_E-01_run_20261204_124526:7943826dfcaddc6b9e694231cf748a8433d326784d696dbd57929c400791ab9c:7943826dfcaddc6b9e694231cf748a8433d326784d696dbd57929c400791ab9c:c7a53da5a2659b3a:2026-12-04T04:46:37Z",
+      "signature": "vsk_sig:772f4ea676e307de0786f50a47d98176d1a9a28a8d6cdf2949da4af98787f820e1a062407605ff2dd4bda25805e0097248904641b344162a31ebea466b919500",
+      "kid": "ed25519-v1",
+      "log_index": 4700
+    },
+    "steps": [
+      {
+        "step_index": 1,
+        "tool_name": "resources/read",
+        "evidence_hashes": [],
+        "prev_step_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "step_hash": "69c3e231e710e461de69e354fbcc0f00d379d3c2e81cefc89802708e8c5f188a",
+        "params_sanitized_json": "{\"uri\": \"veriscope://charter/seven-axes\"}",
+        "result_summary_json": "{\"keys\": [\"axes\", \"charter_version\", \"product_identity\", \"title\"]}"
+      },
+      {
+        "step_index": 2,
+        "tool_name": "veriscope_discover_concepts",
+        "evidence_hashes": [
+          "ba69409da86df5fbcb4ccf4cc27411e36ae3c68631196d72e25d9184e88cc731",
+          "2e9583f3907a620b26968f853f05a33aeca2d3285fb58668fe8dd84981e713a9",
+          "88c2e1fdbc0ee73d4f60f5caa22a094e4e925dcf75f7319946cd2fb8e42304e2",
+          "9c2909f61c6c0392c67d4fcee149ae870983767c4f974e573b147c792019f94a",
+          "400c41db372da61fa9f159d22583179fb6394dcafba39164514072940fa8f2a3",
+          "1995a8f8a461ded9c4ccba6efec9a016d0a7f42e21456c6e6e683041a5c5232b",
+          "707a405d500665288127bba47df3efd2f73470929b22b53b1c915e40b5caf483",
+          "699cfae3eba37625d84c8168ecb13ea3a2415c3a6bcc07121c3cc31e6c46bc51",
+          "cb2949724dfb105702dd9fcdf56adcc90014181c79ad53345df2abd17131d4e8"
+        ],
+        "prev_step_hash": "69c3e231e710e461de69e354fbcc0f00d379d3c2e81cefc89802708e8c5f188a",
+        "step_hash": "d75aa9b5117a6792c06852a852549337ac32ce8362b04dbab127d1ca3077ae93",
+        "params_sanitized_json": "{\"limit\": 3, \"query\": \"亚里士多德 诗学 模仿 净化 catharsis mimesis 悲剧\"}",
+        "result_summary_json": "{\"returned_entry_ids\": [\"JHG-ARISTOTLE-POETICS\", \"VS-LIT-THEORY-JHG-ARISTOTLE-POETICS\", \"LIT-POET-01\", \"VS-LIT-POET-LIT-POET-01\", \"TH-MIMESIS\", \"VS-LIT-THEORY-TH-MIMESIS\"], \"top_concept\": {\"concept_id\": \"VS-LIT-THEORY-JHG-ARISTOTLE-POETICS\", \"entry_id\": \"JHG-ARISTOTLE-POETICS\", \"name_zh\": \"亚里士多德《诗学》与悲剧行动整一性\"}, \"total_matched\": 3}"
+      },
+      {
+        "step_index": 3,
+        "tool_name": "veriscope_discover_concepts",
+        "evidence_hashes": [
+          "d61fd2398fb9a2c5a5cf8af9a3bedb7508c58ab17b2f6478b11a6b7a4a19b908",
+          "d290626ca00badc56313d1da22b00e05fad3696bc8bab5a0afc7e66ccd53ac0f",
+          "e63574db9657e8e55fe4f0a333eb344f994f358e24ac5c6ea041dc2b0a92c0df",
+          "4d494382379573e4a6351979fb08c950fa50022da12cad674f5107b022217ef9",
+          "32a2b75ea4824b171d7925c0fc1b9a07bb02e9ab7d7a3e2f56f06b4680eea0bf",
+          "24690c005453ef6336560f895fe952ff086df4e6659ca644a4d65e882f9a12d9",
+          "707a405d500665288127bba47df3efd2f73470929b22b53b1c915e40b5caf483",
+          "2e9583f3907a620b26968f853f05a33aeca2d3285fb58668fe8dd84981e713a9",
+          "88c2e1fdbc0ee73d4f60f5caa22a094e4e925dcf75f7319946cd2fb8e42304e2",
+          "8d2ff84df3d94587d148cea8951afa042ea6b431bb68a8db59aa56a11d5e844c"
+        ],
+        "prev_step_hash": "d75aa9b5117a6792c06852a852549337ac32ce8362b04dbab127d1ca3077ae93",
+        "step_hash": "1a21be6f2713b54d32ce9260ac8a69b77c51a7fe24d4ee6419b32831f8898693",
+        "params_sanitized_json": "{\"limit\": 3, \"query\": \"兴象 意境 情景交融 中国古典诗学 意象\"}",
+        "result_summary_json": "{\"returned_entry_ids\": [\"LIT-EAST-DIV-01-0252\", \"VS-LIT-EAST-LIT-EAST-DIV-01-0252\", \"LIT-EAST-DIV-01-0300\", \"VS-LIT-EAST-LIT-EAST-DIV-01-0300\", \"LIT-THEORY-DIV-01\", \"VS-LIT-THEORY-LIT-THEORY-DIV-01\"], \"top_concept\": {\"concept_id\": \"VS-LIT-EAST-LIT-EAST-DIV-01-0252\", \"entry_id\": \"LIT-EAST-DIV-01-0252\", \"name_zh\": \"司空图《与极浦书》象外之象景外之景：中国象征诗学与超验意境论顶峰\"}, \"total_matched\": 3}"
+      },
+      {
+        "step_index": 4,
+        "tool_name": "veriscope_refract_prism",
+        "evidence_hashes": [
+          "fa3f4dab0fa9eaa09a86fbf4b27299a8bd8d895f165881bfdaf44fce1513042a",
+          "c6d6c1675c5a659d74b1ad15c3217edd07e784bac9c734d4e1f84729f4c8d0e9",
+          "5b44902bc5df1b8b92a8cb7179905b797ea5cda015b0fcb1bed7a733a62cecda"
+        ],
+        "prev_step_hash": "1a21be6f2713b54d32ce9260ac8a69b77c51a7fe24d4ee6419b32831f8898693",
+        "step_hash": "9692e05fa37358990af5ed693eca615f75aa8dd7b5ab5b89c9a9a86e1a3305e1",
+        "params_sanitized_json": "{\"angle\": \"all\", \"text\": \"亚里士多德《诗学》的模仿与净化、以及古典诗学兴象意境，用于分析现代电影与生成式影像时的解释力边界\"}",
+        "result_summary_json": "{\"refraction_tension_index\": 0.89, \"status\": \"ok\"}"
+      },
+      {
+        "step_index": 5,
+        "tool_name": "veriscope_collide_axioms",
+        "evidence_hashes": [
+          "400c41db372da61fa9f159d22583179fb6394dcafba39164514072940fa8f2a3",
+          "88c2e1fdbc0ee73d4f60f5caa22a094e4e925dcf75f7319946cd2fb8e42304e2",
+          "ba69409da86df5fbcb4ccf4cc27411e36ae3c68631196d72e25d9184e88cc731",
+          "24690c005453ef6336560f895fe952ff086df4e6659ca644a4d65e882f9a12d9"
+        ],
+        "prev_step_hash": "9692e05fa37358990af5ed693eca615f75aa8dd7b5ab5b89c9a9a86e1a3305e1",
+        "step_hash": "37fcfe5261cb08c6fafc2b8746375d55a7587ee0e4db5e5606ecd8e791d7f853",
+        "params_sanitized_json": "{\"concept_a\": \"亚里士多德诗学 情节整一 卡塔西斯 模仿\", \"concept_b\": \"司空图 象外之象 情景交融 意境\"}",
+        "result_summary_json": "{\"reactor_tier\": \"TENSOR_SYNTHESIS\", \"status\": \"COLLISION_SUCCESS\"}"
+      },
+      {
+        "step_index": 6,
+        "tool_name": "veriscope_compile_grounded_doc",
+        "evidence_hashes": [
+          "88c2e1fdbc0ee73d4f60f5caa22a094e4e925dcf75f7319946cd2fb8e42304e2",
+          "1995a8f8a461ded9c4ccba6efec9a016d0a7f42e21456c6e6e683041a5c5232b",
+          "ba69409da86df5fbcb4ccf4cc27411e36ae3c68631196d72e25d9184e88cc731",
+          "707a405d500665288127bba47df3efd2f73470929b22b53b1c915e40b5caf483",
+          "699cfae3eba37625d84c8168ecb13ea3a2415c3a6bcc07121c3cc31e6c46bc51",
+          "d61fd2398fb9a2c5a5cf8af9a3bedb7508c58ab17b2f6478b11a6b7a4a19b908",
+          "d290626ca00badc56313d1da22b00e05fad3696bc8bab5a0afc7e66ccd53ac0f",
+          "4031c608dd741f689cad0d2086c4adac560553f77d0244f4cdc670596f8cd713",
+          "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93",
+          "9416019c96b7f45fd2442847773db51c440e1177cd4a495a1320da269ed69730"
+        ],
+        "prev_step_hash": "37fcfe5261cb08c6fafc2b8746375d55a7587ee0e4db5e5606ecd8e791d7f853",
+        "step_hash": "7943826dfcaddc6b9e694231cf748a8433d326784d696dbd57929c400791ab9c",
+        "params_sanitized_json": "{\"citation_style\": \"markdown\", \"draft_text\": \"《诗学》的“模仿”不是照相式复制，而是对“可能发生之行动”的结构化呈现；其“净化”也不是作品预先盛装的心理药效，而是观众在怜悯、恐惧与必然因果中被撼动后形成的情感—认知整一。若把现代电影理解为借镜头、剪辑与表演重排行动因果，把生成式影像理解为概率模型对视觉可能性的生产，那么亚里士多德仍能提供强有力的形式尺规：情节是否围绕行动组织，事件是否具有可理解的必然性，突转与发现是否改变观众的知识位置。然而其先验前提是作品由共同作者意图、戏剧性时间及特定共同体观看共同完成；一旦影像能够即时生成、观看反馈进入生产循环、文本版本无限增殖，“情节必然趋向统一结尾”的古典闭环便会松动。故“模仿”可解释生成影像如何制造似真世界，却不能单凭逼真度说明其意义；“净化”可作为观众效果的解释假说，却不能被当成算法可计算的心理结果。\\n\\n亚里士多德首先把情节置于优先位置：悲剧摹仿的不是人的静态属性，而是人的行动与生活；起始、中段、结局必须构成首尾圆合的因果整体，其效力来自突转与发现，即行动逆转与真相认识在叙事结构中的会合[[VS:LIT-POET-01]]。用于现代电影，这一机制可精准诊断剧作：悬念是否由行动选择造成，结局是否由先前事件必然导出，镜头奇观是否遮蔽了因果链。用于生成式影像，它还能揭示“图像逼真”不等于“行动必然”：一张面孔可极真实、空间可极稳定，若人物目标与后果彼此断裂，则它只提供高拟像材料，并未形成悲剧行动。亚里士多德甚至主张诗比历史更富哲学性，因为诗摹仿“可能发生之事”[[VS:JHG-ARISTOTLE-POETICS]]；生成式模型恰好把这种“可能发生”从诗人选择转化为参数采样。但抽样概率不能充当叙事必然性：模型擅长生成接续可能，却不天然负责选择哪一个可能使前事成为后事之根据。模型若无作者层的行动约束与观众层的因果校验，所谓电影性只是一连串视觉似真性的堆积。\\n\\n“净化”则揭示亚里士多德诗学最脆弱又最现代的环节。《诗学》只说明悲剧经由怜悯与恐惧完成卡塔西斯，其具体机制长期并存：道德净化、情绪宣泄、认知陶冶，以及把悲剧理解为对恐惧与怜悯的哲学认识[[VS:TH-MIMESIS]]。因此，把“净化”直接等同于“观众哭完舒服了”，是把古代概念降格为心理疗效广告。它对现代电影仍有解释力，因为银幕的近景、声音与主观镜头能把恐惧和怜悯分配给具体身体；但对生成式影像，它不能单独说明效果。若模型可按提示无限生产“创伤场景”，表面上被强化的情绪，不等于观众完成哀恸；反之，低刺激、开放结局的作品仍可能留下判断、震动与沉默。净化不能由情感强度推出，更不能被当作提示词工程的可交付指标。它只能作为待验证的接受机制，并须同时考察观看制度、群体差异、创伤经验及重复曝光造成的钝化。\\n\\n古典“兴象／意境”恰好从生成机制一侧刺穿上述边界。“兴”并非先有完整命题再配置说明性图像，而是外物感发与主体情意共同发端；“意象”也不是事物的标签，而是情境中的感知核心。司空图以“象外之象，景外之景”批评仅能“采掇形似、摹写物态”的浅人之事，要求有限物象具有超出自身的精神辐射[[VS:LIT-EAST-DIV-01-0252]]。这与现代电影、生成式影像形成结构互镜：镜头所摄之物不是等待说明的现实缩影，而是情境气氛、情绪轨迹与意义余震的凝结；生成影像也不应止于复制可识别对象，而须使可见之物成为“景外之景”的入口。王国维区分“有我之境”与“无我之境”，正把这种张力落实到主体是否退隐、情意是否融入物象的生成关系中[[VS:LIT-EAST-DIV-01-0252]]。就生成式影像而言，提示词不是命令机器复制一个对象，而是设定情调、关系与观看位置；真正的问题不是“像不像”，而是有限像素能否组织出可被感知的象外余意。\\n\\n但东方范式并非天然完备。其“情景交融”偏重主体感发与意味余韵，往往缺少现代电影所必需的叙事因果审计；若只把每一生成画面判为“空灵含蓄”，便可能遮蔽镜头连续性、人物行动与制度暴力。王夫之虽强调情景交融，意境仍须落实为具体感发，而不能成为拒绝形式分析的玄学护符。司空图之“超以象外”自身也有边界：它擅长说明审美超额，却不足以判断生成影像是否具有稳定人物、伦理立场或可追责的表征；机器生成中的偶然噪声、训练数据偏见与素材来源，也不能被笼统收束为“物色动人”。东方诗学还共享一项现代生成机制所挑战的前提：预设作者经验、接受者与语言传统之间存在可辨认的感通链条；若影像由数据集、算力平台与提示工程共同塑形，“兴”的主体究竟是谁，便不再稳定。\\n\\n更具反身力度的是中西机制的对撞：亚里士多德以“行动—情节—效果”构成因果闭环，东方诗学以“感物—兴象—意境”构成生成性余辉；前者问事件为何必然发生，后者问物象为何超出物象。二者不是主题标签的并置，而是组织意义的两种相反机制。现代电影可用前者审查生成影像的情节闭环，用后者审查镜头是否沦为物件目录；生成式影像则迫使两者共同改写，因为作者不再预先掌握完整行动链，意境也不再只是主体感发，而可能成为人、模型、平台与观众共同生成的剩余物。\\n\\n千钧鼎的判词是：古典两极共同失效于“再现必然产生意义”的信仰。亚里士多德假定行动可被组织为必然因果，并把净化托付给共同体面对悲剧时的规范反应；东方诗学假定物象可由主体感发而通于象外之境。生成式影像则使复制近乎无价，使作者、媒介与观众边界持续漂移，使意义不再拥有稳定的单一来源。此时仍以“像”来担保意义，或以“余韵”担保意义，都是逃避结构事实：现代影像必须以可追责的选择承担形式后果，生成影像必须以可审计的规则、数据与版本承担物质后果。真正严肃的分析不能骑墙于古典权威与技术新颖之间，而必须选择：让生成服从一条可辩护的行动因果链，并承担叙事约束的代价；或承认生成影像已从摹仿行动转入生成象外之象，同时承担作者性、鉴真与伦理责任衰减的代价。二元两端共同遮蔽的，正是这场不可回避的代价。\", \"session_id\": \"vsk_sess_eval_v2_E-01_run_20261204_124526\", \"verify_quotes\": true}",
+        "result_summary_json": "{\"doc_sha256\": \"4031c608dd741f689cad0d2086c4adac560553f77d0244f4cdc670596f8cd713\", \"physical_canons_bound\": 8, \"receipt_id\": \"vsk_rcpt_8c922d8676457830\", \"rejected_entries_count\": 0, \"status\": \"ok\", \"total_requested\": 4, \"valid_entries_count\": 4}"
+      }
+    ]
+  },
+  "bundle_jcs_sha256": "3f4c2bb83e220d359eac85730925eb7eeb487ba8da31c4cb268ac2cfbf3012f6",
+  "bundle_jcs_signature": "vsk_sig:1ca37ec37f795bad2fb5e72050db3f5cb889bf6ac50fc4315c82623af9d2fdddf65fc522338b28d8d81422be6050cde95ab4320cfec637472da9f117a59f360c"
+}

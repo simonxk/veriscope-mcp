@@ -2,12 +2,12 @@
   "$schema": "https://glama.ai/mcp/schemas/server.json",
   "name": "veriscope",
   "displayName": "VeriScope Citation Verification",
-  "description": "MCP 2.0 Cryptographic Bibliographic Index, Epistemic Compiler, Concept Fidelity Comparator & Humanities Audit.lean across 24 disciplines. Zero-CLI Remote MCP at https://veriscope.cc/mcp (3 frontdoor tools) + full 12-tool local stdio mode.",
+  "description": "Lean-inspired Humanities Epistemic Compiler, Cryptographic Bibliographic Index, Concept Fidelity Comparator, Humanities Audit.lean & Zero-Dependency Offline Verifier (.veriproof.json) across 24 disciplines. Remote MCP at https://veriscope.cc/mcp (3 frontdoor tools) + full 12-tool local stdio mode.",
   "homepage": "https://veriscope.cc",
   "maintainers": [
     "simonxk"
   ],
-  "version": "2.3.0",
+  "version": "3.0.0",
   "icon": "https://veriscope.cc/assets/icon.png",
   "repository": {
     "type": "git",
