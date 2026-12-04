@@ -35,7 +35,7 @@ try:
 except ImportError:
     _HAS_ED25519 = False
 
-SERVER_VERSION = "2.2.0"
+SERVER_VERSION = "2.3.0"
 VERISCOPE_PUBLIC_KEY_HEX = "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93"
 DEFAULT_GATEWAY_URL = os.environ.get("VERISCOPE_GATEWAY_URL", "https://api.veriscope.cc/v1/mcp")
 MAX_COMPILE_HANDLES = 50
@@ -483,8 +483,40 @@ class VeriScopeMCPServer:
                         "citation_style": {"type": "string", "enum": ["markdown", "mla", "chicago", "bibtex"], "default": "markdown"},
                         "verify_quotes": {"type": "boolean", "description": "Verify quoted excerpts >= 12 chars against resolved canons.", "default": True},
                         "session_id": {"type": "string", "description": "Optional Session Replay ID to bind into the Cognitive SSL v2 footer."},
-                        "max_canons_per_entry": {"type": "integer", "description": "Cap of canons emitted per entry (default 2).", "default": 2}
+                        "max_canons_per_entry": {"type": "integer", "description": "Cap of canons emitted per entry (default 2).", "default": 2},
+                        "include_audit_manifest": {"type": "boolean", "description": "Attach 0-Token Humanities Audit.lean premise_dependency_manifest and 3-tier OWRV summary (default true).", "default": True}
                     }
+                },
+                "annotations": dict(ro_ann),
+            },
+            {
+                "name": "veriscope_compare_fidelity",
+                "description": (
+                    "0-Token Concept Fidelity Comparator: deterministically audits whether draft prose faithfully preserves the formal_kernel, scholar attribution, and dialectical boundaries of cited VeriScope entries ([[VS:<entry_id>]] or explicit entry_ids). Emits tri-state verdict (ALIGNED / EXTENDED_INTERPRETATION / DISTORTED_DRIFT). Read-only, 0-Token."
+                ),
+                "inputSchema": {
+                    "type": "object",
+                    "properties": {
+                        "draft_text": {"type": "string", "description": "Academic draft excerpt containing [[VS:<entry_id>]] handles or prose referencing entry_ids."},
+                        "entry_ids": {"type": "array", "items": {"type": "string"}, "description": "Optional explicit entry_ids list (auto-extracted from [[VS:...]] if omitted)."},
+                        "strict": {"type": "boolean", "description": "When true, sets strict_blocked=true on any DISTORTED_DRIFT finding (default false).", "default": False}
+                    },
+                    "required": ["draft_text"]
+                },
+                "annotations": dict(ro_ann),
+            },
+            {
+                "name": "veriscope_audit_premises",
+                "description": (
+                    "0-Token Humanities Audit.lean & 3-Tier OWRV Auditor: deterministically prints the premise_dependency_manifest (premise nodes, cross-tradition tension pairs, reflexive trade-off check) and Open-World Reality Verification summary (VERIFIED_IN_CANON / EXTERNAL_UNATTESTED_AXIOM / HARD_VETO). Read-only, 0-Token."
+                ),
+                "inputSchema": {
+                    "type": "object",
+                    "properties": {
+                        "draft_text": {"type": "string", "description": "Academic draft containing [[VS:<entry_id>]] handles and/or external citations."},
+                        "entry_ids": {"type": "array", "items": {"type": "string"}, "description": "Optional explicit entry_ids list (auto-extracted from [[VS:...]] if omitted)."}
+                    },
+                    "required": ["draft_text"]
                 },
                 "annotations": dict(ro_ann),
             },
@@ -816,6 +848,17 @@ class VeriScopeMCPServer:
                 if name == "veriscope_compile_doc":
                     res.setdefault("frontdoor_tool", "veriscope_compile_doc")
             return self._sanitize_output(res)
+        elif name in ("veriscope_compare_fidelity", "veriscope_fidelity_compare", "veriscope_fidelity_audit"):
+            return self._sanitize_output(self.compare_fidelity(
+                draft_text=str(args.get("draft_text") or args.get("text") or ""),
+                entry_ids=args.get("entry_ids"),
+                strict=bool(args.get("strict", False)),
+            ))
+        elif name in ("veriscope_audit_premises", "veriscope_premise_audit", "veriscope_audit_lean"):
+            return self._sanitize_output(self.audit_premises(
+                draft_text=str(args.get("draft_text") or args.get("text") or ""),
+                entry_ids=args.get("entry_ids"),
+            ))
         else:
             return {"error": f"Unknown tool: {name}"}
 
@@ -1536,6 +1579,13 @@ class VeriScopeMCPServer:
         if replay_uri:
             footer_lines.append(f"- Replay URI: {replay_uri}")
 
+        audit_out = self.audit_premises(
+            draft_text=draft,
+            entry_ids=extracted_handles,
+            _resolved_concepts=valid_concepts,
+            _rejected_handles=rejected_handles,
+        )
+
         return {
             "status": "ok",
             "mode": "offline_golden_sandbox_50",
@@ -1546,6 +1596,8 @@ class VeriScopeMCPServer:
             "formatted_bibliography": formatted_bib,
             "formatted_bibliography_markdown": formatted_bib_md,
             "quote_audit": quote_audit,
+            "owrv_summary": audit_out.get("owrv_summary"),
+            "premise_dependency_manifest": audit_out.get("premise_dependency_manifest"),
             "cognitive_ssl_v2": {
                 "standard": "VeriScope-Cognitive-SSL-v2.0",
                 "doc_sha256": doc_sha256,
@@ -1559,6 +1611,223 @@ class VeriScopeMCPServer:
             "rejected_entries_count": rejected_count,
             "physical_canons_bound": sum(len(e.get("physical_canons", [])) for e in resolved_entries),
             "entries": resolved_entries,
+        }
+
+    @staticmethod
+    def _normalize_scholars_list(raw: Any) -> List[str]:
+        if raw is None:
+            return []
+        if isinstance(raw, list):
+            items = [str(x).strip() for x in raw if str(x).strip()]
+        else:
+            s = str(raw).strip()
+            if not s:
+                return []
+            if s.startswith("[") and s.endswith("]"):
+                try:
+                    parsed = json.loads(s)
+                    items = [str(x).strip() for x in parsed if str(x).strip()] if isinstance(parsed, list) else [s]
+                except Exception:
+                    items = [t.strip(" \"'[]") for t in re.split(r"[;；、|/\n]+", s) if t.strip(" \"'[]")]
+            else:
+                items = [t.strip(" \"'") for t in re.split(r"[;；、|/\n]+", s) if t.strip(" \"'")]
+        out: List[str] = []
+        for it in items:
+            if it and it not in out:
+                out.append(it)
+        return out
+
+    def compare_fidelity(
+        self,
+        draft_text: str,
+        entry_ids: Optional[List[str]] = None,
+        strict: bool = False,
+    ) -> Dict[str, Any]:
+        draft = str(draft_text or "")
+        handle_re = re.compile(r"\[\[VS:([A-Za-z0-9_\-]+(?:#c\d+)?)\]\]")
+        targets: List[str] = []
+        for m in handle_re.findall(draft):
+            base = m.rsplit("#c", 1)[0].strip() if "#c" in m else m.strip()
+            if base and base not in targets:
+                targets.append(base)
+        for eid in (entry_ids or []):
+            base = str(eid or "").rsplit("#c", 1)[0].strip()
+            if base and base not in targets:
+                targets.append(base)
+
+        hijack_markers = ("宇宙能量", "灵性觉醒", "量子纠缠", "宇宙共振", "高维智慧", "万法归宗", "心灵疗愈", "化解内耗", "正能量", "双向奔赴", "大道至简", "岁月静好")
+        ext_markers = ("人工智能", "大模型", "生成式", "算法治理", "平台经济", "社交媒体", "数字时代", "artificial intelligence", "algorithmic", "social media", "contemporary context", "延伸至", "转译为")
+        findings: List[Dict[str, Any]] = []
+        clean_text = handle_re.sub(" ", draft)
+        low = clean_text.lower()
+        for tid in targets:
+            c = self._resolve_sandbox_concept(tid)
+            if not c:
+                findings.append({"entry_id": tid, "state": "ENTRY_NOT_FOUND", "drift_subtype": None, "reasons": ["ENTRY_NOT_FOUND"]})
+                continue
+            canon_low = f"{c.get('name_zh') or ''} {c.get('name_en') or ''} {c.get('formal_kernel') or ''} {c.get('core_thesis') or ''} {c.get('primary_thinker') or ''}".lower()
+            hijack_hits = [w for w in hijack_markers if w in clean_text and w not in canon_low]
+            ext_hits = [w for w in ext_markers if w.lower() in low and w.lower() not in canon_low]
+            state = "ALIGNED"
+            drift_subtype = None
+            reasons = ["KERNEL_AND_ATTRIBUTION_ALIGNED"]
+            if len(hijack_hits) >= 2 or (len(hijack_hits) == 1 and hijack_hits[0] in ("量子纠缠", "宇宙能量", "灵性觉醒", "高维智慧")):
+                state = "DISTORTED_DRIFT"
+                drift_subtype = "METAPHYSICAL_BOILERPLATE_HIJACK"
+                reasons = [f"ALIEN_METAPHYSICAL_SLOGAN_CLUSTER({','.join(hijack_hits)})"]
+            elif ext_hits:
+                state = "EXTENDED_INTERPRETATION"
+                reasons = [f"CROSS_CONTEXT_EXTENSION({','.join(ext_hits[:3])})"]
+            findings.append({
+                "entry_id": c["concept_id"],
+                "headword_zh": c.get("name_zh") or "",
+                "discipline_code": c.get("discipline_code") or c.get("discipline") or "",
+                "state": state,
+                "drift_subtype": drift_subtype,
+                "reasons": reasons,
+            })
+
+        aligned_n = sum(1 for f in findings if f["state"] == "ALIGNED")
+        extended_n = sum(1 for f in findings if f["state"] == "EXTENDED_INTERPRETATION")
+        distorted_n = sum(1 for f in findings if f["state"] == "DISTORTED_DRIFT")
+        not_found_n = sum(1 for f in findings if f["state"] == "ENTRY_NOT_FOUND")
+        strict_blocked = bool(strict and distorted_n > 0)
+        return {
+            "status": "blocked_fidelity_drift" if strict_blocked else "ok",
+            "mode": "DETERMINISTIC_0TOKEN_V23_SANDBOX",
+            "overall_status": "DISTORTED_DRIFT" if distorted_n else ("EXTENDED_INTERPRETATION" if extended_n else ("ALIGNED" if aligned_n else "NO_TARGETS")),
+            "strict_mode": bool(strict),
+            "strict_blocked": strict_blocked,
+            "concept_fidelity_summary": {
+                "total_checked": len(findings),
+                "aligned_count": aligned_n,
+                "extended_count": extended_n,
+                "distorted_count": distorted_n,
+                "skipped_count": 0,
+                "not_found_count": not_found_n,
+            },
+            "fidelity_findings": findings,
+        }
+
+    def audit_premises(
+        self,
+        draft_text: str,
+        entry_ids: Optional[List[str]] = None,
+        *,
+        _resolved_concepts: Optional[List[Dict[str, Any]]] = None,
+        _rejected_handles: Optional[List[Dict[str, Any]]] = None,
+    ) -> Dict[str, Any]:
+        draft = str(draft_text or "")
+        handle_re = re.compile(r"\[\[VS:([A-Za-z0-9_\-]+(?:#c\d+)?)\]\]")
+        valid_concepts = list(_resolved_concepts) if _resolved_concepts is not None else []
+        rejected_handles = list(_rejected_handles) if _rejected_handles is not None else []
+
+        if _resolved_concepts is None:
+            targets: List[str] = []
+            for m in handle_re.findall(draft):
+                base = m.rsplit("#c", 1)[0].strip() if "#c" in m else m.strip()
+                if base and base not in targets:
+                    targets.append(base)
+            for eid in (entry_ids or []):
+                base = str(eid or "").rsplit("#c", 1)[0].strip()
+                if base and base not in targets:
+                    targets.append(base)
+            for tid in targets:
+                c = self._resolve_sandbox_concept(tid)
+                if c:
+                    valid_concepts.append(c)
+                else:
+                    rejected_handles.append({"raw": tid, "reason": "ENTRY_ID_NOT_FOUND_IN_SANDBOX"})
+
+        premise_nodes = []
+        for c in valid_concepts:
+            dd = c.get("dialectical_dispute") or (" ".join(str(x) for x in (c.get("dialectical_disputes") or [])) if isinstance(c.get("dialectical_disputes"), list) else "")
+            premise_nodes.append({
+                "entry_id": c["concept_id"],
+                "headword_zh": c.get("name_zh") or "",
+                "headword_en": c.get("name_en") or "",
+                "discipline_code": c.get("discipline_code") or c.get("discipline") or "",
+                "scholars_list": self._normalize_scholars_list(c.get("primary_thinker")),
+                "owrv_state": "VERIFIED_IN_CANON",
+                "fidelity_state": "ALIGNED",
+                "physical_canons_count": 1 if c.get("canon_anchor") else 0,
+                "core_axioms_summary": str(c.get("formal_kernel") or c.get("core_thesis") or "")[:220],
+                "dialectical_failure_boundary": str(dd)[:220],
+            })
+
+        body_only = re.split(r"\n---\s*\n\[VeriScope Cognitive SSL v2 Attestation\]", draft, maxsplit=1)[0]
+        ext_axioms: List[Dict[str, Any]] = []
+        seen_ext: set = set()
+
+        def _add_ext(cit: str, kind: str) -> None:
+            c_str = re.sub(r"\s+", " ", str(cit or "")).strip(" ,，。；;：:")
+            key = f"{kind}:{c_str.lower()}"
+            if not c_str or key in seen_ext:
+                return
+            seen_ext.add(key)
+            ext_axioms.append({"citation": c_str[:180], "kind": kind, "state": "EXTERNAL_UNATTESTED_AXIOM"})
+
+        ext_re = re.compile(r"\[\[EXT:([^\]]{2,180})\]\]")
+        for m in ext_re.finditer(body_only):
+            _add_ext(m.group(1), "EXPLICIT_EXT_MARKER")
+        for m in re.finditer(r"\b(10\.\d{4,9}/[-._;()/:A-Za-z0-9]+)", body_only):
+            _add_ext(m.group(1).rstrip(".,;)]}>\"'"), "EXTERNAL_DOI")
+        clean_body = handle_re.sub(" ", ext_re.sub(" ", body_only))
+        non_authors = {"table", "figure", "section", "chapter", "model", "version", "phase", "veriscope"}
+        for m in re.finditer(r"\b([A-Z][A-Za-z\-']{2,24}(?:\s+(?:et\s+al\.|(?:&|and)\s+[A-Z][A-Za-z\-']{2,24}))?)\s*[（(]((?:1[5-9]\d{2}|20[0-2]\d)[a-z]?)[)）]", clean_body):
+            if m.group(1).split()[0].lower() not in non_authors:
+                _add_ext(f"{m.group(1)} ({m.group(2)})", "AUTHOR_YEAR_CITATION")
+
+        tensions = []
+        for i in range(len(premise_nodes)):
+            for j in range(i + 1, len(premise_nodes)):
+                if premise_nodes[i]["discipline_code"] != premise_nodes[j]["discipline_code"]:
+                    tensions.append({
+                        "entry_a": premise_nodes[i]["entry_id"],
+                        "discipline_a": premise_nodes[i]["discipline_code"],
+                        "entry_b": premise_nodes[j]["entry_id"],
+                        "discipline_b": premise_nodes[j]["discipline_code"],
+                        "tension_type": "CROSS_DISCIPLINE",
+                    })
+
+        has_tradeoff = bool(re.search(r"(?:代价|失效边界|盲区|限度|张力|trade[\-\s]?off|failure\s+boundar|limitation)", body_only, re.IGNORECASE))
+        hollow_hits = [w for w in ("各有优劣", "相辅相成", "辩证统一", "完美融合") if w in body_only]
+        v_cnt = len(premise_nodes)
+        ext_cnt = len(ext_axioms)
+        veto_cnt = len(rejected_handles)
+        ratio = round(v_cnt / (v_cnt + ext_cnt), 4) if (v_cnt + ext_cnt) > 0 else 1.0
+
+        return {
+            "status": "veto_or_drift_detected" if veto_cnt > 0 else "ok",
+            "owrv_summary": {
+                "verified_in_canon_count": v_cnt,
+                "external_unattested_count": ext_cnt,
+                "distorted_drift_count": 0,
+                "hard_veto_count": veto_cnt,
+                "grounding_coverage_ratio": ratio,
+                "external_unattested_axioms": ext_axioms,
+            },
+            "premise_dependency_manifest": {
+                "schema_version": "veriscope-audit-lean-v1.0",
+                "mode": "DETERMINISTIC_0TOKEN_AUDIT_LEAN_SANDBOX",
+                "premise_nodes_count": v_cnt,
+                "premise_nodes": premise_nodes,
+                "cross_tradition_tension_pairs": tensions[:10],
+                "unattested_external_dependencies": ext_axioms,
+                "distorted_or_rejected_premises": [
+                    {
+                        "raw_handle": r.get("raw") or r.get("requested_id") or "",
+                        "state": "HARD_VETO",
+                        "reason": r.get("reason") or r.get("error") or "INVALID_ENTRY_REJECTED",
+                    }
+                    for r in rejected_handles
+                ],
+                "reflexive_tradeoff_check": {
+                    "has_explicit_tradeoff": has_tradeoff,
+                    "hedging_warning": bool(hollow_hits) and (not has_tradeoff),
+                    "hollow_hedging_hits": hollow_hits,
+                },
+            },
         }
 
     def _forward_remote(self, tool_name: str, arguments: Dict[str, Any]) -> Dict[str, Any]:

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "veriscope-mcp"
-version = "2.2.0"
+version = "2.3.0"
 description = "MCP 2.0 Cryptographic Bibliographic Index, Epistemic Compiler & Session Replay Engine for AI Agents"
 readme = "README.md"
 license = { text = "MIT" }

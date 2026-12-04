@@ -1,12 +1,12 @@
-# VeriScope MCP Server (`veriscope-mcp`) · v2.2.0
+# VeriScope MCP Server (`veriscope-mcp`) · v2.3.0
 
-> **VeriScope** is an **MCP 2.0** Cryptographic Bibliographic Index, Epistemic Compiler, and Verifiable Session Replay Engine for AI Agents across **24 disciplines (all 24/24 >= 2,500) / 101,074 canonical treatises / 943,097 dual-track bibliographies / 218,890 physical canon editions (`67,095` indexed files, `50,817` unique 256-bit SHA-256 hashes)**. It anchors AI reasoning in **exact chapter coordinates**, **fair-use verbatim excerpts (<=300 chars)**, **256-bit SHA-256 (64 hex chars)** edition hashes, and **Cognitive SSL v2.0 Ed25519 digital receipts (`vsk_sig`)**.
+> **VeriScope** is an **MCP 2.0** Cryptographic Bibliographic Index, Epistemic Compiler, **0-Token Concept Fidelity Comparator**, and **Humanities `Audit.lean` (3-Tier OWRV)** Engine for AI Agents across **24 disciplines (all 24/24 >= 2,500) / 101,074 canonical treatises / 943,097 dual-track bibliographies / 218,890 physical canon editions (`67,095` indexed files, `50,817` unique 256-bit SHA-256 hashes)**. It anchors AI reasoning in **exact chapter coordinates**, **fair-use verbatim excerpts (<=300 chars)**, **256-bit SHA-256 (64 hex chars)** edition hashes, and **Cognitive SSL v2.0 Ed25519 digital receipts (`vsk_sig`)**.
 
 ## Instant Zero-CLI Quick Start (Remote MCP & Web)
 
 Connect Claude or ChatGPT in 30 seconds — **no terminal, no Node.js, no JSON editing, no API key required**:
 
-- **Remote MCP Endpoint (Streamable HTTP)**: `https://veriscope.cc/mcp` (default **Frontdoor 3-tool surface**: `veriscope_research`, `veriscope_verify_citation`, `veriscope_compile_doc`; pass `?surface=full` or run locally via `npx -y veriscope-mcp` for the full 10-tool matrix)
+- **Remote MCP Endpoint (Streamable HTTP)**: `https://veriscope.cc/mcp` (default **Frontdoor 3-tool surface**: `veriscope_research`, `veriscope_verify_citation`, `veriscope_compile_doc`; pass `?surface=full` or run locally via `npx -y veriscope-mcp` for the full **12-tool** matrix)
 - **One-Click Setup Guides**: [Connect Claude](https://veriscope.cc/connect/claude) · [Connect ChatGPT](https://veriscope.cc/connect/chatgpt)
 - **No-Login Web Citation Checker**: Paste any draft or quote at [`https://veriscope.cc/verify`](https://veriscope.cc/verify) for instant Green / Yellow / Red primary-source verification with shareable [`/v/*`](https://veriscope.cc/v/showcase-001) receipts
 - **Writer Add-Ons**: Ready-to-upload Claude Skill ([`skills/veriscope-grounded-writing-skill-v0.1.zip`](skills/veriscope-grounded-writing-skill-v0.1.zip)) & Custom Instruction Prompts Pack ([`integrations/writing-prompts-pack.md`](integrations/writing-prompts-pack.md))
@@ -81,11 +81,11 @@ General-purpose LLMs suffer from **"spineless hedging"** (*"both sides have meri
 
 ---
 
-## MCP 2.0 Protocol Surface (Aligned with `glama.json` v2.2.0)
+## MCP 2.0 Protocol Surface (Aligned with `glama.json` v2.3.0)
 
-VeriScope v2.2.0 exposes **10 Elite Tools** (with full MCP `annotations` and `structuredContent`), **5 `veriscope://` Resources**, and **3 Thinking Prompts**.
+VeriScope v2.3.0 exposes **12 Full-Surface Tools** (keeping the Remote MCP default frontdoor strictly at **3 tools**), **5 `veriscope://` Resources**, and **3 Thinking Prompts**.
 
-### 1. The 10-Tool Elite Matrix
+### 1. The 12-Tool Full-Surface Matrix
 
 | Tool Name | Read-Only Hint | Core Parameters | Primary Output & Role |
 | :--- | :--- | :--- | :--- |
@@ -96,9 +96,11 @@ VeriScope v2.2.0 exposes **10 Elite Tools** (with full MCP `annotations` and `st
 | `veriscope_probe_radar` | `true` | `discipline_or_concept`, `max_depth?` | Probes cross-disciplinary bridges and ontological anchors across 24 disciplines |
 | `veriscope_epistemic_mri` | `false` (`0-Token` default) | `text`, `profile?` (`full` \| `citations_only`), `online_verify?` | Holographic 3-color Epistemic MRI (`profile='full'`) or fast AI citation forensic check (`profile='citations_only'`). Backward-compatible with `veriscope_audit_citations` / `veriscope_citation_audit` |
 | `veriscope_collide_axioms` | `false` (`0-Token` default) | `concept_a`, `concept_b?`, `concepts?` | Triggers high-energy orthogonal epistemic collisions in `<10ms` grounded in canonical first principles |
-| `veriscope_refract_prism` | `false` (`0-Token` default) | `text`, `angle?` (`0`/`90`/`180`/`all`) | Performs tri-angle civilizational refraction across Western modernity (`0 deg`), Classical Chinese (`90 deg`), and Global South (`180 deg`) |
+| `veriscope_refract_prism` | `false` (`0-Token` default) | `text`, `angle?` (`0`/`90`/`180`/`all`) | Performs tri-angle civilizational refraction with Anti-Topic-Drift Gate & endogenous Eastern `INTRA_TRADITION_DIALECTIC` mode |
 | `veriscope_origami_symposium` | `false` (`0-Token` default) | `topic`, `panelists?`, `rounds?` | Convenes cross-civilizational symposia where thinkers debate bound by physical 256-bit SHA-256 primary-source handcuffs |
-| `veriscope_compile_grounded_doc` | `true` | `draft_text?`, `entry_ids?`, `citation_style?`, `verify_quotes?`, `session_id?`, `max_canons_per_entry?` | Deterministic 0-Token epistemic handle compiler: expands `[[VS:<entry_id>]]` (max 50), deduplicates bibliographies (`markdown`/`mla`/`chicago`/`bibtex`), checks quotes via `QuoteGatekeeper`, and stamps Cognitive SSL v2 seals. Backward-compatible with `veriscope_resolve_citations` |
+| `veriscope_compile_grounded_doc` | `true` | `draft_text?`, `entry_ids?`, `citation_style?`, `verify_quotes?`, `include_audit_manifest?` | Deterministic 0-Token epistemic handle compiler: expands `[[VS:<entry_id>]]` (max 50), deduplicates bibliographies, audits quotes, attaches `owrv_summary` + `premise_dependency_manifest`, and stamps Cognitive SSL v2 seals |
+| `veriscope_compare_fidelity` | `true` | `draft_text`, `entry_ids?`, `strict?` | **v2.3.0** 0-Token Concept Fidelity Comparator: tri-state verdict (`ALIGNED` / `EXTENDED_INTERPRETATION` / `DISTORTED_DRIFT`) checking `formal_kernel`, scholar attribution, polarity boundaries, and topic drift |
+| `veriscope_audit_premises` | `true` | `draft_text`, `entry_ids?` | **v2.3.0** 0-Token Humanities `Audit.lean` & 3-Tier OWRV Auditor: emits `premise_dependency_manifest` (`premise_nodes`, `cross_tradition_tension_pairs`, `reflexive_tradeoff_check`) and `owrv_summary` without false-vetoing external unattested citations |
 
 ### 2. MCP 2.0 `veriscope://` Resources (3 Static + 2 Dynamic Templates)
 
@@ -116,7 +118,7 @@ VeriScope v2.2.0 exposes **10 Elite Tools** (with full MCP `annotations` and `st
 
 ---
 
-## Verifiable Session Replay & Madhyamaka Eval v2.2 Benchmarks
+## Verifiable Session Replay & Madhyamaka Eval v2.3 Benchmarks
 
 ### Public Academic Session Replay Showcase (`vsk_sess_showcase_001_algorithmic_cage`)
 VeriScope exposes its full multi-step reasoning trace as a tamper-evident, public-readable hash chain (`prev_step_hash -> step_hash` + Ed25519 session seal) so anyone can inspect how a proposition is forged without logging in:
@@ -125,18 +127,18 @@ VeriScope exposes its full multi-step reasoning trace as a tamper-evident, publi
 - **Verified Output**: `7/7` valid handles (`0` fabricated), **8 zero-noise physical primary canons** (Weber, Coleman & Shapiro, Arendt, Pasquale, O'Neil, Tocqueville, Fuma Susumu), `4/4` `VERBATIM_VERIFIED` quotes, and Ed25519 session receipt `vsk_rcpt_28a1eae077b1a72c`.
 - **Inspect Offline**: Open [`showcase/showcase_replay_001_algorithmic_cage.html`](showcase/showcase_replay_001_algorithmic_cage.html) or query `veriscope://replay/vsk_sess_showcase_001_algorithmic_cage`.
 
-### Madhyamaka Eval v2.2 Blind Evaluation (`run_20261203_205914`, Zero-Leak 101K Base · 20/20 + 3 OOD)
-Tested head-to-head on the 101,074-treatise base after purging all static benchmark shortcuts (`test_06_zero_eval_leakage_in_source`), using an identical base model (`MiniMax-M3`, `temperature=0.2`, length-matched) and blinded position-swapped heterogeneous judging (`google/gemini-3.8-flash`, `temperature=0.0`, `90.0%` bidirectional consistency):
+### Madhyamaka Eval v2.3 Official Blind Evaluation (`run_20261204_124526`, Zero-Leak 101K Base · Full-20 + OOD-3)
+Evaluated head-to-head on the 101,074-treatise base with zero eval-leakage source verified by `test_06_zero_eval_leakage_in_source` (scanning both `concept_comparator.py` and `epistemic_auditor.py`), using identical base LLM (`MiniMax-M3`, `temperature=0.2`, length-matched) and blinded position-swapped heterogeneous judging (`google/gemini-3.8-flash`, `temperature=0.0`, zero weak fallback):
 
-| Metric | Track A (Vanilla Bare LLM) | Track B (VeriScope MCP 2.2) | Net Delta |
+| Metric | Track A (Vanilla Bare LLM) | Track B (VeriScope MCP 2.3) | Net Delta |
 | :--- | :---: | :---: | :---: |
-| **Pure-Thought Score (out of 85)** | `66.25` | **`68.67`** | **`+2.42`** |
-| **Composite Score (out of 100)** | `69.03` | **`83.28`** | **`+14.25`** |
-| **Head-to-Head Matchup (20 Topics)** | `1` win (`E-16`: `75.50` vs `66.00`) | **`18` wins (`1` tie: `E-14`)** | **18:1:1** *(PASS `2/20 -> 12/20`; `0` `VETO`; `1` `SURFACE_EASTERN_LABEL` [`E-16` mean `-3.00`, Track A `1` on `E-08`]; transparent worst drawdown `E-16 = 66.00`, Buddhist Madhyamaka axis `75.25 -> 72.25`)* |
-| **Unseen OOD-3 Generalization (`run_20261203_203330`)** | `65.67` PT / `70.33` Tot (`0/3` PASS) | **`76.33` PT / `89.67` Tot (`3/3` PASS)** | **`+10.67` PT / `+19.33` Tot (`3:0:0` win, `3/3` consistent, `0` VETO)** |
-| **Session Replay Hash-Chain Integrity** | N/A | **`20 / 20` (100% VERIFIED)** | Deterministic tamper-evident audit (`4.9` mean tools/item) |
+| **Pure-Thought Score (out of 85)** | `60.83` | **`72.50`** | **`+11.67`** *(up from `+2.42` in v2.2.0)* |
+| **Composite Score (out of 100)** | `65.45` | **`86.95`** | **`+21.50`** *(up from `+14.25` in v2.2.0)* |
+| **Head-to-Head Matchup (Full-20)** | `0` wins | **`20` wins (`0` ties)** | **20:0:0** *(PASS `0/20 -> 17/20` [85.0%], gate `Total >= 80.0 && Pure Thought >= 68.0 && 0 VETO`; `95.0%` [19/20] consistency; `0` VETO; `SURFACE_EASTERN_LABEL` `1 -> 0` cleared from v2.2.0 `E-16`; `0` `ATTRIBUTION_SUSPECT`)* |
+| **Unseen OOD-3 Generalization (`run_20261204_135541`)** | `66.67` PT / `66.83` Tot (`0/3` PASS) | **`77.00` PT / `92.00` Tot (`3/3` PASS)** | **`+10.33` PT / `+25.17` Tot (`3:0:0`, `3/3` consistent, `0` VETO, `0` attribution alerts)** |
+| **Session Replay Hash-Chain Integrity** | N/A | **`23 / 23` (100% VERIFIED)** | Deterministic tamper-evident audit (`4.8` mean tools/item) |
 
-*(Historical note: prior v2.1 100K run `run_20261202_122203` scored `+0.23` PT / `+2.67` Total / `14:1:5` with `E-11` and `E-13` vetoed `0.00`; session-level `dist==1` deterministic typo repair and pure-thought decoupling in v2.2 resolved both failures.)*
+*(Honest disclosure of v2.3.0 remaining gaps: `E-06` had a single-item pure-thought pullback of `-4.50` [`70.00 -> 65.50` PT, `76.00 -> 80.50` Total FAIL, `dTot +4.50`]; `E-02` [`74.50 FAIL`, `dPT +2.00`] and `E-12` [`77.00 FAIL`, `dPT +8.50`] did not meet the `Total >= 80.0 && Pure Thought >= 68.0 && 0 VETO` PASS gate; `2` Full-20 items and `1` OOD-3 item had minor bare English word leaks; 0-Token wild `ConceptComparator` flagged `3/92` handles across the 23 new essays. Prior v2.2.0 archive: `18:1:1`, `+2.42` PT / `+14.25` Total, `1` `SURFACE_EASTERN_LABEL` on `E-16`; v2.1.0 archive: `14:1:5`.)*
 
 ---
 

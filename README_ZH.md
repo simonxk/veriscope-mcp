@@ -1,12 +1,12 @@
-# 真镜 VeriScope MCP Server (`veriscope-mcp`) · v2.2.0
+# 真镜 VeriScope MCP Server (`veriscope-mcp`) · v2.3.0
 
-> **真镜（VeriScope）** 是面向 AI Agents、学者与高阶写作者的 **MCP 2.0 密码学文献索引、思想句柄编译器与可验真 Session Replay 引擎**。依托 **24 学科（24/24 全科 `>= 2,500`） / 101,074 篇权威专论 / 943,097 条双轨书目 / 218,890 部实物原本（`67,095` 物理入库文件、`50,817` 唯一 256-bit SHA-256 散列）**，通过**精确章节坐标**、**合理使用原文切片（<=300 字）**、**256 位 SHA-256（64 位十六进制）版本散列**与 **Cognitive SSL v2.0 Ed25519 防篡改签名凭证（`vsk_sig`）**，彻底消除大模型幻觉、黑话空话与“无骨骑墙”式平庸综述。
+> **真镜（VeriScope）** 是面向 AI Agents、学者与高阶写作者的 **MCP 2.0 密码学文献索引、思想句柄编译器、0-Token 概念保真比对器与人文版 `Audit.lean`（三态 OWRV）引擎**。依托 **24 学科（24/24 全科 `>= 2,500`） / 101,074 篇权威专论 / 943,097 条双轨书目 / 218,890 部实物原本（`67,095` 物理入库文件、`50,817` 唯一 256-bit SHA-256 散列）**，通过**精确章节坐标**、**合理使用原文切片（<=300 字）**、**256 位 SHA-256（64 位十六进制）版本散列**与 **Cognitive SSL v2.0 Ed25519 防篡改签名凭证（`vsk_sig`）**，彻底消除大模型幻觉、黑话空话与“无骨骑墙”式平庸综述。
 
 ## 零命令行 30 秒直连（Remote MCP ＆ 免登录网页验真）
 
 无需终端、无需安装 Node.js、无需改写 JSON 配置、免 API Key 即刻使用：
 
-- **Remote MCP 托管端点（Streamable HTTP）**：`https://veriscope.cc/mcp`（默认暴露**前门 3 工具**：`veriscope_research`、`veriscope_verify_citation`、`veriscope_compile_doc`；本地 `npx -y veriscope-mcp` 或 `?surface=full` 开放完整 10 工具矩阵）
+- **Remote MCP 托管端点（Streamable HTTP）**：`https://veriscope.cc/mcp`（默认暴露**前门 3 工具**：`veriscope_research`、`veriscope_verify_citation`、`veriscope_compile_doc`；本地 `npx -y veriscope-mcp` 或 `?surface=full` 开放完整 **12 工具**矩阵）
 - **一键接入指南**：[Claude 网页/桌面端接入](https://veriscope.cc/connect/claude) · [ChatGPT 接入](https://veriscope.cc/connect/chatgpt)
 - **免登录粘贴验真台**：直接打开 [`https://veriscope.cc/verify`](https://veriscope.cc/verify) 粘贴草稿或名言，秒出绿/黄/红原典核验与可点击公开验证短链（[`/v/showcase-001`](https://veriscope.cc/v/showcase-001)）
 - **写作者工具包**：即装即用的 Claude Skill（[`skills/veriscope-grounded-writing-skill-v0.1.zip`](skills/veriscope-grounded-writing-skill-v0.1.zip)）与写作提示词包（[`integrations/writing-prompts-pack.md`](integrations/writing-prompts-pack.md)）
@@ -79,11 +79,11 @@
 
 ---
 
-## MCP 2.0 协议矩阵（与 `glama.json` v2.2.0 严格对齐）
+## MCP 2.0 协议矩阵（与 `glama.json` v2.3.0 严格对齐）
 
-真镜 v2.2.0 全面遵循 **MCP 2.0** 规范，提供 **10 大精锐工具**（全员配备标准 `annotations` 与 `structuredContent`）、**5 项 `veriscope://` 资源原语**与 **3 套参数化 Prompts**。
+真镜 v2.3.0 全面遵循 **MCP 2.0** 规范，在 `surface="full"` 提供 **12 大精锐工具**（远端默认 `surface="frontdoor"` 严格保持 **3 工具**不膨胀）、**5 项 `veriscope://` 资源原语**与 **3 套参数化 Prompts**。
 
-### 1. 十大精锐主权工具矩阵
+### 1. 十二大精锐主权工具矩阵
 
 | 标准工具名 | 只读标注 (`readOnlyHint`) | 核心输入参数 | 核心输出载荷与职责（100% 向下兼容历史别名） |
 | :--- | :--- | :--- | :--- |
@@ -94,9 +94,11 @@
 | `veriscope_probe_radar` | `true` | `discipline_or_concept`, `max_depth?` | **跨学科突触雷达**：扫描 24 学科连接覆盖与本体锚点，定位跨界盲区 |
 | `veriscope_epistemic_mri` | `false`（默认 0-Token） | `text`, `profile?` (`full` \| `citations_only`), `online_verify?` | **思想核磁共振与引文体检**：`full` 执行绿/黄/红三色全景体检；`citations_only` 极速查杀幻觉引文与张冠李戴（向下兼容 `veriscope_audit_citations` / `veriscope_citation_audit`） |
 | `veriscope_collide_axioms` | `false`（默认 0-Token） | `concept_a`, `concept_b?`, `concepts?` | **思想对撞机**：`<10ms` 触发正交反公理高能对撞，输出同构共振、不可通约撕裂与超验命题 |
-| `veriscope_refract_prism` | `false`（默认 0-Token） | `text`, `angle?` (`0`/`90`/`180`/`all`) | **文明棱镜**：沿 0 度西方原生、90 度华夏古典、180 度全球南方三角度进行思想双缝干涉折射 |
+| `veriscope_refract_prism` | `false`（默认 0-Token） | `text`, `angle?` (`0`/`90`/`180`/`all`) | **文明棱镜（含防跑题门控与内生东方同宗辩难）**：沿 0/90/180 度折射，命中 7 大东方亚传统时自动切换 `INTRA_TRADITION_DIALECTIC` 同宗宿敌辩难 |
 | `veriscope_origami_symposium` | `false`（默认 0-Token） | `topic`, `panelists?`, `rounds?` | **万世圆桌**：召集跨文明历代思想家围绕现代命题展开戴着 256 位 SHA-256 物理真迹手铐的辩论 |
-| `veriscope_compile_grounded_doc` | `true` | `draft_text?`, `entry_ids?`, `citation_style?`, `verify_quotes?`, `session_id?`, `max_canons_per_entry?` | **思想句柄编译器**：确定性 0-Token 编译 `[[VS:<entry_id>]]` 句柄或 `entry_ids`（上限 50），执行 `QuoteGatekeeper` 原句守门与 `markdown`/`mla`/`chicago`/`bibtex` 去重排版并签发 Cognitive SSL v2 钢印（兼容 `veriscope_resolve_citations`） |
+| `veriscope_compile_grounded_doc` | `true` | `draft_text?`, `entry_ids?`, `citation_style?`, `verify_quotes?`, `include_audit_manifest?` | **思想句柄编译器**：确定性 0-Token 编译 `[[VS:<entry_id>]]` 句柄或 `entry_ids`（上限 50），执行 `QuoteGatekeeper` 守门、附加人文版 `Audit.lean` 前提清单与三态 OWRV 汇总并签发 Cognitive SSL v2 钢印 |
+| `veriscope_compare_fidelity` | `true` | `draft_text`, `entry_ids?`, `strict?` | **v2.3.0 概念保真比对器（0-Token）**：对照词条 `formal_kernel`、学者归属与辩证边界输出三态裁决（`ALIGNED` / `EXTENDED_INTERPRETATION` / `DISTORTED_DRIFT`） |
+| `veriscope_audit_premises` | `true` | `draft_text`, `entry_ids?` | **v2.3.0 人文版 `Audit.lean` 与三态 OWRV 审计器（0-Token）**：输出前提依赖树、跨传统张力配对、反身性代价检验与开放世界三态汇总，诚实声明库外引文而不误杀 |
 
 ### 2. MCP 2.0 `veriscope://` 资源原语（3 静态 + 2 动态模板）
 
@@ -114,7 +116,7 @@
 
 ---
 
-## 公开学术版 Session Replay 样板与 Madhyamaka Eval v2.2 盲测实证
+## 公开学术版 Session Replay 样板与 Madhyamaka Eval v2.3 盲测实证
 
 ### 首条免登录公开学术版 Session Replay 样板（`vsk_sess_showcase_001_algorithmic_cage`）
 真镜将工具推演过程本身铸造成可公开围观的链式密码学回放（`prev_step_hash -> step_hash` + Ed25519 会话封签），让未登录、未付费的旁观者一键审阅“千钧鼎如何锻打一个命题”：
@@ -123,18 +125,18 @@
 - **零杂音物理实证**：`7/7` 句柄零拦截，参考文献按 `canon_sha256` 全局去重收敛为 **8 部权威原著**（韦伯、Coleman & Shapiro、阿伦特、帕斯奎尔、欧尼尔、托克维尔、夫马进），`4/4` 直接引语通过 `QuoteGatekeeper` 逐字核验（`VERBATIM_VERIFIED`），整稿与会话均加盖 Ed25519 封签（`vsk_rcpt_28a1eae077b1a72c`）。
 - **离线围观样板**：直接打开 [`showcase/showcase_replay_001_algorithmic_cage.html`](showcase/showcase_replay_001_algorithmic_cage.html) 或读取 `veriscope://replay/vsk_sess_showcase_001_algorithmic_cage`。
 
-### Madhyamaka Eval v2.2 全量 20 题 + 域外 OOD-3 双盲实证（零小抄纯净 101K 底座 · `run_20261203_205914`）
-在 **101,074 篇全科达标底座** 与 **零静态解题小抄源码（`test_06_zero_eval_leakage_in_source` 全过）** 下，采用 **同一底模**（`MiniMax-M3`，`temperature=0.2`，纯正文字数对齐）与异构强裁判（`google/gemini-3.8-flash`，`temperature=0.0`）双向换位盲审（双向位置一致率 **`90.0%`**，`18/20`）：
+### Madhyamaka Eval v2.3 全量 20 题 + 域外 OOD-3 官方双盲实证（零小抄纯净 101K 底座 · `run_20261204_124526`）
+在 **101,074 篇全科达标底座** 与 **零考题泄露纯净源码（`test_06_zero_eval_leakage_in_source` 同步覆盖 `concept_comparator.py` 与 `epistemic_auditor.py`）** 下，采用 **同一底模**（`MiniMax-M3`，`temperature=0.2`，纯正文字数对齐）与异构强裁判（`google/gemini-3.8-flash`，`temperature=0.0`，零弱模型降级）双向换位盲审：
 
-| 评测指标 | Track A（裸底模） | Track B（真镜 MCP 2.2） | 净增 / 表现 |
+| 评测指标 | Track A（裸底模） | Track B（真镜 MCP 2.3） | 净增 / 表现 |
 | :--- | :---: | :---: | :---: |
-| **纯思想均值（满分 85）** | `66.25` | **`68.67`** | **`+2.42`** |
-| **总分均值（满分 100）** | `69.03` | **`83.28`** | **`+14.25`** |
-| **全量 20 题胜负比** | `1` 胜（`E-16`: `75.50` vs `66.00`） | **`18` 胜（`1` 平：`E-14`）** | **18:1:1** *（达标率 `2/20 -> 12/20`；`0` VETO；`1` 题 `SURFACE_EASTERN_LABEL` [Track B `E-16` Pass 1 `-6.0` / 均值 `-3.00`，Track A `E-08` 双轮 `-6.0`]；诚实披露最大回撤 `E-16 = 66.00`，佛教之中观轴 `75.25 -> 72.25`）* |
-| **域外未见 3 题泛化验证（OOD-3 · `run_20261203_203330`）** | `65.67` PT / `70.33` 总分（`0/3` 达标） | **`76.33` PT / `89.67` 总分（`3/3` 达标）** | **`+10.67` 纯思想 / `+19.33` 总分（`3:0:0` 全胜，`3/3` 一致，`0` VETO）** |
-| **Session Replay 哈希链完整率** | N/A | **`20 / 20` (100%)** | 全程链式存证无断链、无篡改（均值 `4.9` 次工具调用） |
+| **纯思想均值（满分 85）** | `60.83` | **`72.50`** | **`+11.67`** *（较 v2.2.0 `+2.42` 跃升 `+9.25`）* |
+| **总分均值（满分 100）** | `65.45` | **`86.95`** | **`+21.50`** *（较 v2.2.0 `+14.25` 跃升 `+7.25`）* |
+| **全量 20 题胜负比** | `0` 胜 | **`20` 胜（`0` 平）** | **20:0:0** *（达标率 `0/20 -> 17/20` [85.0%]，门槛 `Total >= 80.0 && Pure Thought >= 68.0 && 0 VETO`；双向一致率 **`95.0%`** [19/20]；`0` VETO；`SURFACE_EASTERN_LABEL` 由 v2.2.0 `1` 清零至 `0`；`0` `ATTRIBUTION_SUSPECT`）* |
+| **域外未见 3 题泛化验证（OOD-3 · `run_20261204_135541`）** | `66.67` PT / `66.83` 总分（`0/3` 达标） | **`77.00` PT / `92.00` 总分（`3/3` 达标）** | **`+10.33` 纯思想 / `+25.17` 总分（`3:0:0` 全胜，`3/3` 一致，`0` VETO，`0` 归属告警）** |
+| **Session Replay 哈希链完整率** | N/A | **`23 / 23` (100%)** | 全程链式存证无断链、无篡改（均值 `4.8` 次工具调用） |
 
-*（历史注释：前代 v2.1 100K 运行 `run_20261202_122203` 为 +0.23 / +2.67 / 14:1:5 含 `E-11` 与 `E-13` VETO 归零；v2.2 通过会话级 `dist==1` 句柄自愈与纯思想内核去过拟合，彻底消除 VETO 并实现纯思想泛化跃升。）*
+*（诚实披露残余短板：Full-20 中 `E-06` 出现唯一单题纯思想回撤 `-4.50` [`70.00 -> 65.50` PT，总分 `76.00 -> 80.50 FAIL`，`dTot +4.50`]；`E-02` [`74.50 FAIL`，`dPT +2.00`] 与 `E-12` [`77.00 FAIL`，`dPT +8.50`] 未满足 `Total >= 80.0 && Pure Thought >= 68.0 && 0 VETO` 达标门槛；Full-20 含 `2` 题 `3` 处、OOD-3 含 `1` 题 `1` 处轻微裸英文词漏出；0-Token 野生 `ConceptComparator` 在新 23 篇中检出 `3/92` 句柄失真。前代存档：v2.2.0 为 `18:1:1` / `+2.42` PT / `+14.25` 总分 / `1` 例 `SURFACE_EASTERN_LABEL` [`E-16`]；v2.1.0 为 `14:1:5`。）*
 
 ---
 

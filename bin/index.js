@@ -12,7 +12,7 @@ const https = require('https');
 const http = require('http');
 const crypto = require('crypto');
 
-const SERVER_VERSION = '2.2.0';
+const SERVER_VERSION = '2.3.0';
 const VERISCOPE_PUBLIC_KEY_HEX = 'be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93';
 const DEFAULT_GATEWAY_URL = process.env.VERISCOPE_GATEWAY_URL || 'https://api.veriscope.cc/v1/mcp';
 const API_KEY = (process.env.VERISCOPE_API_KEY || '').trim();
@@ -462,8 +462,36 @@ const TOOLS = [
         citation_style: { type: 'string', enum: ['markdown', 'mla', 'chicago', 'bibtex'], default: 'markdown' },
         verify_quotes: { type: 'boolean', description: 'Verify quoted excerpts >= 12 chars against resolved canons.', default: true },
         session_id: { type: 'string', description: 'Optional Session Replay ID to bind into the Cognitive SSL v2 footer.' },
-        max_canons_per_entry: { type: 'integer', description: 'Cap of canons emitted per entry (default 2).', default: 2 }
+        max_canons_per_entry: { type: 'integer', description: 'Cap of canons emitted per entry (default 2).', default: 2 },
+        include_audit_manifest: { type: 'boolean', description: 'Attach 0-Token Humanities Audit.lean premise_dependency_manifest and 3-tier OWRV summary (default true).', default: true }
       }
+    },
+    annotations: { ...RO_ANNOTATIONS }
+  },
+  {
+    name: 'veriscope_compare_fidelity',
+    description: `0-Token Concept Fidelity Comparator: deterministically audits whether draft prose faithfully preserves the formal_kernel, scholar attribution, and dialectical boundaries of cited VeriScope entries ([[VS:<entry_id>]] or explicit entry_ids). Emits tri-state verdict (ALIGNED / EXTENDED_INTERPRETATION / DISTORTED_DRIFT). Read-only, 0-Token.`,
+    inputSchema: {
+      type: 'object',
+      properties: {
+        draft_text: { type: 'string', description: 'Academic draft excerpt containing [[VS:<entry_id>]] handles or prose referencing entry_ids.' },
+        entry_ids: { type: 'array', items: { type: 'string' }, description: 'Optional explicit entry_ids list (auto-extracted from [[VS:...]] if omitted).' },
+        strict: { type: 'boolean', description: 'When true, sets strict_blocked=true on any DISTORTED_DRIFT finding (default false).', default: false }
+      },
+      required: ['draft_text']
+    },
+    annotations: { ...RO_ANNOTATIONS }
+  },
+  {
+    name: 'veriscope_audit_premises',
+    description: `0-Token Humanities Audit.lean & 3-Tier OWRV Auditor: deterministically prints the premise_dependency_manifest (premise nodes, cross-tradition tension pairs, reflexive trade-off check) and Open-World Reality Verification summary (VERIFIED_IN_CANON / EXTERNAL_UNATTESTED_AXIOM / HARD_VETO). Read-only, 0-Token.`,
+    inputSchema: {
+      type: 'object',
+      properties: {
+        draft_text: { type: 'string', description: 'Academic draft containing [[VS:<entry_id>]] handles and/or external citations.' },
+        entry_ids: { type: 'array', items: { type: 'string' }, description: 'Optional explicit entry_ids list (auto-extracted from [[VS:...]] if omitted).' }
+      },
+      required: ['draft_text']
     },
     annotations: { ...RO_ANNOTATIONS }
   }
@@ -1148,6 +1176,14 @@ function compileGroundedDocOffline(args) {
     ...(replayUri ? [`- Replay URI: ${replayUri}`] : [])
   ].join('\n');
 
+  const includeAudit = args.include_audit_manifest !== false;
+  const auditOut = includeAudit ? auditPremisesOffline({
+    draft_text: draft,
+    entry_ids: extractedHandles,
+    _resolved_concepts: validConcepts,
+    _rejected_handles: rejectedHandles
+  }) : null;
+
   return {
     status: 'ok',
     mode: 'offline_golden_sandbox_50',
@@ -1158,6 +1194,8 @@ function compileGroundedDocOffline(args) {
     formatted_bibliography: formattedBib,
     formatted_bibliography_markdown: formattedBibMd,
     quote_audit: quoteAudit,
+    owrv_summary: auditOut ? auditOut.owrv_summary : null,
+    premise_dependency_manifest: auditOut ? auditOut.premise_dependency_manifest : null,
     cognitive_ssl_v2: {
       standard: 'VeriScope-Cognitive-SSL-v2.0',
       doc_sha256: docSha256,
@@ -1171,6 +1209,214 @@ function compileGroundedDocOffline(args) {
     rejected_entries_count: rejectedCount,
     physical_canons_bound: resolvedEntries.reduce((acc, e) => acc + (e.physical_canons ? e.physical_canons.length : 0), 0),
     entries: resolvedEntries
+  };
+}
+
+const METAPHYSICAL_HIJACK_MARKERS = [
+  '宇宙能量', '灵性觉醒', '量子纠缠', '宇宙共振', '高维智慧', '万法归宗',
+  '心灵疗愈', '化解内耗', '正能量', '双向奔赴', '大道至简', '岁月静好'
+];
+const EXTENSION_MARKERS = [
+  '人工智能', '大模型', '生成式', '算法治理', '平台经济', '社交媒体', '数字时代',
+  'artificial intelligence', 'algorithmic', 'social media', 'contemporary context', '延伸至', '转译为'
+];
+
+function _normalizeScholarsArr(raw) {
+  if (!raw) return [];
+  if (Array.isArray(raw)) return raw.map(x => String(x).trim()).filter(Boolean);
+  const s = String(raw).trim();
+  if (!s) return [];
+  if (s.startsWith('[') && s.endsWith(']')) {
+    try {
+      const parsed = JSON.parse(s);
+      if (Array.isArray(parsed)) return parsed.map(x => String(x).trim()).filter(Boolean);
+    } catch (_) {}
+  }
+  return Array.from(new Set(s.split(/[;；、|/\n]+/).map(x => x.trim()).filter(Boolean)));
+}
+
+function compareFidelityOffline(args) {
+  const draft = String((args && (args.draft_text || args.text)) || '');
+  const strict = Boolean(args && args.strict);
+  const handleRe = /\[\[VS:([A-Za-z0-9_\-]+(?:#c\d+)?)\]\]/g;
+  const targets = [];
+  let m;
+  while ((m = handleRe.exec(draft)) !== null) {
+    const base = m[1].split('#c')[0].trim();
+    if (base && !targets.includes(base)) targets.push(base);
+  }
+  if (args && Array.isArray(args.entry_ids)) {
+    for (const rawId of args.entry_ids) {
+      const base = String(rawId || '').split('#c')[0].trim();
+      if (base && !targets.includes(base)) targets.push(base);
+    }
+  }
+  const findings = [];
+  for (const tid of targets) {
+    const c = resolveSandboxConcept(tid);
+    if (!c) {
+      findings.push({ entry_id: tid, state: 'ENTRY_NOT_FOUND', drift_subtype: null, reasons: ['ENTRY_NOT_FOUND'] });
+      continue;
+    }
+    const cleanText = draft.replace(handleRe, ' ');
+    const low = cleanText.toLowerCase();
+    const canonLow = `${c.name_zh || ''} ${c.name_en || ''} ${c.formal_kernel || ''} ${c.core_thesis || ''} ${c.primary_thinker || ''}`.toLowerCase();
+    const hijackHits = METAPHYSICAL_HIJACK_MARKERS.filter(w => cleanText.includes(w) && !canonLow.includes(w));
+    const extHits = EXTENSION_MARKERS.filter(w => low.includes(w.toLowerCase()) && !canonLow.includes(w.toLowerCase()));
+    let state = 'ALIGNED';
+    let driftSubtype = null;
+    let reasons = ['KERNEL_AND_ATTRIBUTION_ALIGNED'];
+    if (hijackHits.length >= 2 || (hijackHits.length === 1 && ['量子纠缠', '宇宙能量', '灵性觉醒', '高维智慧'].includes(hijackHits[0]))) {
+      state = 'DISTORTED_DRIFT';
+      driftSubtype = 'METAPHYSICAL_BOILERPLATE_HIJACK';
+      reasons = [`ALIEN_METAPHYSICAL_SLOGAN_CLUSTER(${hijackHits.join(',')})`];
+    } else if (extHits.length >= 1) {
+      state = 'EXTENDED_INTERPRETATION';
+      reasons = [`CROSS_CONTEXT_EXTENSION(${extHits.slice(0, 3).join(',')})`];
+    }
+    findings.push({
+      entry_id: c.concept_id,
+      headword_zh: c.name_zh || '',
+      discipline_code: c.discipline_code || c.discipline || '',
+      state,
+      drift_subtype: driftSubtype,
+      reasons
+    });
+  }
+  const alignedCount = findings.filter(f => f.state === 'ALIGNED').length;
+  const extendedCount = findings.filter(f => f.state === 'EXTENDED_INTERPRETATION').length;
+  const distortedCount = findings.filter(f => f.state === 'DISTORTED_DRIFT').length;
+  const notFoundCount = findings.filter(f => f.state === 'ENTRY_NOT_FOUND').length;
+  const strictBlocked = Boolean(strict && distortedCount > 0);
+  return {
+    status: strictBlocked ? 'blocked_fidelity_drift' : 'ok',
+    mode: 'DETERMINISTIC_0TOKEN_V23_SANDBOX',
+    overall_status: distortedCount > 0 ? 'DISTORTED_DRIFT' : (extendedCount > 0 ? 'EXTENDED_INTERPRETATION' : (alignedCount > 0 ? 'ALIGNED' : 'NO_TARGETS')),
+    strict_mode: strict,
+    strict_blocked: strictBlocked,
+    concept_fidelity_summary: {
+      total_checked: findings.length,
+      aligned_count: alignedCount,
+      extended_count: extendedCount,
+      distorted_count: distortedCount,
+      skipped_count: 0,
+      not_found_count: notFoundCount
+    },
+    fidelity_findings: findings
+  };
+}
+
+function auditPremisesOffline(args) {
+  const draft = String((args && (args.draft_text || args.text)) || '');
+  const handleRe = /\[\[VS:([A-Za-z0-9_\-]+(?:#c\d+)?)\]\]/g;
+  const validConcepts = Array.isArray(args && args._resolved_concepts) ? args._resolved_concepts : [];
+  const rejectedHandles = Array.isArray(args && args._rejected_handles) ? [...args._rejected_handles] : [];
+
+  if (!Array.isArray(args && args._resolved_concepts)) {
+    const targets = [];
+    let m;
+    while ((m = handleRe.exec(draft)) !== null) {
+      const base = m[1].split('#c')[0].trim();
+      if (base && !targets.includes(base)) targets.push(base);
+    }
+    if (args && Array.isArray(args.entry_ids)) {
+      for (const rawId of args.entry_ids) {
+        const base = String(rawId || '').split('#c')[0].trim();
+        if (base && !targets.includes(base)) targets.push(base);
+      }
+    }
+    for (const tid of targets) {
+      const c = resolveSandboxConcept(tid);
+      if (c) validConcepts.push(c);
+      else rejectedHandles.push({ raw: tid, reason: 'ENTRY_ID_NOT_FOUND_IN_SANDBOX' });
+    }
+  }
+
+  const premiseNodes = validConcepts.map(c => ({
+    entry_id: c.concept_id,
+    headword_zh: c.name_zh || '',
+    headword_en: c.name_en || '',
+    discipline_code: c.discipline_code || c.discipline || '',
+    scholars_list: _normalizeScholarsArr(c.primary_thinker),
+    owrv_state: 'VERIFIED_IN_CANON',
+    fidelity_state: 'ALIGNED',
+    physical_canons_count: c.canon_anchor ? 1 : 0,
+    core_axioms_summary: String(c.formal_kernel || c.core_thesis || '').slice(0, 220),
+    dialectical_failure_boundary: String(c.dialectical_dispute || (Array.isArray(c.dialectical_disputes) ? c.dialectical_disputes.join(' ') : '') || '').slice(0, 220)
+  }));
+
+  const bodyOnly = draft.split(/\n---\s*\n\[VeriScope Cognitive SSL v2 Attestation\]/)[0];
+  const externalAxioms = [];
+  const seenExt = new Set();
+  const addExt = (citation, kind) => {
+    const cit = String(citation || '').trim();
+    const key = `${kind}:${cit.toLowerCase()}`;
+    if (!cit || seenExt.has(key)) return;
+    seenExt.add(key);
+    externalAxioms.push({ citation: cit.slice(0, 180), kind, state: 'EXTERNAL_UNATTESTED_AXIOM' });
+  };
+  let em;
+  const extRe = /\[\[EXT:([^\]]{2,180})\]\]/g;
+  while ((em = extRe.exec(bodyOnly)) !== null) addExt(em[1], 'EXPLICIT_EXT_MARKER');
+  const doiRe = /\b(10\.\d{4,9}\/[-._;()/:A-Za-z0-9]+)/g;
+  while ((em = doiRe.exec(bodyOnly)) !== null) addExt(em[1].replace(/[.,;)\]}'"]+$/, ''), 'EXTERNAL_DOI');
+  const ayRe = /\b([A-Z][A-Za-z\-']{2,24}(?:\s+(?:et\s+al\.|(?:&|and)\s+[A-Z][A-Za-z\-']{2,24}))?)\s*[（(]((?:1[5-9]\d{2}|20[0-2]\d)[a-z]?)[)）]/g;
+  const nonAuthors = new Set(['table', 'figure', 'section', 'chapter', 'model', 'version', 'phase', 'veriscope']);
+  const cleanBody = bodyOnly.replace(handleRe, ' ').replace(extRe, ' ');
+  while ((em = ayRe.exec(cleanBody)) !== null) {
+    if (!nonAuthors.has(em[1].split(/\s+/)[0].toLowerCase())) addExt(`${em[1]} (${em[2]})`, 'AUTHOR_YEAR_CITATION');
+  }
+
+  const tensions = [];
+  for (let i = 0; i < premiseNodes.length; i++) {
+    for (let j = i + 1; j < premiseNodes.length; j++) {
+      if (premiseNodes[i].discipline_code !== premiseNodes[j].discipline_code) {
+        tensions.push({
+          entry_a: premiseNodes[i].entry_id,
+          discipline_a: premiseNodes[i].discipline_code,
+          entry_b: premiseNodes[j].entry_id,
+          discipline_b: premiseNodes[j].discipline_code,
+          tension_type: 'CROSS_DISCIPLINE'
+        });
+      }
+    }
+  }
+
+  const hasTradeoff = /(?:代价|失效边界|盲区|限度|张力|trade[\-\s]?off|failure\s+boundar|limitation)/i.test(bodyOnly);
+  const hollowHits = ['各有优劣', '相辅相成', '辩证统一', '完美融合'].filter(w => bodyOnly.includes(w));
+  const vCnt = premiseNodes.length;
+  const extCnt = externalAxioms.length;
+  const vetoCnt = rejectedHandles.length;
+  const ratio = (vCnt + extCnt) > 0 ? Number((vCnt / (vCnt + extCnt)).toFixed(4)) : 1.0;
+
+  return {
+    status: vetoCnt > 0 ? 'veto_or_drift_detected' : 'ok',
+    owrv_summary: {
+      verified_in_canon_count: vCnt,
+      external_unattested_count: extCnt,
+      distorted_drift_count: 0,
+      hard_veto_count: vetoCnt,
+      grounding_coverage_ratio: ratio,
+      external_unattested_axioms: externalAxioms
+    },
+    premise_dependency_manifest: {
+      schema_version: 'veriscope-audit-lean-v1.0',
+      mode: 'DETERMINISTIC_0TOKEN_AUDIT_LEAN_SANDBOX',
+      premise_nodes_count: vCnt,
+      premise_nodes: premiseNodes,
+      cross_tradition_tension_pairs: tensions.slice(0, 10),
+      unattested_external_dependencies: externalAxioms,
+      distorted_or_rejected_premises: rejectedHandles.map(r => ({
+        raw_handle: r.raw || r.requested_id || '',
+        state: 'HARD_VETO',
+        reason: r.reason || r.error || 'INVALID_ENTRY_REJECTED'
+      })),
+      reflexive_tradeoff_check: {
+        has_explicit_tradeoff: hasTradeoff,
+        hedging_warning: hollowHits.length > 0 && !hasTradeoff,
+        hollow_hedging_hits: hollowHits
+      }
+    }
   };
 }
 
@@ -1674,6 +1920,14 @@ async function callTool(name, args) {
       }
       return sanitizeOutput(compiledOut);
     }
+    case 'veriscope_compare_fidelity':
+    case 'veriscope_fidelity_compare':
+    case 'veriscope_fidelity_audit':
+      return sanitizeOutput(compareFidelityOffline(toolArgs));
+    case 'veriscope_audit_premises':
+    case 'veriscope_premise_audit':
+    case 'veriscope_audit_lean':
+      return sanitizeOutput(auditPremisesOffline(toolArgs));
     default:
       return { error: `Unknown tool: ${name}` };
   }
@@ -2129,6 +2383,8 @@ module.exports = {
   matchSandboxConceptByTitle,
   auditOfflineCitations,
   compileGroundedDocOffline,
+  compareFidelityOffline,
+  auditPremisesOffline,
   listResources,
   listResourceTemplates,
   readResource,

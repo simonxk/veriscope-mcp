@@ -23,9 +23,9 @@ class TestMCPV2Upgrade(unittest.TestCase):
         cls.server = VeriScopeMCPServer()
 
     def test_01_ten_tools_and_annotations(self):
-        self.assertEqual(SERVER_VERSION, "2.2.0")
+        self.assertEqual(SERVER_VERSION, "2.3.0")
         tools = self.server.list_tools()
-        self.assertEqual(len(tools), 10)
+        self.assertEqual(len(tools), 12)
         for t in tools:
             self.assertIn("annotations", t)
             self.assertNotIn("64-bit SHA-256", t["description"])
@@ -65,6 +65,21 @@ class TestMCPV2Upgrade(unittest.TestCase):
         hot_err = self.server.call_tool("veriscope_refract_prism", {"text": "test", "mode": "hot_llm"})
         self.assertEqual(hot_err.get("error_code"), "AUTH_REQUIRED_FOR_PAID_OR_ONLINE_MODE")
 
+        # v2.3.0 Concept Fidelity Comparator + Humanities Audit.lean (OWRV)
+        fid = self.server.call_tool("veriscope_compare_fidelity", {
+            "draft_text": "Weber [[VS:VS-SOC-001]] with 宇宙能量 and 灵性觉醒."
+        })
+        self.assertEqual(fid["overall_status"], "DISTORTED_DRIFT")
+        aud = self.server.call_tool("veriscope_audit_premises", {
+            "draft_text": "Weber [[VS:VS-SOC-001]] and Habermas (2024) and [[EXT:Smith, 2023]] and fake [[VS:FAKE-999]]. Failure boundary noted."
+        })
+        self.assertEqual(aud["owrv_summary"]["verified_in_canon_count"], 1)
+        self.assertEqual(aud["owrv_summary"]["external_unattested_count"], 2)
+        self.assertEqual(aud["owrv_summary"]["hard_veto_count"], 1)
+        self.assertIsInstance(aud["premise_dependency_manifest"]["premise_nodes"][0]["scholars_list"], list)
+        self.assertIn("owrv_summary", res)
+        self.assertIn("premise_dependency_manifest", res)
+
     def test_04_stdio_cli_mcp_v2(self):
         proc = subprocess.Popen(
             [sys.executable, "-m", "veriscope_mcp.cli"],
@@ -83,7 +98,7 @@ class TestMCPV2Upgrade(unittest.TestCase):
             proc.stdin.flush()
 
             r1 = json.loads(proc.stdout.readline())
-            self.assertEqual(r1["result"]["serverInfo"]["version"], "2.2.0")
+            self.assertEqual(r1["result"]["serverInfo"]["version"], "2.3.0")
             self.assertIn("resources", r1["result"]["capabilities"])
             r2 = json.loads(proc.stdout.readline())
             self.assertEqual(r2["error"]["code"], -32002)

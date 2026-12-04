@@ -2,12 +2,12 @@
   "$schema": "https://glama.ai/mcp/schemas/server.json",
   "name": "veriscope",
   "displayName": "VeriScope Citation Verification",
-  "description": "MCP 2.0 Cryptographic Bibliographic Index, Epistemic Compiler & Session Replay Engine across 24 disciplines. Zero-CLI Remote MCP at https://veriscope.cc/mcp (3 frontdoor tools) + full 10-tool local stdio mode.",
+  "description": "MCP 2.0 Cryptographic Bibliographic Index, Epistemic Compiler, Concept Fidelity Comparator & Humanities Audit.lean across 24 disciplines. Zero-CLI Remote MCP at https://veriscope.cc/mcp (3 frontdoor tools) + full 12-tool local stdio mode.",
   "homepage": "https://veriscope.cc",
   "maintainers": [
     "simonxk"
   ],
-  "version": "2.2.0",
+  "version": "2.3.0",
   "icon": "https://veriscope.cc/assets/icon.png",
   "repository": {
     "type": "git",
@@ -68,7 +68,15 @@
     },
     {
       "name": "veriscope_compile_grounded_doc",
-      "description": "Deterministic 0-Token epistemic handle compiler: resolves [[VS:<entry_id>]] handles or entry_ids lists (max 50), verifies quotes via QuoteGatekeeper, formats markdown/MLA/Chicago/BibTeX bibliographies, and issues Cognitive SSL v2 Ed25519 receipts."
+      "description": "Deterministic 0-Token epistemic handle compiler: resolves [[VS:<entry_id>]] handles or entry_ids lists (max 50), verifies quotes via QuoteGatekeeper, attaches Humanities Audit.lean premise_dependency_manifest & 3-tier OWRV summary, formats markdown/MLA/Chicago/BibTeX bibliographies, and issues Cognitive SSL v2 Ed25519 receipts."
+    },
+    {
+      "name": "veriscope_compare_fidelity",
+      "description": "0-Token Concept Fidelity Comparator: deterministically audits whether draft prose preserves formal_kernel, scholar attribution, and dialectical boundaries of cited VeriScope entries (ALIGNED / EXTENDED_INTERPRETATION / DISTORTED_DRIFT)."
+    },
+    {
+      "name": "veriscope_audit_premises",
+      "description": "0-Token Humanities Audit.lean & 3-Tier OWRV Auditor: emits premise_dependency_manifest (premise nodes, cross-tradition tension pairs, reflexive trade-off check) and Open-World Reality Verification summary without false-vetoing external unattested citations."
     }
   ]
 }

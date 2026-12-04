@@ -26,14 +26,14 @@ const {
 } = require('../bin/index.js');
 
 async function runUnitChecks() {
-  console.log('=== VeriScope MCP 2.0 (v2.2.0) Regression Suite (Node.js) ===');
-  assert.strictEqual(SERVER_VERSION, '2.2.0');
-  assert.strictEqual(TOOLS.length, 10, 'Must expose exact 10-tool MCP 2.0 matrix');
+  console.log('=== VeriScope MCP 2.0 (v2.3.0) Regression Suite (Node.js) ===');
+  assert.strictEqual(SERVER_VERSION, '2.3.0');
+  assert.strictEqual(TOOLS.length, 12, 'Must expose exact 12-tool MCP 2.0 v2.3.0 full-surface matrix');
   for (const t of TOOLS) {
     assert.ok(t.annotations && typeof t.annotations.readOnlyHint === 'boolean', `${t.name} missing annotations`);
     assert.ok(!t.description.includes('64-bit SHA-256'), `${t.name} contains 64-bit SHA-256 typo`);
   }
-  console.log('  [PASS] 10 tools + annotations + zero SHA-256 misnomer');
+  console.log('  [PASS] 12 tools + annotations + zero SHA-256 misnomer');
 
   // Resources
   const resList = listResources();
@@ -78,6 +78,23 @@ async function runUnitChecks() {
   const hotGuard = await callTool('veriscope_refract_prism', { text: 'test', mode: 'hot_llm' });
   assert.strictEqual(hotGuard.error_code, 'AUTH_REQUIRED_FOR_PAID_OR_ONLINE_MODE');
   console.log('  [PASS] Security guards (auth-in-args & paid-mode gate)');
+
+  // v2.3.0 Concept Fidelity Comparator + Humanities Audit.lean (OWRV)
+  const fidRes = await callTool('veriscope_compare_fidelity', {
+    draft_text: 'Weber analyzed bureaucracy [[VS:VS-SOC-001]] with 宇宙能量 and 灵性觉醒.'
+  });
+  assert.strictEqual(fidRes.overall_status, 'DISTORTED_DRIFT');
+  assert.strictEqual(fidRes.concept_fidelity_summary.distorted_count, 1);
+
+  const audRes = await callTool('veriscope_audit_premises', {
+    draft_text: 'Weber [[VS:VS-SOC-001]] alongside Habermas (2024) and [[EXT:Smith, 2023]] and fake [[VS:FAKE-999]]. Failure boundary noted.'
+  });
+  assert.strictEqual(audRes.owrv_summary.verified_in_canon_count, 1);
+  assert.strictEqual(audRes.owrv_summary.external_unattested_count, 2);
+  assert.strictEqual(audRes.owrv_summary.hard_veto_count, 1);
+  assert.ok(Array.isArray(audRes.premise_dependency_manifest.premise_nodes[0].scholars_list));
+  assert.ok(compiled.owrv_summary && compiled.premise_dependency_manifest);
+  console.log('  [PASS] v2.3.0 ConceptComparator + Humanities Audit.lean & 3-tier OWRV');
 }
 
 function runStdioChecks() {
@@ -106,7 +123,7 @@ function runStdioChecks() {
       child.stdin.end();
       try {
         const r1 = resps.get(1);
-        assert.strictEqual(r1.result.serverInfo.version, '2.2.0');
+        assert.strictEqual(r1.result.serverInfo.version, '2.3.0');
         assert.ok(r1.result.capabilities.resources);
         assert.ok(r1.result.capabilities.prompts);
         const r2 = resps.get(2);
