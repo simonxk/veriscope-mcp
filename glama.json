@@ -2,13 +2,13 @@
   "$schema": "https://glama.ai/mcp/schemas/server.json",
   "name": "veriscope",
   "displayName": "VeriScope Citation Verification",
-  "description": "Lean-inspired Humanities Epistemic Compiler, Cryptographic Bibliographic Index, Concept Fidelity Comparator, Humanities Audit.lean & Zero-Dependency Offline Verifier (.veriproof.json) across 24 disciplines. Remote MCP at https://veriscope.cc/mcp (3 frontdoor tools) + full 12-tool local stdio mode.",
+  "description": "Lean-inspired Humanities Epistemic Compiler, Cryptographic Bibliographic Index and Zero-Dependency Offline Verifier (.veriproof.json) across 24 disciplines. Remote MCP endpoint https://veriscope.cc/mcp serves the default Frontdoor 3-tool surface (veriscope_research / veriscope_verify_citation / veriscope_compile_doc); append ?surface=full, or run locally with npx -y veriscope-mcp, for the advanced 10-tool matrix.",
   "homepage": "https://veriscope.cc",
   "maintainers": [
     "simonxk"
   ],
   "version": "3.0.0",
-  "icon": "https://veriscope.cc/assets/icon.png",
+  "icon": "https://veriscope.cc/app/icons/icon-192.png",
   "repository": {
     "type": "git",
     "url": "https://github.com/simonxk/veriscope-mcp"
@@ -31,52 +31,16 @@
   ],
   "tools": [
     {
-      "name": "veriscope_discover_concepts",
-      "description": "Maps research questions, historical claims, or policy drafts into canonical first-principles ontologies across 24 academic disciplines using FTS5 BM25 + GLOB fallback. Read-only, 0-Token."
+      "name": "veriscope_research",
+      "description": "Primary-Source Comparative Research & Dialectical Grounding. Retrieves formal axiomatic kernels, rival scholarly disputes, cross-civilizational (Western / Chinese / Global South) refractions, and canonical entry IDs (VS:<entry_id>) across 24 humanities and social-science disciplines. Modes: discover | topography | refract | collide | annotate_draft. Read-only, 0-Token, no runtime charge."
     },
     {
-      "name": "veriscope_inspect_topography",
-      "description": "Retrieves axiomatic formal kernels, eastern counterparts, physical canon metadata, and 3+ opposing dialectical disputes for a canonical concept ID or title. Read-only, 0-Token."
+      "name": "veriscope_verify_citation",
+      "description": "Quotation Attribution, Primary-Source Slice & Cryptographic Verification. Checks whether a quotation, attributed saying, or draft reference is authentic, paraphrased, or misattributed; locates fair-use verbatim excerpts (<=300 chars) with real 256-bit SHA-256 (64 hex chars) edition hashes; or verifies Ed25519 receipts. Read-only."
     },
     {
-      "name": "veriscope_locate_evidence",
-      "description": "Locates fair-use verbatim excerpts (<=300 chars) from ANCHOR paragraph stamps with 256-bit SHA-256 (64 hex chars) edition hashes and Ed25519 receipts, or honest ATTESTED_METADATA_ONLY when no anchor exists."
-    },
-    {
-      "name": "veriscope_verify_attestation",
-      "description": "Mathematically verifies 256-bit SHA-256 (64 hex chars) edition hashes and Ed25519 digital signatures against verified canonical records. Read-only, constant-time."
-    },
-    {
-      "name": "veriscope_probe_radar",
-      "description": "Probes cross-disciplinary bridges across 24 disciplines via cyclopedia_fts and babel_zenith.db ontological anchors. Read-only, 0-Token."
-    },
-    {
-      "name": "veriscope_epistemic_mri",
-      "description": "Performs 0-Token holographic 3-color MRI diagnosis (profile='full') or fast citation health auditing (profile='citations_only') against read-only cyclopedia DB and local Retraction Watch mirror."
-    },
-    {
-      "name": "veriscope_collide_axioms",
-      "description": "Triggers high-energy orthogonal epistemic collisions grounded in canonical first principles and flywheel memory in <10ms (default 0-Token offline, read-only against master DB)."
-    },
-    {
-      "name": "veriscope_refract_prism",
-      "description": "Performs tri-angle (0/90/180 deg) civilizational refraction across Western modernity, Chinese classical axioms, and Global South critique (default 0-Token offline)."
-    },
-    {
-      "name": "veriscope_origami_symposium",
-      "description": "Convenes cross-civilizational symposia where historical thinkers debate propositions bound by physical 256-bit SHA-256 (64 hex chars) primary-source handcuffs."
-    },
-    {
-      "name": "veriscope_compile_grounded_doc",
-      "description": "Deterministic 0-Token epistemic handle compiler: resolves [[VS:<entry_id>]] handles or entry_ids lists (max 50), verifies quotes via QuoteGatekeeper, attaches Humanities Audit.lean premise_dependency_manifest & 3-tier OWRV summary, formats markdown/MLA/Chicago/BibTeX bibliographies, and issues Cognitive SSL v2 Ed25519 receipts."
-    },
-    {
-      "name": "veriscope_compare_fidelity",
-      "description": "0-Token Concept Fidelity Comparator: deterministically audits whether draft prose preserves formal_kernel, scholar attribution, and dialectical boundaries of cited VeriScope entries (ALIGNED / EXTENDED_INTERPRETATION / DISTORTED_DRIFT)."
-    },
-    {
-      "name": "veriscope_audit_premises",
-      "description": "0-Token Humanities Audit.lean & 3-Tier OWRV Auditor: emits premise_dependency_manifest (premise nodes, cross-tradition tension pairs, reflexive trade-off check) and Open-World Reality Verification summary without false-vetoing external unattested citations."
+      "name": "veriscope_compile_doc",
+      "description": "Epistemic Handle Compiler & Verifiable Footnote Sealer. Deterministically compiles drafts containing [[VS:<entry_id>]] semantic handles (or raw entry_ids lists, max 50) into sequentially numbered citations, verified dual-track bibliographies (markdown/mla/chicago/bibtex), quote checks, Cognitive SSL v2 seals, and clickable verification links. Read-only."
     }
   ]
 }

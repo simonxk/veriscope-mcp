@@ -24,8 +24,17 @@ class TestMCPV2Upgrade(unittest.TestCase):
 
     def test_01_ten_tools_and_annotations(self):
         self.assertEqual(SERVER_VERSION, "3.0.0")
-        tools = self.server.list_tools()
-        self.assertEqual(len(tools), 12)
+        # default surface == frontdoor (3 tools), same as the Remote MCP endpoint
+        default_tools = self.server.list_tools()
+        self.assertEqual(len(default_tools), 3)
+        self.assertEqual(
+            sorted(t["name"] for t in default_tools),
+            ["veriscope_compile_doc", "veriscope_research", "veriscope_verify_citation"],
+        )
+        tools = self.server.list_tools("full")
+        self.assertEqual(len(tools), 10)
+        self.assertNotIn("veriscope_compare_fidelity", [t["name"] for t in tools])
+        self.assertNotIn("veriscope_audit_premises", [t["name"] for t in tools])
         for t in tools:
             self.assertIn("annotations", t)
             self.assertNotIn("64-bit SHA-256", t["description"])
@@ -66,13 +75,13 @@ class TestMCPV2Upgrade(unittest.TestCase):
         self.assertEqual(hot_err.get("error_code"), "AUTH_REQUIRED_FOR_PAID_OR_ONLINE_MODE")
 
         # v2.3.0 Concept Fidelity Comparator + Humanities Audit.lean (OWRV)
-        fid = self.server.call_tool("veriscope_compare_fidelity", {
-            "draft_text": "Weber [[VS:VS-SOC-001]] with 宇宙能量 and 灵性觉醒."
-        })
+        fid = self.server.compare_fidelity(
+            draft_text="Weber [[VS:VS-SOC-001]] with 宇宙能量 and 灵性觉醒."
+        )
         self.assertEqual(fid["overall_status"], "DISTORTED_DRIFT")
-        aud = self.server.call_tool("veriscope_audit_premises", {
-            "draft_text": "Weber [[VS:VS-SOC-001]] and Habermas (2024) and [[EXT:Smith, 2023]] and fake [[VS:FAKE-999]]. Failure boundary noted."
-        })
+        aud = self.server.audit_premises(
+            draft_text="Weber [[VS:VS-SOC-001]] and Habermas (2024) and [[EXT:Smith, 2023]] and fake [[VS:FAKE-999]]. Failure boundary noted."
+        )
         self.assertEqual(aud["owrv_summary"]["verified_in_canon_count"], 1)
         self.assertEqual(aud["owrv_summary"]["external_unattested_count"], 2)
         self.assertEqual(aud["owrv_summary"]["hard_veto_count"], 1)

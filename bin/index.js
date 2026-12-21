@@ -14,13 +14,16 @@ const crypto = require('crypto');
 
 const SERVER_VERSION = '3.0.0';
 const VERISCOPE_PUBLIC_KEY_HEX = 'be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93';
-const DEFAULT_GATEWAY_URL = process.env.VERISCOPE_GATEWAY_URL || 'https://api.veriscope.cc/v1/mcp';
+const DEFAULT_GATEWAY_URL = process.env.VERISCOPE_GATEWAY_URL || 'https://veriscope.cc/mcp';
 const API_KEY = (process.env.VERISCOPE_API_KEY || '').trim();
 const MAX_COMPILE_HANDLES = 50;
 const SERVER_INSTRUCTIONS =
   'VeriScope is a primary-source academic grounding, cross-civilizational comparative analysis, ' +
-  'and citation-verification server covering 24 disciplines (101,074 structured treatises, ' +
-  '943,097 dual-track bibliographies, and 218,890 physical canon editions with 256-bit SHA-256 hashes). ' +
+  'and citation-verification server covering 24 disciplines (179,309 structured entries, of which ' +
+  '163,810 are ACTIVE, 943,254 dual-track bibliography rows, 290,909 mechanism cards, ' +
+  '466,490 atomic quotes, and 8,195 primary-source citations with 256-bit SHA-256 edition hashes, ' +
+  '6,891 of them dual-anchor). ' +
+  'A standalone ancient-canon ledger indexes 82,363 volumes / 133,002 files separately. ' +
   'Use VeriScope tools when drafting long-form essays, book reviews, literature reviews, or comparative ' +
   'policy and philosophical analyses; when comparing rival schools across civilizations to avoid generic ' +
   'both-sides hedging; when verifying whether a quotation or attribution is authentic; or when compiling ' +
@@ -207,15 +210,19 @@ const FRONTDOOR_TOOLS = [
     inputSchema: {
       type: 'object',
       properties: {
-        query: { type: 'string', description: 'Research question, philosophical/historical concept, or thinker comparison to analyze.' },
-        mode: { type: 'string', enum: ['discover', 'topography', 'refract', 'collide'], default: 'discover' },
+        query: { type: 'string', description: 'Research question, philosophical/historical concept, or thinker comparison to analyze (required for discover/topography/refract/collide; optional when mode=annotate_draft).' },
+        mode: { type: 'string', enum: ['discover', 'topography', 'refract', 'collide', 'annotate_draft'], default: 'discover' },
+        draft_text: { type: 'string', description: 'Multi-paragraph prose draft required when mode=annotate_draft (produces paragraph-indexed ink_evidence marginalia without modifying the draft).' },
+        max_per_para: { type: 'integer', default: 2, description: 'Maximum marginalia annotations per substantive paragraph when mode=annotate_draft (1-4, default 2).' },
+        max_total_annotations: { type: 'integer', default: 8, description: 'Maximum total marginalia annotations across the draft when mode=annotate_draft (1-24, default 8).' },
+        include_mechanism_cards: { type: 'boolean', default: true, description: 'Include full mechanism_cards (general_critique candidates) when mode=annotate_draft (default true).' },
         concept_id: { type: 'string', description: 'Optional canonical concept/entry ID (e.g. VS-SOC-001).' },
         counter_concept: { type: 'string', description: 'Optional opposing concept when mode=collide.' },
         discipline: { type: 'string', description: 'Optional discipline code filter (e.g. PHIL, SOC, HIST, ECON, LAW).' },
         depth: { type: 'string', enum: ['standard', 'deep'], default: 'standard' },
         limit: { type: 'integer', default: 5 }
       },
-      required: ['query']
+      required: []
     },
     annotations: { ...RO_ANNOTATIONS }
   },
@@ -267,7 +274,15 @@ const FRONTDOOR_TOOLS = [
         citation_style: { type: 'string', enum: ['markdown', 'mla', 'chicago', 'bibtex'], default: 'markdown' },
         verify_quotes: { type: 'boolean', default: true },
         session_id: { type: 'string', description: 'Optional Session Replay ID to bind into the Cognitive SSL v2 footer.' },
-        max_canons_per_entry: { type: 'integer', default: 2 }
+        max_canons_per_entry: { type: 'integer', default: 2 },
+        include_proof_bundle: { type: 'boolean', default: false, description: 'When true, embeds the full self-contained veriproof/3.0 .veriproof.json bundle.' },
+        paragraph_annotations: { type: 'array', items: { type: 'object' }, description: 'Optional unified paragraph anchor annotations forwarded cleanly for downstream verification.' },
+        commentary_mode: { type: 'boolean', default: false, description: 'Optional opt-in Digital Pingdian four-layer mode (default false).' },
+        auto_annotate_draft: { type: 'boolean', default: false, description: 'Optional switch to run Reverse NLM ink annotation on raw draft paragraphs (default false).' },
+        include_vermilion_audit: { type: 'boolean', default: false, description: 'Optional switch to run four-axis V3.0 vermilion marginalia audit (default false).' },
+        seal_veriproof: { type: 'boolean', default: false, description: 'Optional switch to emit the full veriproof/3.0 .veriproof.json bundle sealing digital commentary (default false).' },
+        commentary_topic: { type: 'string', description: 'Optional topical focus hint for Digital Pingdian mode.' },
+        export_html: { type: 'string', enum: ['none', 'inline'], default: 'none', description: 'Optional HTML export mode (none or inline, default none).' }
       }
     },
     annotations: { ...RO_ANNOTATIONS }
@@ -465,33 +480,6 @@ const TOOLS = [
         max_canons_per_entry: { type: 'integer', description: 'Cap of canons emitted per entry (default 2).', default: 2 },
         include_audit_manifest: { type: 'boolean', description: 'Attach 0-Token Humanities Audit.lean premise_dependency_manifest and 3-tier OWRV summary (default true).', default: true }
       }
-    },
-    annotations: { ...RO_ANNOTATIONS }
-  },
-  {
-    name: 'veriscope_compare_fidelity',
-    description: `0-Token Concept Fidelity Comparator: deterministically audits whether draft prose faithfully preserves the formal_kernel, scholar attribution, and dialectical boundaries of cited VeriScope entries ([[VS:<entry_id>]] or explicit entry_ids). Emits tri-state verdict (ALIGNED / EXTENDED_INTERPRETATION / DISTORTED_DRIFT). Read-only, 0-Token.`,
-    inputSchema: {
-      type: 'object',
-      properties: {
-        draft_text: { type: 'string', description: 'Academic draft excerpt containing [[VS:<entry_id>]] handles or prose referencing entry_ids.' },
-        entry_ids: { type: 'array', items: { type: 'string' }, description: 'Optional explicit entry_ids list (auto-extracted from [[VS:...]] if omitted).' },
-        strict: { type: 'boolean', description: 'When true, sets strict_blocked=true on any DISTORTED_DRIFT finding (default false).', default: false }
-      },
-      required: ['draft_text']
-    },
-    annotations: { ...RO_ANNOTATIONS }
-  },
-  {
-    name: 'veriscope_audit_premises',
-    description: `0-Token Humanities Audit.lean & 3-Tier OWRV Auditor: deterministically prints the premise_dependency_manifest (premise nodes, cross-tradition tension pairs, reflexive trade-off check) and Open-World Reality Verification summary (VERIFIED_IN_CANON / EXTERNAL_UNATTESTED_AXIOM / HARD_VETO). Read-only, 0-Token.`,
-    inputSchema: {
-      type: 'object',
-      properties: {
-        draft_text: { type: 'string', description: 'Academic draft containing [[VS:<entry_id>]] handles and/or external citations.' },
-        entry_ids: { type: 'array', items: { type: 'string' }, description: 'Optional explicit entry_ids list (auto-extracted from [[VS:...]] if omitted).' }
-      },
-      required: ['draft_text']
     },
     annotations: { ...RO_ANNOTATIONS }
   }
@@ -897,7 +885,7 @@ function auditOfflineCitations(text) {
       verdict: 'NO_CITATIONS_FOUND',
       summary: '未在输入文本中抽取到有效学术文献引用格式。',
       citations: [],
-      notice: '离线模式基于 50 篇经典学术正典沙盒初筛。如需对勘 24 学科 100,000+ 全量学术正典与章节定位，请配置 VERISCOPE_API_KEY。'
+      notice: '离线模式基于 50 篇经典学术正典沙盒初筛。如需对勘 24 学科全量学术正典（179,309 条词条，其中 163,810 条 ACTIVE）与章节定位，请配置 VERISCOPE_API_KEY。'
     };
   }
 
@@ -917,7 +905,7 @@ function auditOfflineCitations(text) {
     citation_health_score: healthScore,
     summary: `共抽检 ${total} 处学术引注：${groundedTotal} 处经正典证实/具备坐标，${suspectCount} 处疑似张冠李戴，${unindexedCount} 处沙盒未收录。`,
     citations,
-    notice: '离线模式基于 50 篇经典学术正典沙盒初筛。如需对勘 24 学科 100,000+ 全量学术正典与章节定位，请配置 VERISCOPE_API_KEY。'
+    notice: '离线模式基于 50 篇经典学术正典沙盒初筛。如需对勘 24 学科全量学术正典（179,309 条词条，其中 163,810 条 ACTIVE）与章节定位，请配置 VERISCOPE_API_KEY。'
   };
 }
 
@@ -1465,6 +1453,83 @@ function forwardToGateway(toolName, args) {
   });
 }
 
+function forwardJsonRpcRemote(remoteUrl, toolName, args, apiKey) {
+  return new Promise((resolve) => {
+    try {
+      const url = new URL(remoteUrl);
+      if (url.protocol !== 'https:' && url.hostname !== 'localhost' && url.hostname !== '127.0.0.1') {
+        resolve({ status: 'error', error_code: 'INSECURE_REMOTE_URL', error: 'Insecure remote rejected: Remote VERISCOPE_MCP_REMOTE_URL must use https://.' });
+        return;
+      }
+
+      const rpcPayload = JSON.stringify({
+        jsonrpc: '2.0',
+        id: 1,
+        method: 'tools/call',
+        params: { name: toolName, arguments: args }
+      });
+      const headers = {
+        'Content-Type': 'application/json',
+        'Content-Length': Buffer.byteLength(rpcPayload),
+        'MCP-Protocol-Version': '2024-11-05',
+        'User-Agent': `VeriScope-MCP-Node/${SERVER_VERSION}`
+      };
+      if (apiKey) {
+        headers['Authorization'] = `Bearer ${apiKey}`;
+      }
+      const options = {
+        hostname: url.hostname,
+        port: url.port || (url.protocol === 'https:' ? 443 : 80),
+        path: url.pathname + url.search,
+        method: 'POST',
+        headers,
+        timeout: 15000
+      };
+      const client = url.protocol === 'https:' ? https : http;
+      const req = client.request(options, (res) => {
+        let body = '';
+        res.on('data', (chunk) => { body += chunk; });
+        res.on('end', () => {
+          try {
+            const parsed = JSON.parse(body);
+            if (parsed && parsed.error) {
+              resolve({
+                status: 'error',
+                error_code: (parsed.error.data && parsed.error.data.error_code) || 'REMOTE_RPC_ERROR',
+                message: parsed.error.message || 'Remote RPC error'
+              });
+              return;
+            }
+            const rpcRes = parsed && parsed.result;
+            if (rpcRes && rpcRes.structuredContent && typeof rpcRes.structuredContent === 'object') {
+              resolve(rpcRes.structuredContent);
+              return;
+            }
+            if (rpcRes && Array.isArray(rpcRes.content) && rpcRes.content[0] && rpcRes.content[0].text) {
+              try {
+                resolve(JSON.parse(rpcRes.content[0].text));
+                return;
+              } catch (_) {
+                resolve({ status: rpcRes.isError ? 'error' : 'ok', text: rpcRes.content[0].text });
+                return;
+              }
+            }
+            resolve(parsed);
+          } catch (e) {
+            resolve({ status: 'error', error_code: 'REMOTE_INVALID_JSON', error: `Invalid JSON from remote MCP: ${body.slice(0, 200)}` });
+          }
+        });
+      });
+      req.on('error', (e) => resolve({ status: 'error', error_code: 'REMOTE_CONNECTION_FAILED', error: `Remote MCP connection failed: ${e.message}` }));
+      req.on('timeout', () => { req.destroy(); resolve({ status: 'error', error_code: 'REMOTE_TIMEOUT', error: 'Remote MCP request timed out' }); });
+      req.write(rpcPayload);
+      req.end();
+    } catch (err) {
+      resolve({ status: 'error', error_code: 'REMOTE_SETUP_ERROR', error: `Remote MCP setup error: ${err.message}` });
+    }
+  });
+}
+
 async function callTool(name, args) {
   const toolArgs = (args && typeof args === 'object') ? args : {};
 
@@ -1479,10 +1544,16 @@ async function callTool(name, args) {
     };
   }
 
+  const liveApiKey = (process.env.VERISCOPE_API_KEY || API_KEY || '').trim();
+  const remoteMcpUrl = (process.env.VERISCOPE_MCP_REMOTE_URL || '').trim();
+  if (remoteMcpUrl) {
+    return sanitizeOutput(await forwardJsonRpcRemote(remoteMcpUrl, name, toolArgs, liveApiKey));
+  }
+
   // Guard paid/online modes when unauthenticated
   const modeVal = String(toolArgs.mode || '').trim().toLowerCase();
   const onlineVerify = Boolean(toolArgs.online_verify);
-  if ((modeVal === 'hot_llm' || onlineVerify) && !API_KEY) {
+  if ((modeVal === 'hot_llm' || onlineVerify) && !liveApiKey) {
     return sanitizeOutput({
       status: 'error',
       error_code: 'AUTH_REQUIRED_FOR_PAID_OR_ONLINE_MODE',
@@ -1490,7 +1561,7 @@ async function callTool(name, args) {
     });
   }
 
-  if (API_KEY) {
+  if (liveApiKey) {
     if (name === 'veriscope_discover_concepts') {
       const localMatches = discoverLocal(toolArgs.query, toolArgs.discipline_hint || toolArgs.discipline, toolArgs.limit);
       if (localMatches.length > 0) {
@@ -1596,7 +1667,7 @@ async function callTool(name, args) {
       if (c) return sanitizeOutput(inspectConcept(c, toolArgs.include_disputes !== false));
       return sanitizeOutput({
         error: 'CONCEPT_NOT_FOUND',
-        message: `Concept '${toolArgs.concept_id}' not found in Golden Sandbox. Configure VERISCOPE_API_KEY for the full 24-discipline 100,000+ matrix.`,
+        message: `Concept '${toolArgs.concept_id}' not found in Golden Sandbox. Configure VERISCOPE_API_KEY for the full 24-discipline matrix (179,309 entries, 163,810 ACTIVE).`,
         available_sandbox_concepts: Array.from(sandboxMap.keys()).slice(0, 10)
       });
     }
@@ -1611,7 +1682,7 @@ async function callTool(name, args) {
         concept_id: cid,
         canon_anchor: null,
         is_offline_sandbox: true,
-        notice: `Concept '${cid}' not found in built-in 50-canon offline sandbox. Configure VERISCOPE_API_KEY to access 100,000+ treatises across 24 disciplines.`
+        notice: `Concept '${cid}' not found in built-in 50-canon offline sandbox. Configure VERISCOPE_API_KEY to access the 179,309-entry corpus (163,810 ACTIVE) across 24 disciplines.`
       });
     }
     case 'veriscope_verify_attestation':
@@ -1796,7 +1867,7 @@ async function callTool(name, args) {
           red_hallucination_alerts: red
         },
         citation_audit: citReport,
-        notice: 'Full 3-color Epistemic MRI over 50-canon sandbox. Connect VERISCOPE_API_KEY for 100,000+ treatise blindspot & Retraction Watch scanning.'
+        notice: 'Full 3-color Epistemic MRI over 50-canon sandbox. Connect VERISCOPE_API_KEY for the 179,309-entry corpus (163,810 ACTIVE) blindspot & Retraction Watch scanning.'
       });
     }
     case 'veriscope_probe_radar':
@@ -1820,7 +1891,7 @@ async function callTool(name, args) {
           { source: 'VS-LAW-001', target: 'VS-LAW-002', relation: 'constitutional_polarity' },
           { source: 'VS-ECON-001', target: 'VS-ECON-004', relation: 'market_order_evolution' }
         ],
-        notice: 'Serving from built-in 50-Canon Golden Sandbox. Full 100,000+ treatise matrix across 24 disciplines accessible via VERISCOPE_API_KEY.'
+        notice: 'Serving from built-in 50-Canon Golden Sandbox. Full 179,309-entry matrix (163,810 ACTIVE) across 24 disciplines accessible via VERISCOPE_API_KEY.'
       });
     }
     case 'veriscope_collide_axioms':
@@ -1920,14 +1991,6 @@ async function callTool(name, args) {
       }
       return sanitizeOutput(compiledOut);
     }
-    case 'veriscope_compare_fidelity':
-    case 'veriscope_fidelity_compare':
-    case 'veriscope_fidelity_audit':
-      return sanitizeOutput(compareFidelityOffline(toolArgs));
-    case 'veriscope_audit_premises':
-    case 'veriscope_premise_audit':
-    case 'veriscope_audit_lean':
-      return sanitizeOutput(auditPremisesOffline(toolArgs));
     default:
       return { error: `Unknown tool: ${name}` };
   }
@@ -2262,7 +2325,10 @@ function startServer() {
     } else if (method === 'ping') {
       process.stdout.write(JSON.stringify({ jsonrpc: '2.0', id, result: {} }) + '\n');
     } else if (method === 'tools/list') {
-      const defaultSurface = (process.argv.includes('--frontdoor') || String(process.env.VERISCOPE_MCP_SURFACE || '').toLowerCase() === 'frontdoor') ? 'frontdoor' : 'full';
+      // Default surface = Frontdoor (3 tools), identical to the Remote MCP endpoint
+      // (https://veriscope.cc/mcp). The advanced 10-tool full-surface matrix is opt-in:
+      // `--full` / VERISCOPE_MCP_SURFACE=full locally, `?surface=full` remotely.
+      const defaultSurface = (process.argv.includes('--full') || String(process.env.VERISCOPE_MCP_SURFACE || '').toLowerCase() === 'full') ? 'full' : 'frontdoor';
       const reqSurface = (params && params.surface) ? params.surface : defaultSurface;
       process.stdout.write(JSON.stringify({
         jsonrpc: '2.0',

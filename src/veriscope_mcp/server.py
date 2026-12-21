@@ -1,7 +1,8 @@
 """
 VeriScope MCP 2.0 Server — Core Engine (Clean-Room Open Source Edition)
 
-Implements the Model Context Protocol (MCP) 2.0 10-Tool Elite Matrix, veriscope:// Resources,
+Implements the Model Context Protocol (MCP) 2.0 10-Tool Elite Matrix (full surface) plus the
+3-Tool Frontdoor surface, veriscope:// Resources,
 Thinking Prompts, Epistemic Handle Compiler, and Cognitive SSL v2.0 verification:
 1. veriscope_discover_concepts
 2. veriscope_inspect_topography
@@ -37,12 +38,15 @@ except ImportError:
 
 SERVER_VERSION = "3.0.0"
 VERISCOPE_PUBLIC_KEY_HEX = "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93"
-DEFAULT_GATEWAY_URL = os.environ.get("VERISCOPE_GATEWAY_URL", "https://api.veriscope.cc/v1/mcp")
+DEFAULT_GATEWAY_URL = os.environ.get("VERISCOPE_GATEWAY_URL", "https://veriscope.cc/mcp")
 MAX_COMPILE_HANDLES = 50
 SERVER_INSTRUCTIONS = (
     "VeriScope is a primary-source academic grounding, cross-civilizational comparative analysis, "
-    "and citation-verification server covering 24 disciplines (101,074 structured treatises, "
-    "943,097 dual-track bibliographies, and 218,890 physical canon editions with 256-bit SHA-256 hashes). "
+    "and citation-verification server covering 24 disciplines (179,309 structured entries, of which "
+    "163,810 are ACTIVE, 943,254 dual-track bibliography rows, 290,909 mechanism cards, "
+    "466,490 atomic quotes, and 8,195 primary-source citations with 256-bit SHA-256 edition hashes, "
+    "6,891 of them dual-anchor). "
+    "A standalone ancient-canon ledger indexes 82,363 volumes / 133,002 files separately. "
     "Use VeriScope tools when drafting long-form essays, book reviews, literature reviews, or comparative "
     "policy and philosophical analyses; when comparing rival schools across civilizations to avoid generic "
     "both-sides hedging; when verifying whether a quotation or attribution is authentic; or when compiling "
@@ -233,15 +237,19 @@ class VeriScopeMCPServer:
                 "inputSchema": {
                     "type": "object",
                     "properties": {
-                        "query": {"type": "string", "description": "Research question, philosophical/historical concept, or thinker comparison to analyze."},
-                        "mode": {"type": "string", "enum": ["discover", "topography", "refract", "collide"], "default": "discover"},
+                        "query": {"type": "string", "description": "Research question, philosophical/historical concept, or thinker comparison to analyze (required for discover/topography/refract/collide; optional when mode='annotate_draft')."},
+                        "mode": {"type": "string", "enum": ["discover", "topography", "refract", "collide", "annotate_draft"], "default": "discover"},
+                        "draft_text": {"type": "string", "description": "Multi-paragraph prose draft required when mode='annotate_draft' (produces paragraph-indexed ink_evidence marginalia without modifying the draft)."},
+                        "max_per_para": {"type": "integer", "default": 2, "description": "Maximum marginalia annotations per substantive paragraph when mode='annotate_draft' (1-4, default 2)."},
+                        "max_total_annotations": {"type": "integer", "default": 8, "description": "Maximum total marginalia annotations across the draft when mode='annotate_draft' (1-24, default 8)."},
+                        "include_mechanism_cards": {"type": "boolean", "default": True, "description": "Include full mechanism_cards (general_critique candidates) when mode='annotate_draft' (default true)."},
                         "concept_id": {"type": "string", "description": "Optional canonical concept/entry ID (e.g. 'VS-SOC-001')."},
                         "counter_concept": {"type": "string", "description": "Optional opposing concept when mode='collide'."},
                         "discipline": {"type": "string", "description": "Optional discipline code filter (e.g. 'PHIL', 'SOC', 'HIST', 'ECON')."},
                         "depth": {"type": "string", "enum": ["standard", "deep"], "default": "standard"},
                         "limit": {"type": "integer", "default": 5}
                     },
-                    "required": ["query"]
+                    "required": []
                 },
                 "annotations": dict(ro_ann),
             },
@@ -296,14 +304,22 @@ class VeriScopeMCPServer:
                         "citation_style": {"type": "string", "enum": ["markdown", "mla", "chicago", "bibtex"], "default": "markdown"},
                         "verify_quotes": {"type": "boolean", "default": True},
                         "session_id": {"type": "string", "description": "Optional Session Replay ID to bind into the Cognitive SSL v2 footer."},
-                        "max_canons_per_entry": {"type": "integer", "default": 2}
+                        "max_canons_per_entry": {"type": "integer", "default": 2},
+                        "include_proof_bundle": {"type": "boolean", "default": False, "description": "When true, embeds the full self-contained veriproof/3.0 .veriproof.json bundle."},
+                        "paragraph_annotations": {"type": "array", "items": {"type": "object"}, "description": "Optional unified paragraph anchor annotations forwarded cleanly for downstream verification."},
+                        "commentary_mode": {"type": "boolean", "default": False, "description": "Optional opt-in Digital Pingdian four-layer mode (default false)."},
+                        "auto_annotate_draft": {"type": "boolean", "default": False, "description": "Optional switch to run Reverse NLM ink annotation on raw draft paragraphs (default false)."},
+                        "include_vermilion_audit": {"type": "boolean", "default": False, "description": "Optional switch to run four-axis V3.0 vermilion marginalia audit (default false)."},
+                        "seal_veriproof": {"type": "boolean", "default": False, "description": "Optional switch to emit the full veriproof/3.0 .veriproof.json bundle sealing digital commentary (default false)."},
+                        "commentary_topic": {"type": "string", "description": "Optional topical focus hint for Digital Pingdian mode."},
+                        "export_html": {"type": "string", "enum": ["none", "inline"], "default": "none", "description": "Optional HTML export mode (none or inline, default none)."}
                     }
                 },
                 "annotations": dict(ro_ann),
             },
         ]
 
-    def list_tools(self, surface: str = "full") -> List[Dict[str, Any]]:
+    def list_tools(self, surface: str = "frontdoor") -> List[Dict[str, Any]]:
         if str(surface or "full").strip().lower() == "frontdoor":
             return self.list_frontdoor_tools()
         ro_ann = {"readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": False}
@@ -486,37 +502,6 @@ class VeriScopeMCPServer:
                         "max_canons_per_entry": {"type": "integer", "description": "Cap of canons emitted per entry (default 2).", "default": 2},
                         "include_audit_manifest": {"type": "boolean", "description": "Attach 0-Token Humanities Audit.lean premise_dependency_manifest and 3-tier OWRV summary (default true).", "default": True}
                     }
-                },
-                "annotations": dict(ro_ann),
-            },
-            {
-                "name": "veriscope_compare_fidelity",
-                "description": (
-                    "0-Token Concept Fidelity Comparator: deterministically audits whether draft prose faithfully preserves the formal_kernel, scholar attribution, and dialectical boundaries of cited VeriScope entries ([[VS:<entry_id>]] or explicit entry_ids). Emits tri-state verdict (ALIGNED / EXTENDED_INTERPRETATION / DISTORTED_DRIFT). Read-only, 0-Token."
-                ),
-                "inputSchema": {
-                    "type": "object",
-                    "properties": {
-                        "draft_text": {"type": "string", "description": "Academic draft excerpt containing [[VS:<entry_id>]] handles or prose referencing entry_ids."},
-                        "entry_ids": {"type": "array", "items": {"type": "string"}, "description": "Optional explicit entry_ids list (auto-extracted from [[VS:...]] if omitted)."},
-                        "strict": {"type": "boolean", "description": "When true, sets strict_blocked=true on any DISTORTED_DRIFT finding (default false).", "default": False}
-                    },
-                    "required": ["draft_text"]
-                },
-                "annotations": dict(ro_ann),
-            },
-            {
-                "name": "veriscope_audit_premises",
-                "description": (
-                    "0-Token Humanities Audit.lean & 3-Tier OWRV Auditor: deterministically prints the premise_dependency_manifest (premise nodes, cross-tradition tension pairs, reflexive trade-off check) and Open-World Reality Verification summary (VERIFIED_IN_CANON / EXTERNAL_UNATTESTED_AXIOM / HARD_VETO). Read-only, 0-Token."
-                ),
-                "inputSchema": {
-                    "type": "object",
-                    "properties": {
-                        "draft_text": {"type": "string", "description": "Academic draft containing [[VS:<entry_id>]] handles and/or external citations."},
-                        "entry_ids": {"type": "array", "items": {"type": "string"}, "description": "Optional explicit entry_ids list (auto-extracted from [[VS:...]] if omitted)."}
-                    },
-                    "required": ["draft_text"]
                 },
                 "annotations": dict(ro_ann),
             },
@@ -848,17 +833,6 @@ class VeriScopeMCPServer:
                 if name == "veriscope_compile_doc":
                     res.setdefault("frontdoor_tool", "veriscope_compile_doc")
             return self._sanitize_output(res)
-        elif name in ("veriscope_compare_fidelity", "veriscope_fidelity_compare", "veriscope_fidelity_audit"):
-            return self._sanitize_output(self.compare_fidelity(
-                draft_text=str(args.get("draft_text") or args.get("text") or ""),
-                entry_ids=args.get("entry_ids"),
-                strict=bool(args.get("strict", False)),
-            ))
-        elif name in ("veriscope_audit_premises", "veriscope_premise_audit", "veriscope_audit_lean"):
-            return self._sanitize_output(self.audit_premises(
-                draft_text=str(args.get("draft_text") or args.get("text") or ""),
-                entry_ids=args.get("entry_ids"),
-            ))
         else:
             return {"error": f"Unknown tool: {name}"}
 
@@ -931,7 +905,7 @@ class VeriScopeMCPServer:
             "matched_count": 0,
             "concepts": [],
             "matches": [],
-            "notice": "Query not found in 50 offline sandbox concepts. Configure VERISCOPE_API_KEY to search 100,000+ canonical treatises across 24 disciplines."
+            "notice": "Query not found in 50 offline sandbox concepts. Configure VERISCOPE_API_KEY to search the 179,309-entry corpus (163,810 ACTIVE) across 24 disciplines."
         }
 
     def inspect_topography(self, concept_id: str, include_disputes: bool = True) -> Dict[str, Any]:
@@ -959,7 +933,7 @@ class VeriScopeMCPServer:
 
         return {
             "error": "CONCEPT_NOT_FOUND",
-            "message": f"Concept '{concept_id}' not found in Golden Sandbox. Configure VERISCOPE_API_KEY for the full 24-discipline 100,000+ matrix.",
+            "message": f"Concept '{concept_id}' not found in Golden Sandbox. Configure VERISCOPE_API_KEY for the full 24-discipline matrix (179,309 entries, 163,810 ACTIVE).",
             "available_sandbox_concepts": list(self.sandbox_map.keys())[:10]
         }
 
@@ -1006,7 +980,7 @@ class VeriScopeMCPServer:
             "concept_id": cid,
             "canon_anchor": None,
             "is_offline_sandbox": True,
-            "notice": f"Concept '{cid}' not found in built-in 50-canon offline sandbox. Configure VERISCOPE_API_KEY to query 100,000+ treatises across 24 disciplines."
+            "notice": f"Concept '{cid}' not found in built-in 50-canon offline sandbox. Configure VERISCOPE_API_KEY to query the 179,309-entry corpus (163,810 ACTIVE) across 24 disciplines."
         }
 
     def verify_attestation(
@@ -1207,7 +1181,7 @@ class VeriScopeMCPServer:
             "sandbox_concept_count": len(self.sandbox_concepts),
             "disciplines_distribution": disc_stats,
             "babel_synapses": synapses,
-            "notice": "Serving from built-in 50-Canon Golden Sandbox. Full 100,000+ treatise matrix across 24 disciplines accessible via VERISCOPE_API_KEY."
+            "notice": "Serving from built-in 50-Canon Golden Sandbox. Full 179,309-entry matrix (163,810 ACTIVE) across 24 disciplines accessible via VERISCOPE_API_KEY."
         }
 
     def epistemic_mri(self, text: str, doc_title: str = "Draft Memo", profile: str = "full", discipline_hint: str = "") -> Dict[str, Any]:
@@ -1229,7 +1203,7 @@ class VeriScopeMCPServer:
                 "red_hallucination_alerts": [c for c in cits if c.get("verdict") == "ATTRIBUTION_SUSPECT"],
             },
             "citation_audit": cit_report,
-            "notice": "Full 3-color Epistemic MRI over 50-canon sandbox. Configure VERISCOPE_API_KEY for 100,000+ treatise blindspot scanning."
+            "notice": "Full 3-color Epistemic MRI over 50-canon sandbox. Configure VERISCOPE_API_KEY for the 179,309-entry corpus (163,810 ACTIVE) blindspot scanning."
         }
 
     def collide_axioms(self, concept_a: str, concept_b: Optional[str] = None) -> Dict[str, Any]:
@@ -2130,7 +2104,7 @@ class VeriScopeMCPServer:
                 "citation_health_score": None,
                 "summary": "未在提交的文本中提取到结构化学术引注（请提供《书名》或标准 Academic Citation 引号格式）。",
                 "citations": [],
-                "notice": "离线模式基于 50 篇经典学术正典沙盒初筛。如需对勘 24 学科 100,000+ 全量学术正典与章节定位，请配置 VERISCOPE_API_KEY。"
+                "notice": "离线模式基于 50 篇经典学术正典沙盒初筛。如需对勘 24 学科全量学术正典（179,309 条词条，其中 163,810 条 ACTIVE）与章节定位，请配置 VERISCOPE_API_KEY。"
             }
 
         grounded_total = exact_cnt + supports_cnt + qualifies_cnt
@@ -2149,5 +2123,5 @@ class VeriScopeMCPServer:
             "citation_health_score": health_score,
             "summary": f"共抽检 {total} 处学术引注：{grounded_total} 处经正典证实/具备坐标，{suspect_cnt} 处疑似张冠李戴，{unindexed_cnt} 处沙盒未收录。",
             "citations": results,
-            "notice": "离线模式基于 50 篇经典学术正典沙盒初筛。如需对勘 24 学科 100,000+ 全量学术正典与章节定位，请配置 VERISCOPE_API_KEY。"
+            "notice": "离线模式基于 50 篇经典学术正典沙盒初筛。如需对勘 24 学科全量学术正典（179,309 条词条，其中 163,810 条 ACTIVE）与章节定位，请配置 VERISCOPE_API_KEY。"
         }

@@ -22,7 +22,10 @@ def main():
             except Exception:
                 pass
 
-    surface = "frontdoor" if ("--frontdoor" in sys.argv or os.environ.get("VERISCOPE_MCP_SURFACE", "").strip().lower() == "frontdoor") else "full"
+    # Default surface = Frontdoor (3 tools), identical to the Remote MCP endpoint
+    # (https://veriscope.cc/mcp). The advanced 10-tool full-surface matrix is opt-in:
+    # `--full` / VERISCOPE_MCP_SURFACE=full locally, `?surface=full` remotely.
+    surface = "full" if ("--full" in sys.argv or os.environ.get("VERISCOPE_MCP_SURFACE", "").strip().lower() == "full") else "frontdoor"
 
     if "--list-tools" in sys.argv:
         server = VeriScopeMCPServer()

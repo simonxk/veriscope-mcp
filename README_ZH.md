@@ -1,27 +1,27 @@
 # 真镜 VeriScope MCP Server (`veriscope-mcp`) · v3.0.0
 
-> **真镜（VeriScope v3.0.0）** 正式合龙**类 Lean 人文认知编译器完整闭环**：集成 **MCP 2.0 密码学文献索引、思想句柄编译器、0-Token 概念保真比对器、人文版 `Audit.lean`（三态 OWRV）** 与 **自包含离网加密证明包（`.veriproof.json`）+ 钉死官方根公钥的零依赖离线验真器 `veriscope-verify` CLI**。依托 **24 学科（24/24 全科 `>= 2,500`） / 101,074 篇权威专论 / 943,097 条双轨书目 / 218,890 部实物原本（`67,095` 物理入库文件、`50,817` 唯一 256-bit SHA-256 散列、`1,728` 册 `TW_RARE` 脱敏善本）**，以 **RFC 8785 JCS + Ed25519 整包封签** 彻底消除大模型幻觉、黑话空话与“无骨骑墙”式平庸综述。
+> **真镜（VeriScope v3.0.0）** 正式合龙**类 Lean 人文认知编译器完整闭环**：集成 **MCP 2.0 密码学文献索引、思想句柄编译器、0-Token 概念保真比对器、人文版 `Audit.lean`（三态 OWRV）** 与 **自包含离网加密证明包（`.veriproof.json`）+ 钉死官方根公钥的零依赖离线验真器 `veriscope-verify` CLI**。依托 **24 学科（24/24 全科 `>= 2,500`） / 179,309 条权威词条（其中 163,810 条 ACTIVE） / 943,254 条双轨书目行 / 290,909 张机制卡 / 466,490 条原子引文 / 8,195 条原典引文（6,891 条双锚）**，另附独立古籍馆藏总账 **82,363 部 / 133,002 文件**，以 **RFC 8785 JCS + Ed25519 整包封签** 彻底消除大模型幻觉、黑话空话与“无骨骑墙”式平庸综述。
 
 ## 零命令行直连 ＆ 断网一键验真（Remote MCP / `veriscope-verify` / 网页验真）
 
 无需改写复杂配置、免 API Key 即刻使用：
 
-- **Remote MCP 托管端点（Streamable HTTP）**：`https://veriscope.cc/mcp`（默认暴露**前门 3 工具**：`veriscope_research`、`veriscope_verify_citation`、`veriscope_compile_doc`；本地 `npx -y veriscope-mcp` 或 `?surface=full` 开放完整 **12 工具**矩阵）
+- **Remote MCP 托管端点（Streamable HTTP）**：`https://veriscope.cc/mcp`（默认暴露**前门 3 工具**：`veriscope_research`、`veriscope_verify_citation`、`veriscope_compile_doc`；完整 **10 工具**高级矩阵为可选开启项：远程 `?surface=full`，本地 `npx -y veriscope-mcp --full`（或 `VERISCOPE_MCP_SURFACE=full`））
 - **一键断网离线验真（`veriscope-verify` CLI，0 第三方依赖）**：对任意 `.veriproof.json`（`veriproof/3.0`）执行零数据库、零网络独立验签（内置钉死官方根公钥，严防自签假包欺骗）：
   ```bash
   npx -y -p veriscope-mcp@3.0.0 veriscope-verify examples/sample_e01.veriproof.json --json
   ```
   统一退出码契约：**`0`** 验真通过（`VERIFIED_PASS`） · **`1`** 完整性/签名/哈希链/原文篡改或 §11 泄露（`CRYPTO_OR_INTEGRITY_FAIL`） · **`2`** 策略门槛未达标（`--min-coverage` / `--fail-on-drift`） · **`3`** 未钉死自签假公钥拦截（`UNPINNED_SELF_SIGNED_KEY`）。
-- **零考题泄露实证与 23 篇野生往返耗时**：`v3.0.0` 在**不改动任何检索/棱镜/推理逻辑**的前提下叠加纯 0-Token 离线信任容器，100% 同源承接 Full-20（`20:0:0` / `dPT +11.67` / `0 VETO` / `0 SEL`，诚实披露 `E-06 -4.50`）与 OOD-3（`3:0:0` / `92.00`）双盲战绩（[评测报告](https://veriscope.cc/benchmark/madhyamaka-eval-v2-3.html)）。在 23 篇野生真实论文往返压测中达成 **23/23 双端 Exit Code `0`**，单包生成均值 **`17.54 ms`**、Python 离线验真均值 **`12.49 ms`**、Node.js 离线验真均值 **`3.17 ms`**。
+- **零考题泄露实证与 23 篇野生往返耗时**：`v3.0.0` 在**不改动任何检索/棱镜/推理逻辑**的前提下叠加纯 0-Token 离线信任容器，100% 同源承接 Full-20（`20:0:0` / `dPT +11.67` / `0 VETO` / `0 SEL`，诚实披露 `E-06 -4.50`）与 OOD-3（`3:0:0` / `92.00`）双盲战绩（[评测报告](https://veriscope.cc/labs/cal01/)）。在 23 篇野生真实论文往返压测中达成 **23/23 双端 Exit Code `0`**，单包生成均值 **`17.54 ms`**、Python 离线验真均值 **`12.49 ms`**、Node.js 离线验真均值 **`3.17 ms`**。
 - **一键接入指南**：[Claude 网页/桌面端接入](https://veriscope.cc/connect/claude) · [ChatGPT 接入](https://veriscope.cc/connect/chatgpt)
 - **免登录粘贴验真台**：直接打开 [`https://veriscope.cc/verify`](https://veriscope.cc/verify) 粘贴草稿或名言，秒出绿/黄/红原典核验与可点击公开验证短链（[`/v/showcase-001`](https://veriscope.cc/v/showcase-001)）
+- **数字朱批评点台（零 CDN 交互策展 Demo ＆ 四层数字评点）**：支持 `veriscope_research(mode="annotate_draft")` 逆向 NotebookLM 行间墨批配弹、`veriscope_compile_doc(commentary_mode=True, seal_veriproof=True)` 墨朱双联与 `.veriproof.json` 离线钤印；可于 [`https://veriscope.cc/demo/`](https://veriscope.cc/demo/) 在线双栏体验并现场测试 1 字篡改红灯拦截
 - **写作者工具包**：即装即用的 Claude Skill（[`skills/veriscope-grounded-writing-skill-v0.1.zip`](skills/veriscope-grounded-writing-skill-v0.1.zip)）与写作提示词包（[`integrations/writing-prompts-pack.md`](integrations/writing-prompts-pack.md)）
 
 [![MCP Standard](https://img.shields.io/badge/MCP-2.0.0-blue.svg)](https://modelcontextprotocol.io)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Zero-Config Sandbox](https://img.shields.io/badge/Sandbox-50_Canons_Offline-brightgreen.svg)](#零配置黄金离线沙盒)
 [![Cognitive SSL v2](https://img.shields.io/badge/Cognitive_SSL-v2.0_Ed25519-gold.svg)](COGNITIVE_SSL_SPEC_v2.md)
-[![Dual-Track Pricing](https://img.shields.io/badge/Pricing-WeChat_%7C_Alipay_%7C_Payoneer-orange.svg)](#双轨接入与定价体系)
 
 ---
 
@@ -36,7 +36,7 @@
 
 | 角色维度 | 核心隐喻与职能 | 物理与协议承载 | 解决的根本痛点 |
 | :--- | :--- | :--- | :--- |
-| **1. 子弹库（Ammunition Depot）** | 弹药实打实，绝不打空包弹 | 24 学科（全科 `>= 2,500`）**101,074 篇权威专论**、**943,097 条双轨书目**、**218,890 部实物原本**（`50,817` 唯一 SHA-256、`1,728` 善本古籍）、**160,000+ 确定性 `ANCHOR:` 段落钢印** | 彻底根治大模型空话连篇、张冠李戴与伪造引文 |
+| **1. 子弹库（Ammunition Depot）** | 弹药实打实，绝不打空包弹 | 24 学科（全科 `>= 2,500`）**179,309 条权威词条**（**163,810 条 ACTIVE**）、**943,254 条双轨书目行**、**290,909 张机制卡**、**466,490 条原子引文**、**8,195 条原典引文**（**6,891 条双锚**），另附独立古籍馆藏总账 **82,363 部 / 133,002 文件** | 彻底根治大模型空话连篇、张冠李戴与伪造引文 |
 | **2. “艺术品”宜家（Idea IKEA）** | 博物馆级考据品味与标准化榫卯 | 统一三核解剖语法（**形式核 x 合辩争鸣 x 东方对勘**）+ 100 认知标准件 | 消除学术压迫感与毛坯原料摩擦，实现即拿即用 |
 | **3. 装备车间（Modular Workshop）** | 自由拼装的乐高工作台 | **MCP 2.0 十大精锐工具** + `veriscope://` Resources + 3 套思维心法 Prompts + 对撞机 / 文明棱镜 / 万世圆桌 | 拒绝千人一面的预制长文，按需拼装专论、逆书与红队案卷 |
 | **4. 思想编译器（Epistemic Compiler）** | **“吃的是篾片，拉出来的是花篮”** | `veriscope_compile_grounded_doc`（`[[VS:<entry_id>]]` 句柄展开 + `QuoteGatekeeper` 逐字守门 + Cognitive SSL v2 Ed25519 封签） | 模型只需传入轻量语义句柄（篾片），编译器在本地确定性编织书目、逐字核验引句并加盖防伪封签（花篮） |
@@ -154,16 +154,11 @@
 
 ---
 
-## 双轨接入与定价体系
+## 接入模式 —— 零收费公共文化设施
 
-| 方案档位 | 适用人群与场景 | 国内标准费率 (CNY) | 国际标准费率 (USD) | 包含权益与额度 |
-| :--- | :--- | :--- | :--- | :--- |
-| **Community Sandbox** | 开发者评测与基础体验 | **免费 (¥0)** | **Free ($0)** | 50 篇黄金经典沙盒全量解锁 + Replay 样板 + 长尾 Teaser 预览 |
-| **Scholar Pro** | 个人研究者 / 博士生 / 独立学者 | **¥128 / 月** | **$19 / month** | 24 学科 100,000+ 全量网关、每月 5,000 次原典切片锚定 + Ed25519 签名 |
-| **Power Credit Pack** | Agent 开发者 / 批量自动化管线 | **¥68 / 500 点数** | **$10 / 500 credits** | 按量弹性充值，无订阅过期焦虑 |
-| **Enterprise / 机构版** | 智库实验室 / 律所 / 高等院校 | **¥5,000 / 年起** | **$800 / year 起** | 独立高并发配额、IP 白名单、机构联署签名密钥与 SLA 保障 |
+真镜是**开源公共文化设施**：**零运行时收费、无订阅档位、无额度计量、无付费套餐**。npm 包、Remote MCP 端点（`https://veriscope.cc/mcp`）与离线 `veriscope-verify` CLI 均开箱免费使用。
 
-*获取与激活 API Key：[https://veriscope.cc/pricing](https://veriscope.cc/pricing)*
+`VERISCOPE_API_KEY` 为**可选项**，仅用于解锁在线原典证据通道；已公开的工具面从不要求密钥。未带密钥的请求直接跑在内置 50 篇离线沙盒上。
 
 ---
 
@@ -184,19 +179,7 @@
 }
 ```
 
-### 2. Python / `uvx` 启动
-```json
-{
-  "mcpServers": {
-    "veriscope": {
-      "command": "uvx",
-      "args": ["veriscope-mcp"]
-    }
-  }
-}
-```
-
-### 3. Streamable HTTP 与本地标准客户端模板
+### 2. Streamable HTTP 与本地标准客户端模板
 详见 [`client_configs.example.json`](client_configs.example.json)（含 `stdio` 与带 `Mcp-Session-Id` 会话链的 Streamable HTTP 配置示例）。
 
 ---

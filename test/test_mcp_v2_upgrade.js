@@ -15,6 +15,9 @@ const { spawn } = require('child_process');
 const {
   SERVER_VERSION,
   TOOLS,
+  FRONTDOOR_TOOLS,
+  compareFidelityOffline,
+  auditPremisesOffline,
   compileGroundedDocOffline,
   computeDocumentSha256,
   listResources,
@@ -28,12 +31,20 @@ const {
 async function runUnitChecks() {
   console.log('=== VeriScope MCP 2.0 (v3.0.0) Regression Suite (Node.js) ===');
   assert.strictEqual(SERVER_VERSION, '3.0.0');
-  assert.strictEqual(TOOLS.length, 12, 'Must expose exact 12-tool MCP 2.0 v3.0.0 full-surface matrix');
+  assert.strictEqual(TOOLS.length, 10, 'Must expose exact 10-tool MCP 2.0 v3.0.0 full-surface matrix (ghost compare_fidelity / audit_premises removed)');
   for (const t of TOOLS) {
     assert.ok(t.annotations && typeof t.annotations.readOnlyHint === 'boolean', `${t.name} missing annotations`);
     assert.ok(!t.description.includes('64-bit SHA-256'), `${t.name} contains 64-bit SHA-256 typo`);
   }
-  console.log('  [PASS] 12 tools + annotations + zero SHA-256 misnomer');
+  console.log('  [PASS] 10 tools + annotations + zero SHA-256 misnomer');
+
+  // Frontdoor contract: exactly 3 published tools, 100% overlap with glama.json
+  assert.strictEqual(FRONTDOOR_TOOLS.length, 3, 'Frontdoor surface must expose exactly 3 tools');
+  const frontdoorNames = FRONTDOOR_TOOLS.map(t => t.name).sort();
+  assert.deepStrictEqual(frontdoorNames, ['veriscope_compile_doc', 'veriscope_research', 'veriscope_verify_citation']);
+  assert.ok(!TOOLS.some(t => t.name === 'veriscope_compare_fidelity'), 'ghost tool veriscope_compare_fidelity must be gone');
+  assert.ok(!TOOLS.some(t => t.name === 'veriscope_audit_premises'), 'ghost tool veriscope_audit_premises must be gone');
+  console.log('  [PASS] frontdoor 3-tool contract + ghost tools removed');
 
   // Resources
   const resList = listResources();
@@ -80,13 +91,13 @@ async function runUnitChecks() {
   console.log('  [PASS] Security guards (auth-in-args & paid-mode gate)');
 
   // v2.3.0 Concept Fidelity Comparator + Humanities Audit.lean (OWRV)
-  const fidRes = await callTool('veriscope_compare_fidelity', {
+  const fidRes = compareFidelityOffline({
     draft_text: 'Weber analyzed bureaucracy [[VS:VS-SOC-001]] with 宇宙能量 and 灵性觉醒.'
   });
   assert.strictEqual(fidRes.overall_status, 'DISTORTED_DRIFT');
   assert.strictEqual(fidRes.concept_fidelity_summary.distorted_count, 1);
 
-  const audRes = await callTool('veriscope_audit_premises', {
+  const audRes = auditPremisesOffline({
     draft_text: 'Weber [[VS:VS-SOC-001]] alongside Habermas (2024) and [[EXT:Smith, 2023]] and fake [[VS:FAKE-999]]. Failure boundary noted.'
   });
   assert.strictEqual(audRes.owrv_summary.verified_in_canon_count, 1);

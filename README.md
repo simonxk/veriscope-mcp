@@ -1,12 +1,12 @@
 # VeriScope MCP Server (`veriscope-mcp`) · v3.0.0
 
-> **VeriScope v3.0.0** completes the **Lean-Inspired Humanities Epistemic Compiler** architecture: a Cryptographic Bibliographic Index, Epistemic Compiler, **0-Token Concept Fidelity Comparator**, **Humanities `Audit.lean` (3-Tier OWRV)**, and **Self-Contained Offline Proof Bundle (`.veriproof.json`) + Zero-Dependency `veriscope-verify` CLI** across **24 disciplines (all 24/24 >= 2,500) / 101,074 canonical treatises / 943,097 dual-track bibliographies / 218,890 physical canon editions (`67,095` indexed files, `50,817` unique 256-bit SHA-256 hashes, `1,728` sanitized `TW_RARE` rare editions)**. It anchors AI reasoning in **exact chapter coordinates**, **fair-use verbatim excerpts (<=300 chars)**, **256-bit SHA-256 (64 hex chars)** edition hashes, and **RFC 8785 JCS + Ed25519 digital proofs (`vsk_sig`)**.
+> **VeriScope v3.0.0** completes the **Lean-Inspired Humanities Epistemic Compiler** architecture: a Cryptographic Bibliographic Index, Epistemic Compiler, **0-Token Concept Fidelity Comparator**, **Humanities `Audit.lean` (3-Tier OWRV)**, and **Self-Contained Offline Proof Bundle (`.veriproof.json`) + Zero-Dependency `veriscope-verify` CLI** across **24 disciplines (all 24/24 >= 2,500) / 179,309 canonical entries (163,810 ACTIVE) / 943,254 dual-track bibliography rows / 290,909 mechanism cards / 466,490 atomic quotes / 8,195 primary-source citations (6,891 dual-anchor)**, plus a standalone ancient-canon ledger of **82,363 volumes / 133,002 files**. It anchors AI reasoning in **exact chapter coordinates**, **fair-use verbatim excerpts (<=300 chars)**, **256-bit SHA-256 (64 hex chars)** edition hashes, and **RFC 8785 JCS + Ed25519 digital proofs (`vsk_sig`)**.
 
 ## Instant Zero-CLI Quick Start (Remote MCP, Offline Verifier & Web)
 
 Connect Claude or ChatGPT in 30 seconds — **no terminal, no Node.js, no JSON editing, no API key required**:
 
-- **Remote MCP Endpoint (Streamable HTTP)**: `https://veriscope.cc/mcp` (default **Frontdoor 3-tool surface**: `veriscope_research`, `veriscope_verify_citation`, `veriscope_compile_doc`; pass `?surface=full` or run locally via `npx -y veriscope-mcp` for the full **12-tool** matrix)
+- **Remote MCP Endpoint (Streamable HTTP)**: `https://veriscope.cc/mcp` (default **Frontdoor 3-tool surface**: `veriscope_research`, `veriscope_verify_citation`, `veriscope_compile_doc`; the advanced **10-tool** full-surface matrix is opt-in — `?surface=full` remotely, `--full` (or `VERISCOPE_MCP_SURFACE=full`) for local `npx -y veriscope-mcp`)
 - **Zero-Dependency Offline Proof Verifier (`veriscope-verify`)**: Verify any `.veriproof.json` (`veriproof/3.0`) completely offline with pinned official VeriScope root key protection:
   ```bash
   npx -y -p veriscope-mcp@3.0.0 veriscope-verify examples/sample_e01.veriproof.json --json
@@ -14,14 +14,14 @@ Connect Claude or ChatGPT in 30 seconds — **no terminal, no Node.js, no JSON e
   Unified exit codes: **`0`** `VERIFIED_PASS` · **`1`** `CRYPTO_OR_INTEGRITY_FAIL` (tampered doc/canon/manifest/replay or Sec11 leak) · **`2`** `POLICY_THRESHOLD_FAIL` (`--min-coverage` / `--fail-on-drift`) · **`3`** `UNTRUSTED_KEY_FAIL` (`UNPINNED_SELF_SIGNED_KEY` anti-spoofing block).
 - **One-Click Setup Guides**: [Connect Claude](https://veriscope.cc/connect/claude) · [Connect ChatGPT](https://veriscope.cc/connect/chatgpt)
 - **No-Login Web Citation Checker**: Paste any draft or quote at [`https://veriscope.cc/verify`](https://veriscope.cc/verify) for instant Green / Yellow / Red primary-source verification with shareable [`/v/*`](https://veriscope.cc/v/showcase-001) receipts
-- **Zero-Leakage Benchmarks & Offline Proof Telemetry**: `v3.0.0` layers the pure 0-Token offline cryptographic trust container directly atop the unchanged `v2.3.0` cognitive kernel (**Full-20 `20:0:0`**, `dPT +11.67`, `0 VETO`, `0 SEL` with single-item `E-06 -4.50` disclosed; **OOD-3 `3:0:0`**, `92.00` total; [interactive report](https://veriscope.cc/benchmark/madhyamaka-eval-v2-3.html)). Across **23/23** real wild Full-20 + OOD-3 essays: **100% dual-runtime Exit Code `0`**, mean bundle generation **`17.54 ms`**, Python offline verification **`12.49 ms`**, Node.js offline verification **`3.17 ms`**.
+- **Digital Commentary Studio (Zero-CDN Curated Demo & 4-Layer Commentary)**: Explore live side-by-side Reverse-NotebookLM ink marginalia (`veriscope_research(mode="annotate_draft")`), V3.0 four-axis vermilion audit & `.veriproof.json` sealing (`veriscope_compile_doc(commentary_mode=True, seal_veriproof=True)`), and client-side RFC 8785 JCS tamper verification at [`https://veriscope.cc/demo/`](https://veriscope.cc/demo/)
+- **Zero-Leakage Benchmarks & Offline Proof Telemetry**: `v3.0.0` layers the pure 0-Token offline cryptographic trust container directly atop the unchanged `v2.3.0` cognitive kernel (**Full-20 `20:0:0`**, `dPT +11.67`, `0 VETO`, `0 SEL` with single-item `E-06 -4.50` disclosed; **OOD-3 `3:0:0`**, `92.00` total; [interactive report](https://veriscope.cc/labs/cal01/)). Across **23/23** real wild Full-20 + OOD-3 essays: **100% dual-runtime Exit Code `0`**, mean bundle generation **`17.54 ms`**, Python offline verification **`12.49 ms`**, Node.js offline verification **`3.17 ms`**.
 - **Writer Add-Ons**: Ready-to-upload Claude Skill ([`skills/veriscope-grounded-writing-skill-v0.1.zip`](skills/veriscope-grounded-writing-skill-v0.1.zip)) & Custom Instruction Prompts Pack ([`integrations/writing-prompts-pack.md`](integrations/writing-prompts-pack.md))
 
 [![MCP Standard](https://img.shields.io/badge/MCP-2.0.0-blue.svg)](https://modelcontextprotocol.io)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Zero-Config Sandbox](https://img.shields.io/badge/Sandbox-50_Canons_Offline-brightgreen.svg)](#zero-config-golden-sandbox)
 [![Cognitive SSL v2](https://img.shields.io/badge/Cognitive_SSL-v2.0_Ed25519-gold.svg)](COGNITIVE_SSL_SPEC_v2.md)
-[![Dual-Track Pricing](https://img.shields.io/badge/Pricing-Payoneer_%7C_WeChat_%7C_Alipay-orange.svg)](#dual-track-pricing--access-tiers)
 
 ---
 
@@ -36,7 +36,7 @@ VeriScope is neither a passive static library nor a generic "AI wrapper" produci
 
 | Role | Core Metaphor & Function | Protocol & Physical Substrate | Root Pathology Solved |
 | :--- | :--- | :--- | :--- |
-| **1. Ammunition Depot** | Real, unwatered primary ammunition | 24 disciplines (`24/24 >= 2,500`), **101,074 canonical treatises**, **943,097 dual-track bibliographies**, **218,890 verified physical canons** (`50,817` unique SHA-256 hashes, `1,728` rare editions), **160,000+ deterministic `ANCHOR:` paragraph stamps** | Eliminates LLM fabricated quotes, wrong authorships, and phantom pages |
+| **1. Ammunition Depot** | Real, unwatered primary ammunition | 24 disciplines (`24/24 >= 2,500`), **179,309 canonical entries** (**163,810 ACTIVE**), **943,254 dual-track bibliography rows**, **290,909 mechanism cards**, **466,490 atomic quotes**, **8,195 primary-source citations** (**6,891 dual-anchor**), plus a standalone ancient-canon ledger of **82,363 volumes / 133,002 files** | Eliminates LLM fabricated quotes, wrong authorships, and phantom pages |
 | **2. The Art-Grade Idea IKEA** | Museum-grade philology with modular joinery | Unified Tri-Core anatomy (**Formal Kernel x Dialectical Dispute x Eastern Counterpart**) + 100 Cognitive Primitives | Removes academic friction; gives writers plug-and-play intellectual precision |
 | **3. Modular Lego Workshop** | Composable human-AI workbench | **MCP 2.0 10-Tool Elite Matrix** + `veriscope://` Resources + 3 Thinking Prompts + Axiom Collider / Civilizational Prism / Origami Symposium | Rejects cookie-cutter slop; empowers deep essays, counter-books, and red-team briefs |
 | **4. Epistemic Compiler** | *"Bamboo strips in, woven baskets out"* | `veriscope_compile_grounded_doc` (`[[VS:<entry_id>]]` handle expansion + `QuoteGatekeeper` verbatim gate + Cognitive SSL v2 Ed25519 document seal) | Agents pass lightweight semantic handles; the compiler deterministically weaves citations, audits quotes, and seals the manuscript |
@@ -157,16 +157,11 @@ VeriScope ships with a **built-in 50-Canon Golden Sandbox** (`golden_sandbox_50.
 
 ---
 
-## Dual-Track Pricing & Access Tiers
+## Access Model — Free Public Infrastructure
 
-| Plan / Tier | Target Audience | Domestic Pricing (CNY) | Global Pricing (USD) | Included Quota / Benefits |
-| :--- | :--- | :--- | :--- | :--- |
-| **Community Sandbox** | Developers & Evaluators | **Free (¥0)** | **Free ($0)** | 50 Golden Canons full access + Session Replay Showcase + Teaser previews |
-| **Scholar Pro** | Researchers & PhD Candidates | **¥128 / month** | **$19 / month** | Full 24-discipline 100,000+ treatise gateway, 5,000 evidence slices/mo, full Ed25519 receipts |
-| **Power Credit Pack** | Agent Builders & Pipelines | **¥68 / 500 credits** | **$10 / 500 credits** | Flexible top-up for automated batch verification |
-| **Enterprise / Institution** | Labs & Law Firms | **¥5,000 / year** | **$800 / year** | Dedicated rate limits, IP whitelist, institutional co-signing keys, SLA |
+VeriScope is an **open public cultural facility**: **zero runtime charge, no subscription tier, no quota meter, no paid plan**. The npm package, the Remote MCP endpoint (`https://veriscope.cc/mcp`) and the offline `veriscope-verify` CLI are free to use out of the box.
 
-*Configure `VERISCOPE_API_KEY` via environment variable or visit [https://veriscope.cc/pricing](https://veriscope.cc/pricing).*
+`VERISCOPE_API_KEY` is **optional** and only unlocks the live primary-evidence port; it is never required for the published tool surface. Unauthenticated requests run against the built-in 50-canon offline sandbox.
 
 ---
 
@@ -192,18 +187,6 @@ Add to `claude_desktop_config.json`:
 Add a new `stdio` MCP server:
 - **Command**: `npx`
 - **Arguments**: `-y veriscope-mcp`
-
-### Python / `uvx` Alternative
-```json
-{
-  "mcpServers": {
-    "veriscope": {
-      "command": "uvx",
-      "args": ["veriscope-mcp"]
-    }
-  }
-}
-```
 
 ### Remote Streamable HTTP (with Session Replay)
 See [`client_configs.example.json`](client_configs.example.json) for full `stdio` and Streamable HTTP (`Mcp-Session-Id`) client configuration templates.
