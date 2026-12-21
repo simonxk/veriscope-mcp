@@ -7,7 +7,7 @@
     "source": "github",
     "id": "1449571280"
   },
-  "version": "3.0.1",
+  "version": "3.0.2",
   "remotes": [
     {
       "type": "streamable-http",
@@ -18,7 +18,7 @@
     {
       "registryType": "npm",
       "identifier": "veriscope-mcp",
-      "version": "3.0.1",
+      "version": "3.0.2",
       "transport": {
         "type": "stdio"
       },

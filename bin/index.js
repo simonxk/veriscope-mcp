@@ -12,7 +12,7 @@ const https = require('https');
 const http = require('http');
 const crypto = require('crypto');
 
-const SERVER_VERSION = '3.0.1';
+const SERVER_VERSION = '3.0.2';
 const VERISCOPE_PUBLIC_KEY_HEX = 'be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93';
 const DEFAULT_GATEWAY_URL = process.env.VERISCOPE_GATEWAY_URL || 'https://veriscope.cc/mcp';
 const API_KEY = (process.env.VERISCOPE_API_KEY || '').trim();
@@ -209,7 +209,9 @@ const FRONTDOOR_TOOLS = [
 - Do NOT use for casual chat, software coding/debugging, local file editing, math exercises, simple translation, or breaking news.
 
 ### Execution Behavior:
-- Read-only and side-effect free; resolves deterministically against the built-in 50-canon golden sandbox and reaches the live corpus only when VERISCOPE_API_KEY (or VERISCOPE_MCP_REMOTE_URL) is configured.`,
+- Read-only and side-effect free; resolves deterministically against the built-in 50-canon golden sandbox and reaches the live corpus only when VERISCOPE_API_KEY (or VERISCOPE_MCP_REMOTE_URL) is configured.
+- \`mode\` selects exactly one deterministic strategy per call (discover: concept search plus canonical entry IDs; topography: kernel and rival schools for one concept_id; refract: 0/90/180-degree prism; collide: orthogonal axiom collision; annotate_draft: paragraph-indexed ink_evidence marginalia over draft_text), and results are never paginated: one call returns at most \`limit\` records (default 5, hard cap 20) with no cursor, so narrow the query to go deeper.
+- Offline (no key) it answers from the 50-canon golden sandbox only; with a key the live corpus is reachable under the same \`limit\` ceiling, and the sovereign gateway's own cross-discipline rate limit may answer with a throttled payload instead of records.`,
     inputSchema: {
       type: 'object',
       properties: {
@@ -226,6 +228,35 @@ const FRONTDOOR_TOOLS = [
         limit: { type: 'integer', description: 'Maximum candidate concepts to return when mode=discover (1-20, default 5).', default: 5 }
       },
       required: []
+    },
+    outputSchema: {
+      type: 'object',
+      properties: {
+        status: { type: 'string', description: 'Outcome token for the mode that answered.' },
+        frontdoor_tool: { type: 'string', description: 'Frontdoor tool that produced this payload.' },
+        routed_mode: { type: 'string', description: 'Analysis mode that produced this payload.' },
+        query: { type: 'string', description: 'Echo of the research query.' },
+        total_matched: { type: 'integer', description: 'Number of concepts matched (discover mode).' },
+        matched_count: { type: 'integer', description: 'Alias of total_matched on the offline sandbox surface.' },
+        concepts: { type: 'array', description: 'Matched concept records (discover mode).' },
+        matches: { type: 'array', description: 'Alias of concepts on the offline sandbox surface.' },
+        concept_id: { type: 'string', description: 'Canonical concept ID (topography mode).' },
+        formal_kernel: { type: 'string', description: 'Formal axiomatic kernel of the concept (topography mode).' },
+        dialectical_disputes: { type: 'array', description: 'Rival schools or disputes attached to the concept.' },
+        canon_anchor: {
+          type: ['object', 'null'],
+          description: 'Primary-source edition anchor, or null when the concept is outside the sandbox.'
+        },
+        verification_url: { type: 'string', description: 'Clickable public verification URL for the record.' },
+        notice: { type: 'string', description: 'Human-readable note on a miss or an offline fallback.' },
+        message: { type: 'string', description: 'Human-readable status or failure message.' },
+        error: {
+          type: ['string', 'object'],
+          description: 'Error token or object when the call fails.'
+        },
+        error_code: { type: 'string', description: 'Machine-readable error code when the call fails.' }
+      },
+      additionalProperties: true
     },
     annotations: { ...RO_ANNOTATIONS }
   },
@@ -260,6 +291,36 @@ const FRONTDOOR_TOOLS = [
         attestation: { type: 'object', description: 'Optional Cognitive SSL v2 attestation receipt object for Ed25519 signature verification.' }
       },
     },
+    outputSchema: {
+      type: 'object',
+      properties: {
+        status: { type: 'string', description: 'Outcome token for the verification route that answered.' },
+        frontdoor_tool: { type: 'string', description: 'Frontdoor tool that produced this payload.' },
+        verdict: { type: 'string', description: 'Verdict token for the checked quotation or receipt.' },
+        mode: { type: 'string', description: 'Audit mode label used by the citation checker.' },
+        concept_id: { type: 'string', description: 'Canonical concept ID the record was located under.' },
+        canon_anchor: {
+          type: ['object', 'null'],
+          description: 'Primary-source edition anchor, or null when the concept is not found.'
+        },
+        citations: { type: 'array', description: 'Per-citation audit rows parsed out of the supplied text.' },
+        total_citations_extracted: { type: 'integer', description: 'Number of citation candidates parsed from the supplied text.' },
+        citation_health_score: {
+          type: ['number', 'null'],
+          description: 'Citation health score, or null when the text cannot be scored.'
+        },
+        verification_url: { type: 'string', description: 'Clickable public verification URL for the record.' },
+        cite_as: { type: 'string', description: 'Ready-to-paste footnote line for the record.' },
+        notice: { type: 'string', description: 'Human-readable note on a miss or an offline fallback.' },
+        message: { type: 'string', description: 'Human-readable status or failure message.' },
+        error: {
+          type: ['string', 'object'],
+          description: 'Error token or object when the call fails.'
+        },
+        error_code: { type: 'string', description: 'Machine-readable error code when the call fails.' }
+      },
+      additionalProperties: true
+    },
     annotations: { ...RO_ANNOTATIONS }
   },
   {
@@ -293,6 +354,33 @@ const FRONTDOOR_TOOLS = [
         commentary_topic: { type: 'string', description: 'Optional topical focus hint for Digital Pingdian mode.' },
         export_html: { type: 'string', enum: ['none', 'inline'], description: 'Optional HTML export mode: "none" returns compact JSON (default none); "inline" also attaches a zero-CDN rendered_html.', default: 'none' }
       },
+    },
+    outputSchema: {
+      type: 'object',
+      properties: {
+        status: { type: 'string', description: 'Outcome token: ok on a successful compilation.' },
+        frontdoor_tool: { type: 'string', description: 'Frontdoor tool that produced this payload.' },
+        mode: { type: 'string', description: 'Compilation mode label.' },
+        citation_style: { type: 'string', description: 'Bibliography format actually rendered.' },
+        compiled_document: { type: 'string', description: 'Compiled body plus References block and Cognitive SSL v2 footer.' },
+        formatted_bibliography: { type: 'string', description: 'Rendered bibliography in the requested citation style.' },
+        handle_map: { type: 'object', description: 'Per-handle map from a semantic handle to its resolved citation.' },
+        rejected_handles: { type: 'array', description: 'Handles that could not be resolved and were blocked.' },
+        entries: { type: 'array', description: 'Resolved canonical entry records.' },
+        valid_entries_count: { type: 'integer', description: 'Number of handles compiled successfully.' },
+        rejected_entries_count: { type: 'integer', description: 'Number of handles rejected as unresolvable.' },
+        physical_canons_bound: { type: 'integer', description: 'Number of physical canon editions bound to the document.' },
+        cognitive_ssl_v2: { type: 'object', description: 'Cognitive SSL v2 seal for the compiled document.' },
+        verification_url: { type: 'string', description: 'Clickable public verification URL for the compiled document.' },
+        cite_as: { type: 'string', description: 'Ready-to-paste footnote line for the compiled document.' },
+        message: { type: 'string', description: 'Human-readable status or failure message.' },
+        error: {
+          type: ['string', 'object'],
+          description: 'Error token or object when the call fails.'
+        },
+        error_code: { type: 'string', description: 'Machine-readable error code when the call fails.' }
+      },
+      additionalProperties: true
     },
     annotations: { ...RO_ANNOTATIONS }
   }

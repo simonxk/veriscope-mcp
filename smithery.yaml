@@ -1,7 +1,7 @@
 # Smithery.ai configuration for VeriScope MCP Server
 name: "veriscope-mcp"
 description: "Lean-inspired Humanities Epistemic Compiler, Cryptographic Bibliographic Index & Offline Proof Verifier for AI Agents"
-version: "3.0.1"
+version: "3.0.2"
 runtime: "node"
 command: "npx"
 args:

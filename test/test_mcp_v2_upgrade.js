@@ -29,9 +29,9 @@ const {
 } = require('../bin/index.js');
 
 async function runUnitChecks() {
-  console.log('=== VeriScope MCP 2.0 (v3.0.1) Regression Suite (Node.js) ===');
-  assert.strictEqual(SERVER_VERSION, '3.0.1');
-  assert.strictEqual(TOOLS.length, 10, 'Must expose exact 10-tool MCP 2.0 v3.0.1 full-surface matrix (ghost compare_fidelity / audit_premises removed)');
+  console.log('=== VeriScope MCP 2.0 (v3.0.2) Regression Suite (Node.js) ===');
+  assert.strictEqual(SERVER_VERSION, '3.0.2');
+  assert.strictEqual(TOOLS.length, 10, 'Must expose exact 10-tool MCP 2.0 v3.0.2 full-surface matrix (ghost compare_fidelity / audit_premises removed)');
   for (const t of TOOLS) {
     assert.ok(t.annotations && typeof t.annotations.readOnlyHint === 'boolean', `${t.name} missing annotations`);
     assert.ok(!t.description.includes('64-bit SHA-256'), `${t.name} contains 64-bit SHA-256 typo`);
@@ -134,7 +134,7 @@ function runStdioChecks() {
       child.stdin.end();
       try {
         const r1 = resps.get(1);
-        assert.strictEqual(r1.result.serverInfo.version, '3.0.1');
+        assert.strictEqual(r1.result.serverInfo.version, '3.0.2');
         assert.ok(r1.result.capabilities.resources);
         assert.ok(r1.result.capabilities.prompts);
         const r2 = resps.get(2);
