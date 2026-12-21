@@ -1,6 +1,6 @@
-# 真镜 VeriScope MCP Server (`veriscope-mcp`) · v3.0.0
+# 真镜 VeriScope MCP Server (`veriscope-mcp`) · v3.0.1
 
-> **真镜（VeriScope v3.0.0）** 正式合龙**类 Lean 人文认知编译器完整闭环**：集成 **MCP 2.0 密码学文献索引、思想句柄编译器、0-Token 概念保真比对器、人文版 `Audit.lean`（三态 OWRV）** 与 **自包含离网加密证明包（`.veriproof.json`）+ 钉死官方根公钥的零依赖离线验真器 `veriscope-verify` CLI**。依托 **24 学科（24/24 全科 `>= 2,500`） / 179,309 条权威词条（其中 163,810 条 ACTIVE） / 943,254 条双轨书目行 / 290,909 张机制卡 / 466,490 条原子引文 / 8,195 条原典引文（6,891 条双锚）**，另附独立古籍馆藏总账 **82,363 部 / 133,002 文件**，以 **RFC 8785 JCS + Ed25519 整包封签** 彻底消除大模型幻觉、黑话空话与“无骨骑墙”式平庸综述。
+> **真镜（VeriScope v3.0.1）** 正式合龙**类 Lean 人文认知编译器完整闭环**：集成 **MCP 2.0 密码学文献索引、思想句柄编译器、0-Token 概念保真比对器、人文版 `Audit.lean`（三态 OWRV）** 与 **自包含离网加密证明包（`.veriproof.json`）+ 钉死官方根公钥的零依赖离线验真器 `veriscope-verify` CLI**。依托 **24 学科（24/24 全科 `>= 2,500`） / 179,309 条权威词条（其中 163,810 条 ACTIVE） / 943,254 条双轨书目行 / 290,909 张机制卡 / 466,490 条原子引文 / 8,195 条原典引文（6,891 条双锚）**，另附独立古籍馆藏总账 **82,363 部 / 133,002 文件**，以 **RFC 8785 JCS + Ed25519 整包封签** 彻底消除大模型幻觉、黑话空话与“无骨骑墙”式平庸综述。
 
 ## 零命令行直连 ＆ 断网一键验真（Remote MCP / `veriscope-verify` / 网页验真）
 
@@ -9,10 +9,10 @@
 - **Remote MCP 托管端点（Streamable HTTP）**：`https://veriscope.cc/mcp`（默认暴露**前门 3 工具**：`veriscope_research`、`veriscope_verify_citation`、`veriscope_compile_doc`；完整 **10 工具**高级矩阵为可选开启项：远程 `?surface=full`，本地 `npx -y veriscope-mcp --full`（或 `VERISCOPE_MCP_SURFACE=full`））
 - **一键断网离线验真（`veriscope-verify` CLI，0 第三方依赖）**：对任意 `.veriproof.json`（`veriproof/3.0`）执行零数据库、零网络独立验签（内置钉死官方根公钥，严防自签假包欺骗）：
   ```bash
-  npx -y -p veriscope-mcp@3.0.0 veriscope-verify examples/sample_e01.veriproof.json --json
+  npx -y -p veriscope-mcp@3.0.1 veriscope-verify examples/sample_e01.veriproof.json --json
   ```
   统一退出码契约：**`0`** 验真通过（`VERIFIED_PASS`） · **`1`** 完整性/签名/哈希链/原文篡改或 §11 泄露（`CRYPTO_OR_INTEGRITY_FAIL`） · **`2`** 策略门槛未达标（`--min-coverage` / `--fail-on-drift`） · **`3`** 未钉死自签假公钥拦截（`UNPINNED_SELF_SIGNED_KEY`）。
-- **零考题泄露实证与 23 篇野生往返耗时**：`v3.0.0` 在**不改动任何检索/棱镜/推理逻辑**的前提下叠加纯 0-Token 离线信任容器，100% 同源承接 Full-20（`20:0:0` / `dPT +11.67` / `0 VETO` / `0 SEL`，诚实披露 `E-06 -4.50`）与 OOD-3（`3:0:0` / `92.00`）双盲战绩（[评测报告](https://veriscope.cc/labs/cal01/)）。在 23 篇野生真实论文往返压测中达成 **23/23 双端 Exit Code `0`**，单包生成均值 **`17.54 ms`**、Python 离线验真均值 **`12.49 ms`**、Node.js 离线验真均值 **`3.17 ms`**。
+- **零考题泄露实证与 23 篇野生往返耗时**：`v3.0.1` 在**不改动任何检索/棱镜/推理逻辑**的前提下叠加纯 0-Token 离线信任容器，100% 同源承接 Full-20（`20:0:0` / `dPT +11.67` / `0 VETO` / `0 SEL`，诚实披露 `E-06 -4.50`）与 OOD-3（`3:0:0` / `92.00`）双盲战绩（[评测报告](https://veriscope.cc/labs/cal01/)）。在 23 篇野生真实论文往返压测中达成 **23/23 双端 Exit Code `0`**，单包生成均值 **`17.54 ms`**、Python 离线验真均值 **`12.49 ms`**、Node.js 离线验真均值 **`3.17 ms`**。
 - **一键接入指南**：[Claude 网页/桌面端接入](https://veriscope.cc/connect/claude) · [ChatGPT 接入](https://veriscope.cc/connect/chatgpt)
 - **免登录粘贴验真台**：直接打开 [`https://veriscope.cc/verify`](https://veriscope.cc/verify) 粘贴草稿或名言，秒出绿/黄/红原典核验与可点击公开验证短链（[`/v/showcase-001`](https://veriscope.cc/v/showcase-001)）
 - **数字朱批评点台（零 CDN 交互策展 Demo ＆ 四层数字评点）**：支持 `veriscope_research(mode="annotate_draft")` 逆向 NotebookLM 行间墨批配弹、`veriscope_compile_doc(commentary_mode=True, seal_veriproof=True)` 墨朱双联与 `.veriproof.json` 离线钤印；可于 [`https://veriscope.cc/demo/`](https://veriscope.cc/demo/) 在线双栏体验并现场测试 1 字篡改红灯拦截
@@ -85,9 +85,9 @@
 
 ---
 
-## MCP 2.0 协议矩阵（与 `glama.json` v3.0.0 严格对齐）
+## MCP 2.0 协议矩阵（与 `glama.json` v3.0.1 严格对齐）
 
-真镜 v3.0.0 全面遵循 **MCP 2.0** 规范，在 `surface="full"` 提供 **12 大精锐工具**（远端默认 `surface="frontdoor"` 严格保持 **3 工具**不膨胀）、**5 项 `veriscope://` 资源原语**、**3 套参数化 Prompts** 以及零依赖离线验真命令行 **`veriscope-verify`**。
+真镜 v3.0.1 全面遵循 **MCP 2.0** 规范，在 `surface="full"` 提供 **12 大精锐工具**（远端默认 `surface="frontdoor"` 严格保持 **3 工具**不膨胀）、**5 项 `veriscope://` 资源原语**、**3 套参数化 Prompts** 以及零依赖离线验真命令行 **`veriscope-verify`**。
 
 ### 1. 十二大精锐主权工具矩阵
 
@@ -103,8 +103,6 @@
 | `veriscope_refract_prism` | `false`（默认 0-Token） | `text`, `angle?` (`0`/`90`/`180`/`all`) | **文明棱镜（含防跑题门控与内生东方同宗辩难）**：沿 0/90/180 度折射，命中 7 大东方亚传统时自动切换 `INTRA_TRADITION_DIALECTIC` 同宗宿敌辩难 |
 | `veriscope_origami_symposium` | `false`（默认 0-Token） | `topic`, `panelists?`, `rounds?` | **万世圆桌**：召集跨文明历代思想家围绕现代命题展开戴着 256 位 SHA-256 物理真迹手铐的辩论 |
 | `veriscope_compile_grounded_doc` | `true` | `draft_text?`, `entry_ids?`, `citation_style?`, `verify_quotes?`, `include_audit_manifest?` | **思想句柄编译器**：确定性 0-Token 编译 `[[VS:<entry_id>]]` 句柄或 `entry_ids`（上限 50），执行 `QuoteGatekeeper` 守门、附加人文版 `Audit.lean` 前提清单与三态 OWRV 汇总并签发 Cognitive SSL v2 钢印 |
-| `veriscope_compare_fidelity` | `true` | `draft_text`, `entry_ids?`, `strict?` | **v2.3.0 概念保真比对器（0-Token）**：对照词条 `formal_kernel`、学者归属与辩证边界输出三态裁决（`ALIGNED` / `EXTENDED_INTERPRETATION` / `DISTORTED_DRIFT`） |
-| `veriscope_audit_premises` | `true` | `draft_text`, `entry_ids?` | **v2.3.0 人文版 `Audit.lean` 与三态 OWRV 审计器（0-Token）**：输出前提依赖树、跨传统张力配对、反身性代价检验与开放世界三态汇总，诚实声明库外引文而不误杀 |
 
 ### 2. MCP 2.0 `veriscope://` 资源原语（3 静态 + 2 动态模板）
 

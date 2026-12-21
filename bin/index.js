@@ -12,7 +12,7 @@ const https = require('https');
 const http = require('http');
 const crypto = require('crypto');
 
-const SERVER_VERSION = '3.0.0';
+const SERVER_VERSION = '3.0.1';
 const VERISCOPE_PUBLIC_KEY_HEX = 'be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93';
 const DEFAULT_GATEWAY_URL = process.env.VERISCOPE_GATEWAY_URL || 'https://veriscope.cc/mcp';
 const API_KEY = (process.env.VERISCOPE_API_KEY || '').trim();
@@ -198,7 +198,7 @@ const FRONTDOOR_TOOLS = [
     description: `[Primary-Source Comparative Research & Dialectical Grounding] Retrieves formal axiomatic kernels, rival scholarly debates, cross-civilizational (Western / Chinese / Global South) refractions, and canonical entry IDs across 24 humanities and social-science disciplines.
 
 ### When to Use:
-- Use when comparing competing thinkers, philosophical traditions, or civilizations (e.g., Weber vs. Confucian ethics, Hobbes vs. Xunzi, 比较韦伯与涂尔干的理性化分歧).
+- Use when comparing competing thinkers, philosophical traditions, or civilizations (e.g., Weber vs. Confucian ethics, Hobbes vs. Xunzi).
 - Use when drafting essays, book reviews, literature reviews, or strategic analyses that need to avoid generic 'both sides have merits' hedging.
 - Use to retrieve canonical entry IDs (\`[[VS:<entry_id>]]\`) before verifying quotes or compiling footnotes.
 
@@ -206,21 +206,24 @@ const FRONTDOOR_TOOLS = [
 - Canonical entry IDs, formal axiomatic kernels, rival dialectical disputes, cross-civilizational refraction, and dual-track bibliography metadata.
 
 ### When NOT to Use:
-- Do NOT use for casual chat, software coding/debugging, local file editing, math exercises, simple translation, or breaking news.`,
+- Do NOT use for casual chat, software coding/debugging, local file editing, math exercises, simple translation, or breaking news.
+
+### Execution Behavior:
+- Read-only and side-effect free; resolves deterministically against the built-in 50-canon golden sandbox and reaches the live corpus only when VERISCOPE_API_KEY (or VERISCOPE_MCP_REMOTE_URL) is configured.`,
     inputSchema: {
       type: 'object',
       properties: {
         query: { type: 'string', description: 'Research question, philosophical/historical concept, or thinker comparison to analyze (required for discover/topography/refract/collide; optional when mode=annotate_draft).' },
-        mode: { type: 'string', enum: ['discover', 'topography', 'refract', 'collide', 'annotate_draft'], default: 'discover' },
+        mode: { type: 'string', enum: ['discover', 'topography', 'refract', 'collide', 'annotate_draft'], description: 'Analysis mode: "discover" (concept search plus canonical entry IDs; default), "topography" (axiomatic kernel and rival schools for one concept_id), "refract" (0/90/180-degree cross-civilizational prism), "collide" (orthogonal axiom collision between query and counter_concept), "annotate_draft" (paragraph-indexed ink_evidence marginalia over draft_text).', default: 'discover' },
         draft_text: { type: 'string', description: 'Multi-paragraph prose draft required when mode=annotate_draft (produces paragraph-indexed ink_evidence marginalia without modifying the draft).' },
-        max_per_para: { type: 'integer', default: 2, description: 'Maximum marginalia annotations per substantive paragraph when mode=annotate_draft (1-4, default 2).' },
-        max_total_annotations: { type: 'integer', default: 8, description: 'Maximum total marginalia annotations across the draft when mode=annotate_draft (1-24, default 8).' },
-        include_mechanism_cards: { type: 'boolean', default: true, description: 'Include full mechanism_cards (general_critique candidates) when mode=annotate_draft (default true).' },
-        concept_id: { type: 'string', description: 'Optional canonical concept/entry ID (e.g. VS-SOC-001).' },
+        max_per_para: { type: 'integer', description: 'Maximum marginalia annotations per substantive paragraph when mode=annotate_draft (1-4, default 2).', default: 2 },
+        max_total_annotations: { type: 'integer', description: 'Maximum total marginalia annotations across the draft when mode=annotate_draft (1-24, default 8).', default: 8 },
+        include_mechanism_cards: { type: 'boolean', description: 'Include full mechanism_cards (general_critique candidates) when mode=annotate_draft (default true).', default: true },
+        concept_id: { type: 'string', description: 'Optional canonical concept/entry ID (e.g. VS-SOC-001); the target concept when mode=topography.' },
         counter_concept: { type: 'string', description: 'Optional opposing concept when mode=collide.' },
-        discipline: { type: 'string', description: 'Optional discipline code filter (e.g. PHIL, SOC, HIST, ECON, LAW).' },
-        depth: { type: 'string', enum: ['standard', 'deep'], default: 'standard' },
-        limit: { type: 'integer', default: 5 }
+        discipline: { type: 'string', description: 'Optional discipline code filter (e.g. PHIL, SOC, HIST, ECON).' },
+        depth: { type: 'string', enum: ['standard', 'deep'], description: 'Retrieval depth for mode=discover: "standard" (default) or "deep" (richer axiomatic kernel and dispute set).', default: 'standard' },
+        limit: { type: 'integer', description: 'Maximum candidate concepts to return when mode=discover (1-20, default 5).', default: 5 }
       },
       required: []
     },
@@ -228,18 +231,24 @@ const FRONTDOOR_TOOLS = [
   },
   {
     name: 'veriscope_verify_citation',
-    description: `[Quotation Attribution, Primary-Source Slice & Cryptographic Verification] Checks whether a famous quotation, attributed saying, or draft reference is authentic, paraphrased, or misattributed; locates fair-use verbatim excerpts (<=300 chars) with real 256-bit SHA-256 (64 hex chars) edition hashes; or verifies Ed25519 receipts.
+    description: `[Quotation Attribution, Primary-Source Slice & Cryptographic Verification] Checks whether a famous quotation, attributed saying, or draft reference is authentic, paraphrased, or misattributed; locates a fair-use verbatim excerpt (<=300 chars) with its real 256-bit SHA-256 edition hash; or verifies an Ed25519 receipt.
 
 ### When to Use:
 - Use when checking whether a famous quote truly belongs to an author (e.g., Voltaire, Nietzsche, Lu Xun, Tocqueville, Max Weber).
 - Use when auditing draft citations for wrong authors, fabricated references, or missing editions before publishing.
-- Use to fetch a fair-use verbatim primary-source excerpt (<=300 chars) or verify an existing Cognitive SSL v2 receipt.
+- Use to retrieve a primary-source excerpt or verify an existing Cognitive SSL v2 receipt.
 
 ### What It Returns:
-- Verification verdict, canonical edition metadata, fair-use excerpt (<=300 chars), plus a clickable verification_url (https://veriscope.cc/v/<id>) and cite_as footnote line.
+- Verification verdict, canonical edition metadata, the primary-source excerpt, plus a clickable verification_url (https://veriscope.cc/v/<id>) and cite_as footnote line.
 
 ### When NOT to Use:
-- Do NOT use for casual chat, coding/debugging, current-events web lookup, or bulk compilation of [[VS:...]] handles (use veriscope_compile_doc).`,
+- Do NOT use for casual chat, coding/debugging, current-events web lookup, or bulk compilation of [[VS:...]] handles (use veriscope_compile_doc).
+
+### Parameters:
+- All 6 parameters are optional; supply at least one usable clue (quote_or_text, author_claimed with work_title, concept_id, canon_sha256, or attestation). When several are supplied the routing is: a canon_sha256 paired with a concept_id or work_title (or a supplied attestation receipt) is verified cryptographically first, a concept_id alone looks up the primary-source excerpt, and otherwise quote_or_text drives the citation audit.
+
+### Not Found:
+- A miss is reported as a normal payload rather than an exception: canon_anchor comes back null, citations comes back empty, and a status or error field names the miss (NOT_FOUND_IN_SANDBOX offline, CONCEPT_NOT_FOUND in the ledger, NO_CITATIONS_FOUND when no citation is parseable); verification_url and cite_as are still emitted.`,
     inputSchema: {
       type: 'object',
       properties: {
@@ -247,9 +256,9 @@ const FRONTDOOR_TOOLS = [
         author_claimed: { type: 'string', description: 'Optional claimed historical author name.' },
         work_title: { type: 'string', description: 'Optional claimed book or essay title.' },
         concept_id: { type: 'string', description: 'Optional canonical concept/entry ID (e.g. VS-SOC-001).' },
-        canon_sha256: { type: 'string', description: 'Optional 64-character hexadecimal 256-bit SHA-256 edition hash.' },
-        attestation: { type: 'object', description: 'Optional Cognitive SSL v2 attestation receipt object.' }
-      }
+        canon_sha256: { type: 'string', description: 'Optional 64-character hexadecimal 256-bit SHA-256 edition hash to verify.' },
+        attestation: { type: 'object', description: 'Optional Cognitive SSL v2 attestation receipt object for Ed25519 signature verification.' }
+      },
     },
     annotations: { ...RO_ANNOTATIONS }
   },
@@ -261,29 +270,29 @@ const FRONTDOOR_TOOLS = [
 - Use when compiling a draft essay, literature review, or research note containing [[VS:<entry_id>]] handles into verified footnotes and references.
 - Use when resolving a list of canonical entry_ids (max 50) into BibTeX/MLA/Chicago/Markdown bibliographies.
 
-### What It Returns:
-- Compiled document, deduplicated dual-track bibliography, rejected fabricated handles, Cognitive SSL v2 seal, verification_url, and cite_as.
-
 ### When NOT to Use:
-- Do NOT use to write a new essay from scratch, fix plain typos without handles, write code, or check a single raw quote without handles.`,
+- Do NOT use to write a new essay from scratch, fix plain typos without handles, write code, or check a single raw quote without handles.
+
+### Returns:
+- On success the payload is status 'ok' and carries compiled_document (body plus a References block and a Cognitive SSL v2 footer), formatted_bibliography and formatted_bibliography_markdown, per-handle handle_map and rejected_handles, quote_audit counts, cognitive_ssl_v2 (doc_sha256, primary_concept_id, primary_canon_sha256), replay_uri, entries, and the frontdoor-added verification_url and cite_as.`,
     inputSchema: {
       type: 'object',
       properties: {
-        draft_text: { type: 'string', description: 'Draft containing [[VS:<entry_id>]] or [[VS:<entry_id>#c<idx>]] handles.' },
-        entry_ids: { type: 'array', items: { type: 'string' }, description: 'Optional list of canonical concept/entry IDs (max 50).' },
-        citation_style: { type: 'string', enum: ['markdown', 'mla', 'chicago', 'bibtex'], default: 'markdown' },
-        verify_quotes: { type: 'boolean', default: true },
-        session_id: { type: 'string', description: 'Optional Session Replay ID to bind into the Cognitive SSL v2 footer.' },
-        max_canons_per_entry: { type: 'integer', default: 2 },
-        include_proof_bundle: { type: 'boolean', default: false, description: 'When true, embeds the full self-contained veriproof/3.0 .veriproof.json bundle.' },
-        paragraph_annotations: { type: 'array', items: { type: 'object' }, description: 'Optional unified paragraph anchor annotations forwarded cleanly for downstream verification.' },
-        commentary_mode: { type: 'boolean', default: false, description: 'Optional opt-in Digital Pingdian four-layer mode (default false).' },
-        auto_annotate_draft: { type: 'boolean', default: false, description: 'Optional switch to run Reverse NLM ink annotation on raw draft paragraphs (default false).' },
-        include_vermilion_audit: { type: 'boolean', default: false, description: 'Optional switch to run four-axis V3.0 vermilion marginalia audit (default false).' },
-        seal_veriproof: { type: 'boolean', default: false, description: 'Optional switch to emit the full veriproof/3.0 .veriproof.json bundle sealing digital commentary (default false).' },
+        draft_text: { type: 'string', description: 'Markdown or plain-text draft containing [[VS:<entry_id>]] or [[VS:<entry_id>#c<idx>]] semantic handles.' },
+        entry_ids: { type: 'array', items: { type: 'string' }, description: 'Optional list of canonical entry/concept IDs (max 50) used when draft_text carries no handles.' },
+        citation_style: { type: 'string', enum: ['markdown', 'mla', 'chicago', 'bibtex'], description: 'Bibliography format: "markdown", "mla", "chicago", or "bibtex" (default markdown).', default: 'markdown' },
+        verify_quotes: { type: 'boolean', description: 'Run the local 0-Token verbatim quote gatekeeper on quoted passages of 12 chars or more (default true).', default: true },
+        session_id: { type: 'string', description: 'Optional Session Replay ID bound into the Cognitive SSL v2 footer as replay_uri.' },
+        max_canons_per_entry: { type: 'integer', description: 'Maximum physical canon editions emitted per entry when #c<idx> is omitted (default 2).', default: 2 },
+        include_proof_bundle: { type: 'boolean', description: 'When true, embeds the full self-contained veriproof/3.0 .veriproof.json bundle instead of the compact summary (default false).', default: false },
+        paragraph_annotations: { type: 'array', items: { type: 'object' }, description: 'Optional unified paragraph anchor annotations (para_idx, anchor_excerpt, annotation_type=ink_evidence) forwarded for downstream verification.' },
+        commentary_mode: { type: 'boolean', description: 'Optional opt-in Digital Pingdian four-layer mode (default false).', default: false },
+        auto_annotate_draft: { type: 'boolean', description: 'Optional switch to run Reverse NLM ink annotation on raw draft paragraphs (default false).', default: false },
+        include_vermilion_audit: { type: 'boolean', description: 'Optional switch to run the four-axis V3.0 vermilion marginalia audit (default false).', default: false },
+        seal_veriproof: { type: 'boolean', description: 'Optional switch to emit the full veriproof/3.0 .veriproof.json bundle sealing digital commentary (default false).', default: false },
         commentary_topic: { type: 'string', description: 'Optional topical focus hint for Digital Pingdian mode.' },
-        export_html: { type: 'string', enum: ['none', 'inline'], default: 'none', description: 'Optional HTML export mode (none or inline, default none).' }
-      }
+        export_html: { type: 'string', enum: ['none', 'inline'], description: 'Optional HTML export mode: "none" returns compact JSON (default none); "inline" also attaches a zero-CDN rendered_html.', default: 'none' }
+      },
     },
     annotations: { ...RO_ANNOTATIONS }
   }

@@ -1,6 +1,6 @@
 {
   "name": "veriscope-mcp",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "mcpName": "io.github.simonxk/veriscope-mcp",
   "description": "Lean-inspired Humanities Epistemic Compiler, Cryptographic Bibliographic Index & Zero-Dependency Offline Verifier (.veriproof.json) for AI Agents",
   "main": "bin/index.js",

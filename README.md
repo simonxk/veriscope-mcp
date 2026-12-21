@@ -1,6 +1,6 @@
-# VeriScope MCP Server (`veriscope-mcp`) · v3.0.0
+# VeriScope MCP Server (`veriscope-mcp`) · v3.0.1
 
-> **VeriScope v3.0.0** completes the **Lean-Inspired Humanities Epistemic Compiler** architecture: a Cryptographic Bibliographic Index, Epistemic Compiler, **0-Token Concept Fidelity Comparator**, **Humanities `Audit.lean` (3-Tier OWRV)**, and **Self-Contained Offline Proof Bundle (`.veriproof.json`) + Zero-Dependency `veriscope-verify` CLI** across **24 disciplines (all 24/24 >= 2,500) / 179,309 canonical entries (163,810 ACTIVE) / 943,254 dual-track bibliography rows / 290,909 mechanism cards / 466,490 atomic quotes / 8,195 primary-source citations (6,891 dual-anchor)**, plus a standalone ancient-canon ledger of **82,363 volumes / 133,002 files**. It anchors AI reasoning in **exact chapter coordinates**, **fair-use verbatim excerpts (<=300 chars)**, **256-bit SHA-256 (64 hex chars)** edition hashes, and **RFC 8785 JCS + Ed25519 digital proofs (`vsk_sig`)**.
+> **VeriScope v3.0.1** completes the **Lean-Inspired Humanities Epistemic Compiler** architecture: a Cryptographic Bibliographic Index, Epistemic Compiler, **0-Token Concept Fidelity Comparator**, **Humanities `Audit.lean` (3-Tier OWRV)**, and **Self-Contained Offline Proof Bundle (`.veriproof.json`) + Zero-Dependency `veriscope-verify` CLI** across **24 disciplines (all 24/24 >= 2,500) / 179,309 canonical entries (163,810 ACTIVE) / 943,254 dual-track bibliography rows / 290,909 mechanism cards / 466,490 atomic quotes / 8,195 primary-source citations (6,891 dual-anchor)**, plus a standalone ancient-canon ledger of **82,363 volumes / 133,002 files**. It anchors AI reasoning in **exact chapter coordinates**, **fair-use verbatim excerpts (<=300 chars)**, **256-bit SHA-256 (64 hex chars)** edition hashes, and **RFC 8785 JCS + Ed25519 digital proofs (`vsk_sig`)**.
 
 ## Instant Zero-CLI Quick Start (Remote MCP, Offline Verifier & Web)
 
@@ -9,13 +9,13 @@ Connect Claude or ChatGPT in 30 seconds — **no terminal, no Node.js, no JSON e
 - **Remote MCP Endpoint (Streamable HTTP)**: `https://veriscope.cc/mcp` (default **Frontdoor 3-tool surface**: `veriscope_research`, `veriscope_verify_citation`, `veriscope_compile_doc`; the advanced **10-tool** full-surface matrix is opt-in — `?surface=full` remotely, `--full` (or `VERISCOPE_MCP_SURFACE=full`) for local `npx -y veriscope-mcp`)
 - **Zero-Dependency Offline Proof Verifier (`veriscope-verify`)**: Verify any `.veriproof.json` (`veriproof/3.0`) completely offline with pinned official VeriScope root key protection:
   ```bash
-  npx -y -p veriscope-mcp@3.0.0 veriscope-verify examples/sample_e01.veriproof.json --json
+  npx -y -p veriscope-mcp@3.0.1 veriscope-verify examples/sample_e01.veriproof.json --json
   ```
   Unified exit codes: **`0`** `VERIFIED_PASS` · **`1`** `CRYPTO_OR_INTEGRITY_FAIL` (tampered doc/canon/manifest/replay or Sec11 leak) · **`2`** `POLICY_THRESHOLD_FAIL` (`--min-coverage` / `--fail-on-drift`) · **`3`** `UNTRUSTED_KEY_FAIL` (`UNPINNED_SELF_SIGNED_KEY` anti-spoofing block).
 - **One-Click Setup Guides**: [Connect Claude](https://veriscope.cc/connect/claude) · [Connect ChatGPT](https://veriscope.cc/connect/chatgpt)
 - **No-Login Web Citation Checker**: Paste any draft or quote at [`https://veriscope.cc/verify`](https://veriscope.cc/verify) for instant Green / Yellow / Red primary-source verification with shareable [`/v/*`](https://veriscope.cc/v/showcase-001) receipts
 - **Digital Commentary Studio (Zero-CDN Curated Demo & 4-Layer Commentary)**: Explore live side-by-side Reverse-NotebookLM ink marginalia (`veriscope_research(mode="annotate_draft")`), V3.0 four-axis vermilion audit & `.veriproof.json` sealing (`veriscope_compile_doc(commentary_mode=True, seal_veriproof=True)`), and client-side RFC 8785 JCS tamper verification at [`https://veriscope.cc/demo/`](https://veriscope.cc/demo/)
-- **Zero-Leakage Benchmarks & Offline Proof Telemetry**: `v3.0.0` layers the pure 0-Token offline cryptographic trust container directly atop the unchanged `v2.3.0` cognitive kernel (**Full-20 `20:0:0`**, `dPT +11.67`, `0 VETO`, `0 SEL` with single-item `E-06 -4.50` disclosed; **OOD-3 `3:0:0`**, `92.00` total; [interactive report](https://veriscope.cc/labs/cal01/)). Across **23/23** real wild Full-20 + OOD-3 essays: **100% dual-runtime Exit Code `0`**, mean bundle generation **`17.54 ms`**, Python offline verification **`12.49 ms`**, Node.js offline verification **`3.17 ms`**.
+- **Zero-Leakage Benchmarks & Offline Proof Telemetry**: `v3.0.1` layers the pure 0-Token offline cryptographic trust container directly atop the unchanged `v2.3.0` cognitive kernel (**Full-20 `20:0:0`**, `dPT +11.67`, `0 VETO`, `0 SEL` with single-item `E-06 -4.50` disclosed; **OOD-3 `3:0:0`**, `92.00` total; [interactive report](https://veriscope.cc/labs/cal01/)). Across **23/23** real wild Full-20 + OOD-3 essays: **100% dual-runtime Exit Code `0`**, mean bundle generation **`17.54 ms`**, Python offline verification **`12.49 ms`**, Node.js offline verification **`3.17 ms`**.
 - **Writer Add-Ons**: Ready-to-upload Claude Skill ([`skills/veriscope-grounded-writing-skill-v0.1.zip`](skills/veriscope-grounded-writing-skill-v0.1.zip)) & Custom Instruction Prompts Pack ([`integrations/writing-prompts-pack.md`](integrations/writing-prompts-pack.md))
 
 [![MCP Standard](https://img.shields.io/badge/MCP-2.0.0-blue.svg)](https://modelcontextprotocol.io)
@@ -87,9 +87,9 @@ General-purpose LLMs suffer from **"spineless hedging"** (*"both sides have meri
 
 ---
 
-## MCP 2.0 Protocol Surface (Aligned with `glama.json` v3.0.0)
+## MCP 2.0 Protocol Surface (Aligned with `glama.json` v3.0.1)
 
-VeriScope v3.0.0 exposes **12 Full-Surface Tools** (keeping the Remote MCP default frontdoor strictly at **3 tools**), **5 `veriscope://` Resources**, **3 Thinking Prompts**, and the zero-dependency offline verifier CLI **`veriscope-verify`**.
+VeriScope v3.0.1 exposes **12 Full-Surface Tools** (keeping the Remote MCP default frontdoor strictly at **3 tools**), **5 `veriscope://` Resources**, **3 Thinking Prompts**, and the zero-dependency offline verifier CLI **`veriscope-verify`**.
 
 ### 1. The 12-Tool Full-Surface Matrix
 
@@ -105,8 +105,6 @@ VeriScope v3.0.0 exposes **12 Full-Surface Tools** (keeping the Remote MCP defau
 | `veriscope_refract_prism` | `false` (`0-Token` default) | `text`, `angle?` (`0`/`90`/`180`/`all`) | Performs tri-angle civilizational refraction with Anti-Topic-Drift Gate & endogenous Eastern `INTRA_TRADITION_DIALECTIC` mode |
 | `veriscope_origami_symposium` | `false` (`0-Token` default) | `topic`, `panelists?`, `rounds?` | Convenes cross-civilizational symposia where thinkers debate bound by physical 256-bit SHA-256 primary-source handcuffs |
 | `veriscope_compile_grounded_doc` | `true` | `draft_text?`, `entry_ids?`, `citation_style?`, `verify_quotes?`, `include_audit_manifest?` | Deterministic 0-Token epistemic handle compiler: expands `[[VS:<entry_id>]]` (max 50), deduplicates bibliographies, audits quotes, attaches `owrv_summary` + `premise_dependency_manifest`, and stamps Cognitive SSL v2 seals |
-| `veriscope_compare_fidelity` | `true` | `draft_text`, `entry_ids?`, `strict?` | **v2.3.0** 0-Token Concept Fidelity Comparator: tri-state verdict (`ALIGNED` / `EXTENDED_INTERPRETATION` / `DISTORTED_DRIFT`) checking `formal_kernel`, scholar attribution, polarity boundaries, and topic drift |
-| `veriscope_audit_premises` | `true` | `draft_text`, `entry_ids?` | **v2.3.0** 0-Token Humanities `Audit.lean` & 3-Tier OWRV Auditor: emits `premise_dependency_manifest` (`premise_nodes`, `cross_tradition_tension_pairs`, `reflexive_tradeoff_check`) and `owrv_summary` without false-vetoing external unattested citations |
 
 ### 2. MCP 2.0 `veriscope://` Resources (3 Static + 2 Dynamic Templates)
 

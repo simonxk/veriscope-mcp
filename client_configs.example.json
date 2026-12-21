@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/mcp-client-config.json",
-  "description": "VeriScope MCP 3.0.0 Server Client Configurations (10 Core Tools, veriscope:// Resources, Prompts, Epistemic Compiler & Session Replay). The `uvx veriscope-mcp` entry was removed: no such PyPI distribution exists. Remote endpoint: https://veriscope.cc/mcp",
+  "description": "VeriScope MCP 3.0.1 Server Client Configurations (10 Core Tools, veriscope:// Resources, Prompts, Epistemic Compiler & Session Replay). The `uvx veriscope-mcp` entry was removed: no such PyPI distribution exists. Remote endpoint: https://veriscope.cc/mcp",
   "configs": {
     "claude_desktop_npx_stdio": {
       "mcpServers": {
