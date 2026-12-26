@@ -36,7 +36,9 @@ try:
 except ImportError:
     _HAS_ED25519 = False
 
-SERVER_VERSION = "3.0.2"
+from . import archive_corpus
+
+SERVER_VERSION = "3.1.0"
 VERISCOPE_PUBLIC_KEY_HEX = "be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93"
 DEFAULT_GATEWAY_URL = os.environ.get("VERISCOPE_GATEWAY_URL", "https://veriscope.cc/mcp")
 MAX_COMPILE_HANDLES = 50
@@ -401,7 +403,7 @@ class VeriScopeMCPServer:
 
     def list_tools(self, surface: str = "frontdoor") -> List[Dict[str, Any]]:
         if str(surface or "full").strip().lower() == "frontdoor":
-            return self.list_frontdoor_tools()
+            return self.list_frontdoor_tools() + archive_corpus.ARCHIVE_TOOLS
         ro_ann = {"readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": False}
         rw_ann = {"readOnlyHint": False, "destructiveHint": False, "idempotentHint": False, "openWorldHint": True}
         return [
@@ -521,7 +523,7 @@ class VeriScopeMCPServer:
                     },
                     "required": ["text"]
                 },
-                "annotations": dict(rw_ann),
+                "annotations": dict(ro_ann),
             },
             {
                 "name": "veriscope_collide_axioms",
@@ -535,7 +537,7 @@ class VeriScopeMCPServer:
                     },
                     "required": ["concept_a"]
                 },
-                "annotations": dict(rw_ann),
+                "annotations": dict(ro_ann),
             },
             {
                 "name": "veriscope_refract_prism",
@@ -549,7 +551,7 @@ class VeriScopeMCPServer:
                     },
                     "required": ["text"]
                 },
-                "annotations": dict(rw_ann),
+                "annotations": dict(ro_ann),
             },
             {
                 "name": "veriscope_origami_symposium",
@@ -564,7 +566,7 @@ class VeriScopeMCPServer:
                     },
                     "required": ["topic"]
                 },
-                "annotations": dict(rw_ann),
+                "annotations": dict(ro_ann),
             },
             {
                 "name": "veriscope_compile_grounded_doc",
@@ -585,7 +587,7 @@ class VeriScopeMCPServer:
                 },
                 "annotations": dict(ro_ann),
             },
-        ]
+        ] + self.list_frontdoor_tools() + archive_corpus.ARCHIVE_TOOLS
 
     def list_resources(self) -> List[Dict[str, Any]]:
         return [
@@ -607,7 +609,13 @@ class VeriScopeMCPServer:
                 "description": "Catalog of active sandbox and full-matrix disciplines.",
                 "mimeType": "application/json",
             },
-        ]
+            {
+                "uri": "veriscope://replay/vsk_sess_showcase_001_algorithmic_cage",
+                "name": "Showcase Verified Academic Session Replay",
+                "description": "Signed 6-step read-only Session Replay chain (Ed25519 verified).",
+                "mimeType": "application/json",
+            },
+        ] + list(archive_corpus.ARCHIVE_RESOURCES)
 
     def list_resource_templates(self) -> List[Dict[str, Any]]:
         return [
@@ -671,7 +679,9 @@ class VeriScopeMCPServer:
                 return None
             payload = self.SHOWCASE_REPLAY_001
         else:
-            return None
+            payload = archive_corpus.read_archive_resource(target)
+            if payload is None:
+                return None
 
         return {
             "uri": target,
@@ -771,6 +781,8 @@ class VeriScopeMCPServer:
         return None
 
     def call_tool(self, name: str, arguments: Dict[str, Any]) -> Dict[str, Any]:
+        if name in archive_corpus.ARCHIVE_TOOL_NAMES:
+            return self._sanitize_output(archive_corpus.call_archive_tool(name, arguments))
         args = arguments if isinstance(arguments, dict) else {}
 
         # Phase A/B Hard Guard: forbid passing credentials inside tool arguments
@@ -829,6 +841,11 @@ class VeriScopeMCPServer:
                 res = self.audit_citations(text=audit_text)
             if isinstance(res, dict):
                 res.setdefault("frontdoor_tool", "veriscope_verify_citation")
+                if qtxt:
+                    _chk = archive_corpus.verify_historical_claim({"claim": qtxt, "limit": 3})
+                    res["archive_errata_check"] = _chk if _chk.get("status") != "not_found_in_archive" else None
+                else:
+                    res["archive_errata_check"] = None
                 ca = res.get("canon_anchor") if isinstance(res.get("canon_anchor"), dict) else {}
                 slug = re.sub(r"[^A-Za-z0-9_\-]", "", cid or "citation-check")[:36] or "citation-check"
                 vurl = f"https://veriscope.cc/v/{slug}"

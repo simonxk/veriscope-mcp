@@ -2,12 +2,12 @@
   "$schema": "https://glama.ai/mcp/schemas/server.json",
   "name": "veriscope",
   "displayName": "VeriScope Citation Verification",
-  "description": "Lean-inspired Humanities Epistemic Compiler, Cryptographic Bibliographic Index and Zero-Dependency Offline Verifier (.veriproof.json) across 24 disciplines. Remote MCP endpoint https://veriscope.cc/mcp serves the default Frontdoor 3-tool surface (veriscope_research / veriscope_verify_citation / veriscope_compile_doc); append ?surface=full, or run locally with npx -y veriscope-mcp, for the advanced 10-tool matrix.",
+  "description": "Lean-inspired Humanities Epistemic Compiler, Forensic Errata Verifier & Cryptographic Bibliographic Index. v3.1.0 adds 36 published episodes, 375 unique specimen cards, 32 forensic errata records, and 195 PD/official L1 primary quotes. Default Frontdoor exposes 8 read-only tools (3 epistemic + 5 archive verification tools); full surface exposes 18 tools.",
   "homepage": "https://veriscope.cc",
   "maintainers": [
     "simonxk"
   ],
-  "version": "3.0.2",
+  "version": "3.1.0",
   "icon": "https://veriscope.cc/app/icons/icon-192.png",
   "repository": {
     "type": "git",
@@ -41,6 +41,26 @@
     {
       "name": "veriscope_compile_doc",
       "description": "Epistemic Handle Compiler & Verifiable Footnote Sealer. Deterministically compiles drafts containing [[VS:<entry_id>]] semantic handles (or raw entry_ids lists, max 50) into sequentially numbered citations, verified dual-track bibliographies (markdown/mla/chicago/bibtex), quote checks, Cognitive SSL v2 seals, and clickable verification links. Read-only."
+    },
+    {
+      "name": "verify_historical_claim",
+      "description": "Checks a historical quote, patent ID, or myth against 32 forensic errata records and 195 L1 primary-source quotes. Read-only."
+    },
+    {
+      "name": "search_veriscope_archive",
+      "description": "Unified keyword search across 36 episodes, 375 specimens, 32 errata, and 195 L1 quotes. Read-only."
+    },
+    {
+      "name": "get_primary_source_quote",
+      "description": "Retrieves public-domain/federal official L1 primary-source quotes (zero copyrighted L2 excerpts). Read-only."
+    },
+    {
+      "name": "get_specimen_card",
+      "description": "Fetches metadata & SHA-256 fingerprint for one of 375 specimen cards (handles typographic card S02-48). Read-only."
+    },
+    {
+      "name": "get_archive_manifest",
+      "description": "Returns disk-verified VeriScope archive counts, canonical URLs, and optional 36-episode index. Read-only."
     }
   ]
 }

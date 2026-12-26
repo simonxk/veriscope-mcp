@@ -11,8 +11,9 @@ const readline = require('readline');
 const https = require('https');
 const http = require('http');
 const crypto = require('crypto');
+const archiveCorpus = require('./archive_corpus.js');
 
-const SERVER_VERSION = '3.0.2';
+const SERVER_VERSION = '3.1.0';
 const VERISCOPE_PUBLIC_KEY_HEX = 'be55d985d725ec36594b32ed9d81226fcdb8be12a6da02fbdf231c3aa38f1f93';
 const DEFAULT_GATEWAY_URL = process.env.VERISCOPE_GATEWAY_URL || 'https://veriscope.cc/mcp';
 const API_KEY = (process.env.VERISCOPE_API_KEY || '').trim();
@@ -387,7 +388,9 @@ const FRONTDOOR_TOOLS = [
 ];
 
 function getToolsSpec(surface = 'full') {
-  return String(surface || 'full').trim().toLowerCase() === 'frontdoor' ? FRONTDOOR_TOOLS : TOOLS;
+  const mode = String(surface || 'full').trim().toLowerCase();
+  if (mode === 'frontdoor') return FRONTDOOR_TOOLS.concat(archiveCorpus.ARCHIVE_TOOLS);
+  return TOOLS.concat(FRONTDOOR_TOOLS, archiveCorpus.ARCHIVE_TOOLS);
 }
 
 const TOOLS = [
@@ -518,7 +521,7 @@ const TOOLS = [
       },
       required: ['text']
     },
-    annotations: { ...RW_ANNOTATIONS }
+    annotations: { ...RO_ANNOTATIONS }
   },
   {
     name: 'veriscope_collide_axioms',
@@ -532,7 +535,7 @@ const TOOLS = [
       },
       required: ['concept_a']
     },
-    annotations: { ...RW_ANNOTATIONS }
+    annotations: { ...RO_ANNOTATIONS }
   },
   {
     name: 'veriscope_refract_prism',
@@ -546,7 +549,7 @@ const TOOLS = [
       },
       required: ['text']
     },
-    annotations: { ...RW_ANNOTATIONS }
+    annotations: { ...RO_ANNOTATIONS }
   },
   {
     name: 'veriscope_origami_symposium',
@@ -561,7 +564,7 @@ const TOOLS = [
       },
       required: ['topic']
     },
-    annotations: { ...RW_ANNOTATIONS }
+    annotations: { ...RO_ANNOTATIONS }
   },
   {
     name: 'veriscope_compile_grounded_doc',
@@ -1690,6 +1693,10 @@ async function callTool(name, args) {
     }
   }
 
+  if (archiveCorpus.ARCHIVE_TOOL_NAMES.has(name)) {
+    return sanitizeOutput(archiveCorpus.callArchiveTool(name, toolArgs));
+  }
+
   // Pure Offline Sandbox Mode
   switch (name) {
     case 'veriscope_research': {
@@ -1715,7 +1722,8 @@ async function callTool(name, args) {
         matched_count: matches.length,
         concepts: matches,
         matches,
-        sandbox_status: '50 Golden Sandbox concepts loaded (Offline Mode Ready)'
+        archive_matches: archiveCorpus.searchVeriscopeArchive({ query: qVal || 'VeriScope', limit: 3 }).results,
+        sandbox_status: '50 Golden Sandbox concepts + v3.1.0 Archive Corpus (36 ep / 375 sp / 32 err / 195 L1) loaded'
       });
     }
     case 'veriscope_verify_citation': {
@@ -1738,6 +1746,10 @@ async function callTool(name, args) {
       return sanitizeOutput({
         ...(out && typeof out === 'object' ? out : { result: out }),
         frontdoor_tool: 'veriscope_verify_citation',
+        archive_errata_check: (() => {
+          const chk = qtxt ? archiveCorpus.verifyHistoricalClaim({ claim: qtxt, limit: 3 }) : null;
+          return chk && chk.status !== 'not_found_in_archive' ? chk : null;
+        })(),
         verification_url: vurl,
         cite_as: `Cite as: VeriScope Verified Record (${label}). Verify: ${vurl}`
       });
@@ -2112,7 +2124,14 @@ function listResources() {
       name: '24 Academic Disciplines Catalog',
       description: 'Catalog of active sandbox and full-matrix disciplines.',
       mimeType: 'application/json'
-    }
+    },
+    {
+      uri: 'veriscope://replay/vsk_sess_showcase_001_algorithmic_cage',
+      name: 'Showcase Verified Academic Session Replay',
+      description: 'Signed 6-step read-only Session Replay chain (Ed25519 verified).',
+      mimeType: 'application/json'
+    },
+    ...archiveCorpus.ARCHIVE_RESOURCES
   ];
 }
 
@@ -2177,7 +2196,9 @@ function readResource(uri) {
     if (sid !== SHOWCASE_REPLAY_001.session_id) return null;
     payload = SHOWCASE_REPLAY_001;
   } else {
-    return null;
+    const arch = archiveCorpus.readArchiveResource(target);
+    if (!arch) return null;
+    payload = arch;
   }
 
   return {

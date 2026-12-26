@@ -1,6 +1,6 @@
 """VeriScope MCP — MCP 2.0 Cryptographic Bibliographic Index, Epistemic Compiler & Session Replay Engine for AI Agents."""
 
-__version__ = "3.0.2"
+__version__ = "3.1.0"
 __author__ = "VeriScope Sovereign Harbor"
 __license__ = "MIT"
 

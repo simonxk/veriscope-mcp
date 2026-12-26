@@ -33,4 +33,7 @@ Thumbs.db
 
 mcp-publisher*
 *.tgz
-
+.deepeval/
+.pytest_cache/
+veriscope_mcp_1.1.6_audit_bundle.zip
+*.zip

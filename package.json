@@ -1,6 +1,6 @@
 {
   "name": "veriscope-mcp",
-  "version": "3.0.2",
+  "version": "3.1.0",
   "mcpName": "io.github.simonxk/veriscope-mcp",
   "description": "Lean-inspired Humanities Epistemic Compiler, Cryptographic Bibliographic Index & Zero-Dependency Offline Verifier (.veriproof.json) for AI Agents",
   "main": "bin/index.js",
@@ -17,7 +17,6 @@
     "examples",
     "golden_sandbox_50.json",
     "showcase",
-    "skills",
     "integrations",
     "test",
     "SECURITY.md",
@@ -29,7 +28,9 @@
     "client_configs.example.json",
     "smithery.yaml",
     "glama.json",
-    "server.json"
+    "server.json",
+    "veriscope_mcp_corpus_v310.json",
+    "skills/veriscope-grounded-writing/SKILL.md"
   ],
   "keywords": [
     "mcp",

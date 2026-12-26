@@ -4,6 +4,16 @@ All notable changes to `veriscope-mcp` will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.1.0] - 2026-12-27
+
+### Archive Verification Corpus (36 Episodes · 375 Specimens · 32 Forensic Errata · 195 PD L1 Quotes)
+- **Bundled Zero-L2-Leak Verification Corpus (`veriscope_mcp_corpus_v310.json`)**: Packages **36 published episodes** across 6 season halls, **375 unique cross-room specimen cards** (incl. typographic-only card `S02-48` with `has_cover: false`), **32 eye-verified forensic errata records** (categories A–D, 22 with plate thumbs), and **195 public-domain / federal official L1 primary-source quotes** (193 verbatim + 2 non-verbatim) — strictly excluding copyrighted L2 book excerpts, host drive paths, and internal IDs.
+- **5 New Read-Only Frontdoor Archive Tools (Default Frontdoor: 3 -> 8 Tools, Full Surface: 18 Tools)**: Added `verify_historical_claim`, `search_veriscope_archive`, `get_primary_source_quote`, `get_specimen_card`, and `get_archive_manifest` across Node.js (`bin/archive_corpus.js`), Python (`src/veriscope_mcp/archive_corpus.py`), and Cloudflare Edge (`https://veriscope.cc/mcp`). All 5 carry strict `readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`, `openWorldHint: false` annotations and run deterministically at 0 tokens.
+- **3 New `veriscope://` Archive Resources (7 Resources Total on Edge)**: Added `veriscope://manifest`, `veriscope://errata/catalog`, and `veriscope://specimens/summary`.
+- **Read-Only Hint Tightening on 4 In-Memory Tools**: Tightened `veriscope_epistemic_mri`, `veriscope_collide_axioms`, `veriscope_refract_prism`, and `veriscope_origami_symposium` to `readOnlyHint: true` (matching their zero-mutation in-memory execution).
+- **Packaging & Repository Hygiene**: Added `.deepeval/`, `.pytest_cache/`, `*.zip`, and local audit bundles to `.gitignore` / `.npmignore`; switched `package.json` `files` to explicitly ship `veriscope_mcp_corpus_v310.json` and `skills/veriscope-grounded-writing/SKILL.md` (clean 27-file npm tarball, 399.0 kB packed).
+- **3-Runtime Parity Verified**: Verified Node.js `stdio`, Python `stdio`, and Cloudflare Edge Streamable HTTP (`https://veriscope.cc/mcp`) with zero errors across version, tool/resource counts, `ERR-01`/`ERR-09`/`ERR-12`, `S02-48`, `D2S3E06` L1 quotes, and `get_archive_manifest`.
+
 ## [3.0.2] - 2026-12-21
 
 ### TDQS Frontdoor `outputSchema` Contract & `veriscope_research` Behaviour Disclosure
